@@ -1,0 +1,118 @@
+{
+  "experiment": "Exp 3: Composite 3-NOR AND(A,B) = NOR(NOT A, NOT B) & 5-NOR XOR Footprint Analysis",
+  "lattice": {
+    "L": 16,
+    "W": 48,
+    "H": 256,
+    "live_junctions": 512,
+    "specialized_ops": 187,
+    "maj_sinks": 77,
+    "active_hexes": 51,
+    "occupied_d2_hexes": 197,
+    "bulk_d3": 59
+  },
+  "T_sim": 2000,
+  "total_pass": 64,
+  "total_runs": 64,
+  "summary": [
+    {
+      "case": "AND(0,0)",
+      "A": 0,
+      "B": 0,
+      "expected": 0,
+      "pass": 16,
+      "total": 16,
+      "S": 0,
+      "FROZEN_010101": 0,
+      "FROZEN_101010": 0,
+      "CHAOS_p1": 16,
+      "CHAOS_pNone": 0,
+      "max_bp": "0.000000",
+      "min_bulk_d3": "1.00000",
+      "tA_range": [
+        388,
+        397
+      ],
+      "tB_range": [
+        1071,
+        1079
+      ],
+      "drainA_max": null,
+      "drainB_max": null
+    },
+    {
+      "case": "AND(0,1)",
+      "A": 0,
+      "B": 1,
+      "expected": 0,
+      "pass": 16,
+      "total": 16,
+      "S": 0,
+      "FROZEN_010101": 0,
+      "FROZEN_101010": 0,
+      "CHAOS_p1": 16,
+      "CHAOS_pNone": 0,
+      "max_bp": "0.000000",
+      "min_bulk_d3": "1.00000",
+      "tA_range": [
+        388,
+        397
+      ],
+      "tB_range": null,
+      "drainA_max": null,
+      "drainB_max": 266
+    },
+    {
+      "case": "AND(1,0)",
+      "A": 1,
+      "B": 0,
+      "expected": 0,
+      "pass": 16,
+      "total": 16,
+      "S": 0,
+      "FROZEN_010101": 0,
+      "FROZEN_101010": 0,
+      "CHAOS_p1": 15,
+      "CHAOS_pNone": 1,
+      "max_bp": "0.000000",
+      "min_bulk_d3": "1.00000",
+      "tA_range": null,
+      "tB_range": [
+        1071,
+        1079
+      ],
+      "drainA_max": 266,
+      "drainB_max": null
+    },
+    {
+      "case": "AND(1,1)",
+      "A": 1,
+      "B": 1,
+      "expected": 1,
+      "pass": 16,
+      "total": 16,
+      "S": 16,
+      "FROZEN_010101": 0,
+      "FROZEN_101010": 0,
+      "CHAOS_p1": 0,
+      "CHAOS_pNone": 0,
+      "max_bp": "0.000000",
+      "min_bulk_d3": "1.00000",
+      "tA_range": null,
+      "tB_range": null,
+      "drainA_max": 266,
+      "drainB_max": 266
+    }
+  ],
+  "long_horizon_T2500_AND11": {
+    "cls_out": "S",
+    "pass": true,
+    "min_bulk_d3": 1.0
+  },
+  "xor_footprint_note": {
+    "four_nor_topology_function": "XNOR(A, B) = NOR(NOR(A, NOR(A,B)), NOR(B, NOR(A,B)))",
+    "true_xor_depth3_gates": 5,
+    "and3_occupied_d2_fraction_16x16": 0.7695,
+    "estimated_min_torus_for_5nor_xor_dwall2": ">= 20x20"
+  }
+}

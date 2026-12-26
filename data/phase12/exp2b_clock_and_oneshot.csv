@@ -1,0 +1,7 @@
+subtest,case,n_trials,ignited_or_pass,mean_t_clk,mean_t_w2,bp_clk_mid,bulk_d3_every_tick
+2b_i_maj_clock_gate,clk_OFF_hMid_S,4,0/4,None,None,0.000000/0.000000,1.00000
+2b_i_maj_clock_gate,clk_ON_hMid_FRZ01,4,0/4,143.5,None,0.000000/0.000000,1.00000
+2b_i_maj_clock_gate,clk_ON_hMid_S,16,16/16,143.5,193.0,0.000000/0.000000,1.00000
+2b_i_maj_clock_gate,clk_ON_hMid_FRZ10,16,16/16,143.5,190.5,0.000000/N/A,1.00000
+2b_i_maj_clock_gate,clk_ON_hMid_CHAOS_p1,16,4/16,143.5,190.5,0.000000/N/A,1.00000
+2b_ii_oneshot_emitter,hPulse_s24_YsA_feedback,16,"hPulse={'FROZEN_010101': 4, 'CHAOS_pNone': 12} hOut={'CHAOS_p1': 16}",N/A,bus_res=195.5,N/A,1.00000

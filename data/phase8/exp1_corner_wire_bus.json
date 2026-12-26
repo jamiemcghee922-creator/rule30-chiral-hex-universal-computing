@@ -1,0 +1,255 @@
+{
+  "params": {
+    "L": 8,
+    "W": 48,
+    "n_y_junctions": 128,
+    "n_seeds": 16,
+    "T_sim": 520,
+    "tap_offset": 8
+  },
+  "buses": {
+    "Straight_3hop": {
+      "wire_coords": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "target_coord": [
+        4,
+        2
+      ],
+      "n_d3_hexes": 25,
+      "modes": {
+        "ACTIVE_WIRE_S": {
+          "total_classes_of_64": {
+            "CHAOS_p1": 64
+          },
+          "notS_of_64": 64,
+          "S_of_64": 0,
+          "mean_arrive_t": 96.31,
+          "min_arrive_t": 96,
+          "max_arrive_t": 98,
+          "seam0_lock_mean": 0.16016,
+          "flank_s5_lock_mean": 0.15234,
+          "d3_cladding_lock_min": 1.0,
+          "by_phase": {
+            "0": {
+              "CHAOS_p1": 16
+            },
+            "1": {
+              "CHAOS_p1": 16
+            },
+            "2": {
+              "CHAOS_p1": 16
+            },
+            "3": {
+              "CHAOS_p1": 16
+            }
+          }
+        },
+        "SILENT_CTRL_S": {
+          "total_classes_of_64": {
+            "S": 64
+          },
+          "notS_of_64": 0,
+          "S_of_64": 64,
+          "mean_arrive_t": null,
+          "min_arrive_t": null,
+          "max_arrive_t": null,
+          "seam0_lock_mean": 0.25,
+          "flank_s5_lock_mean": 0.25,
+          "d3_cladding_lock_min": 1.0,
+          "by_phase": {
+            "0": {
+              "S": 16
+            },
+            "1": {
+              "S": 16
+            },
+            "2": {
+              "S": 16
+            },
+            "3": {
+              "S": 16
+            }
+          }
+        }
+      }
+    },
+    "Corner_120deg_Zbend": {
+      "wire_coords": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "target_coord": [
+        3,
+        3
+      ],
+      "n_d3_hexes": 25,
+      "modes": {
+        "ACTIVE_WIRE_S": {
+          "total_classes_of_64": {
+            "CHAOS_p1": 64
+          },
+          "notS_of_64": 64,
+          "S_of_64": 0,
+          "mean_arrive_t": 96.38,
+          "min_arrive_t": 96,
+          "max_arrive_t": 98,
+          "seam0_lock_mean": 0.16113,
+          "flank_s5_lock_mean": 0.15137,
+          "d3_cladding_lock_min": 1.0,
+          "by_phase": {
+            "0": {
+              "CHAOS_p1": 16
+            },
+            "1": {
+              "CHAOS_p1": 16
+            },
+            "2": {
+              "CHAOS_p1": 16
+            },
+            "3": {
+              "CHAOS_p1": 16
+            }
+          }
+        },
+        "SILENT_CTRL_S": {
+          "total_classes_of_64": {
+            "S": 64
+          },
+          "notS_of_64": 0,
+          "S_of_64": 64,
+          "mean_arrive_t": null,
+          "min_arrive_t": null,
+          "max_arrive_t": null,
+          "seam0_lock_mean": 0.25,
+          "flank_s5_lock_mean": 0.25,
+          "d3_cladding_lock_min": 1.0,
+          "by_phase": {
+            "0": {
+              "S": 16
+            },
+            "1": {
+              "S": 16
+            },
+            "2": {
+              "S": 16
+            },
+            "3": {
+              "S": 16
+            }
+          }
+        }
+      }
+    },
+    "Corner_60deg_Sharp": {
+      "wire_coords": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "target_coord": [
+        0,
+        4
+      ],
+      "n_d3_hexes": 27,
+      "modes": {
+        "ACTIVE_WIRE_S": {
+          "total_classes_of_64": {
+            "S": 64
+          },
+          "notS_of_64": 0,
+          "S_of_64": 64,
+          "mean_arrive_t": 97.25,
+          "min_arrive_t": 96,
+          "max_arrive_t": 99,
+          "seam0_lock_mean": 0.25,
+          "flank_s5_lock_mean": 0.25,
+          "d3_cladding_lock_min": 1.0,
+          "by_phase": {
+            "0": {
+              "S": 16
+            },
+            "1": {
+              "S": 16
+            },
+            "2": {
+              "S": 16
+            },
+            "3": {
+              "S": 16
+            }
+          }
+        },
+        "SILENT_CTRL_S": {
+          "total_classes_of_64": {
+            "S": 64
+          },
+          "notS_of_64": 0,
+          "S_of_64": 64,
+          "mean_arrive_t": null,
+          "min_arrive_t": null,
+          "max_arrive_t": null,
+          "seam0_lock_mean": 0.25,
+          "flank_s5_lock_mean": 0.25,
+          "d3_cladding_lock_min": 1.0,
+          "by_phase": {
+            "0": {
+              "S": 16
+            },
+            "1": {
+              "S": 16
+            },
+            "2": {
+              "S": 16
+            },
+            "3": {
+              "S": 16
+            }
+          }
+        }
+      }
+    }
+  }
+}

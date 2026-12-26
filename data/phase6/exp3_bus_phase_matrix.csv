@@ -1,0 +1,17 @@
+bus_name,target_sp,rect_steps,wire_active,phi,n_seeds,tap_fired,exact_classes,d3_min_lk
+C1_ext_unfiltered_1step_AL,A_L,1,True,0,16,7,"{""A_L"": 9, ""CHAOS_p1"": 7}",1.0
+C1_ext_unfiltered_1step_AL,A_L,1,True,1,16,6,"{""CHAOS_p1"": 6, ""A_L"": 10}",1.0
+C1_ext_unfiltered_1step_AL,A_L,1,True,2,16,9,"{""A_L"": 7, ""S"": 9}",1.0
+C1_ext_unfiltered_1step_AL,A_L,1,True,3,16,11,"{""CHAOS_p1"": 11, ""A_L"": 5}",1.0
+C2_ext_rectified_7stepOR_AL,A_L,7,True,0,16,15,"{""CHAOS_p1"": 15, ""A_L"": 1}",1.0
+C2_ext_rectified_7stepOR_AL,A_L,7,True,1,16,16,"{""CHAOS_p1"": 16}",1.0
+C2_ext_rectified_7stepOR_AL,A_L,7,True,2,16,16,"{""S"": 16}",1.0
+C2_ext_rectified_7stepOR_AL,A_L,7,True,3,16,16,"{""CHAOS_p1"": 16}",1.0
+C3_ext_rectified_7stepOR_S_ON,S,7,True,0,16,16,"{""CHAOS_p1"": 16}",1.0
+C3_ext_rectified_7stepOR_S_ON,S,7,True,1,16,16,"{""CHAOS_p1"": 16}",1.0
+C3_ext_rectified_7stepOR_S_ON,S,7,True,2,16,16,"{""CHAOS_p1"": 16}",1.0
+C3_ext_rectified_7stepOR_S_ON,S,7,True,3,16,16,"{""CHAOS_p1"": 16}",1.0
+C4_ext_rectified_7stepOR_S_OFF,S,7,False,0,16,0,"{""S"": 16}",1.0
+C4_ext_rectified_7stepOR_S_OFF,S,7,False,1,16,0,"{""S"": 16}",1.0
+C4_ext_rectified_7stepOR_S_OFF,S,7,False,2,16,0,"{""S"": 16}",1.0
+C4_ext_rectified_7stepOR_S_OFF,S,7,False,3,16,0,"{""S"": 16}",1.0

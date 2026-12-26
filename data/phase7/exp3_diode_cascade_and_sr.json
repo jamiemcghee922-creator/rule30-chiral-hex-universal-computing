@@ -1,0 +1,700 @@
+{
+  "params": {
+    "L": 6,
+    "W": 32,
+    "n_y_junctions_partitioned": 72,
+    "external_controls_disclosed": {
+      "part_3a": "External clocked non-local np.roll(g[hC], -2*W) at t=64; Ys1 is live directional sink (F,T,F); Y1/Y2 clock-gated in DIR_72_clk_2phase vs Y2 kept live (F,T,F) during settling in DIR_72_liveY2_settle.",
+      "part_3b": "Three external clocked non-local np.roll spoke rotations at t=64, 128, 192; Ys1-Ys3 are live directional sinks (F,T,F); Y1-Y4 externally clock-gated outside 64-step windows.",
+      "part_3c_dynamic": "External mid-run S injection into hC at t=120; Y_side_sr disabled (F,F,F) during 120<=t<184; dual-offset Y1 XOR d=8 + manual d=0 seam copy during 120<=t<184; external hC=crystal quench at t=184."
+    }
+  },
+  "part_3a_2stage_nand": {
+    "BIDIR_72_clk_baseline": {
+      "00": {
+        "expected": 1,
+        "total": 4,
+        "strict_FROZEN_pass": 0,
+        "strict_FROZEN_pct": 0.0,
+        "notS_pass": 0,
+        "notS_pct": 0.0,
+        "sync_total": 4,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 0,
+        "exact_classes": {
+          "FROZEN": 2,
+          "CHAOS_p1": 2
+        }
+      },
+      "01": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 0,
+        "strict_FROZEN_pct": 0.0,
+        "notS_pass": 0,
+        "notS_pct": 0.0,
+        "sync_total": 4,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 0,
+        "exact_classes": {
+          "FROZEN": 8,
+          "CHAOS_p1": 8
+        }
+      },
+      "10": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 0,
+        "strict_FROZEN_pct": 0.0,
+        "notS_pass": 0,
+        "notS_pct": 0.0,
+        "sync_total": 4,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 0,
+        "exact_classes": {
+          "FROZEN": 8,
+          "CHAOS_p1": 8
+        }
+      },
+      "11": {
+        "expected": 0,
+        "total": 64,
+        "strict_FROZEN_pass": 35,
+        "strict_FROZEN_pct": 54.69,
+        "notS_pass": 64,
+        "notS_pct": 100.0,
+        "sync_total": 4,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 4,
+        "exact_classes": {
+          "CHAOS_p1": 29,
+          "FROZEN": 35
+        }
+      }
+    },
+    "DIR_72_sim_continuous": {
+      "00": {
+        "expected": 1,
+        "total": 4,
+        "strict_FROZEN_pass": 4,
+        "strict_FROZEN_pct": 100.0,
+        "notS_pass": 4,
+        "notS_pct": 100.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_classes": {
+          "S": 4
+        }
+      },
+      "01": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 16,
+        "strict_FROZEN_pct": 100.0,
+        "notS_pass": 16,
+        "notS_pct": 100.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_classes": {
+          "S": 16
+        }
+      },
+      "10": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 16,
+        "strict_FROZEN_pct": 100.0,
+        "notS_pass": 16,
+        "notS_pct": 100.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_classes": {
+          "S": 16
+        }
+      },
+      "11": {
+        "expected": 0,
+        "total": 64,
+        "strict_FROZEN_pass": 19,
+        "strict_FROZEN_pct": 29.69,
+        "notS_pass": 48,
+        "notS_pct": 75.0,
+        "sync_total": 4,
+        "sync_strict_pass": 1,
+        "sync_notS_pass": 3,
+        "exact_classes": {
+          "FROZEN": 19,
+          "CHAOS_p1": 29,
+          "S": 16
+        }
+      }
+    },
+    "DIR_72_liveY2_settle": {
+      "00": {
+        "expected": 1,
+        "total": 4,
+        "strict_FROZEN_pass": 4,
+        "strict_FROZEN_pct": 100.0,
+        "notS_pass": 4,
+        "notS_pct": 100.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_classes": {
+          "S": 4
+        }
+      },
+      "01": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 16,
+        "strict_FROZEN_pct": 100.0,
+        "notS_pass": 16,
+        "notS_pct": 100.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_classes": {
+          "S": 16
+        }
+      },
+      "10": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 16,
+        "strict_FROZEN_pct": 100.0,
+        "notS_pass": 16,
+        "notS_pct": 100.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_classes": {
+          "S": 16
+        }
+      },
+      "11": {
+        "expected": 0,
+        "total": 64,
+        "strict_FROZEN_pass": 30,
+        "strict_FROZEN_pct": 46.88,
+        "notS_pass": 63,
+        "notS_pct": 98.44,
+        "sync_total": 4,
+        "sync_strict_pass": 1,
+        "sync_notS_pass": 3,
+        "exact_classes": {
+          "FROZEN": 30,
+          "CHAOS_pNone": 22,
+          "CHAOS_p1": 5,
+          "CHAOS_p4": 6,
+          "S": 1
+        }
+      }
+    },
+    "DIR_72_clk_2phase": {
+      "00": {
+        "expected": 1,
+        "total": 4,
+        "strict_FROZEN_pass": 4,
+        "strict_FROZEN_pct": 100.0,
+        "notS_pass": 4,
+        "notS_pct": 100.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_classes": {
+          "S": 4
+        }
+      },
+      "01": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 16,
+        "strict_FROZEN_pct": 100.0,
+        "notS_pass": 16,
+        "notS_pct": 100.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_classes": {
+          "S": 16
+        }
+      },
+      "10": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 16,
+        "strict_FROZEN_pct": 100.0,
+        "notS_pass": 16,
+        "notS_pct": 100.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_classes": {
+          "S": 16
+        }
+      },
+      "11": {
+        "expected": 0,
+        "total": 64,
+        "strict_FROZEN_pass": 44,
+        "strict_FROZEN_pct": 68.75,
+        "notS_pass": 60,
+        "notS_pct": 93.75,
+        "sync_total": 4,
+        "sync_strict_pass": 3,
+        "sync_notS_pass": 3,
+        "exact_classes": {
+          "FROZEN": 44,
+          "S": 4,
+          "CHAOS_p1": 16
+        }
+      }
+    }
+  },
+  "part_3b_3stage_stage_sync": {
+    "DIR_3stage_no_bridge_RR": {
+      "sweep_type": "stage_synchronized_phase_locked (pA=pB=p1, pOut1=pInC=pOut2-delay=p2)",
+      "summary": {
+        "exp1_strict": "80/80 (100.00%)",
+        "exp0_strict_FRZ": "0/48 (0.00%)",
+        "exp0_notS": "0/48 (0.00%)"
+      },
+      "by_input": {
+        "000": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "001": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 0,
+          "strict_FROZEN_pct": 0.0,
+          "notS_pass": 0,
+          "notS_pct": 0.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "010": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "011": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 0,
+          "strict_FROZEN_pct": 0.0,
+          "notS_pass": 0,
+          "notS_pct": 0.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "100": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "101": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 0,
+          "strict_FROZEN_pct": 0.0,
+          "notS_pass": 0,
+          "notS_pct": 0.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "110": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "111": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        }
+      }
+    },
+    "DIR_3stage_bridge_delay0": {
+      "sweep_type": "stage_synchronized_phase_locked (pA=pB=p1, pOut1=pInC=pOut2-delay=p2)",
+      "summary": {
+        "exp1_strict": "69/80 (86.25%)",
+        "exp0_strict_FRZ": "48/48 (100.00%)",
+        "exp0_notS": "48/48 (100.00%)"
+      },
+      "by_input": {
+        "000": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "001": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "FROZEN": 16
+          }
+        },
+        "010": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "011": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "FROZEN": 16
+          }
+        },
+        "100": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "101": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "FROZEN": 16
+          }
+        },
+        "110": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "111": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 5,
+          "strict_FROZEN_pct": 31.25,
+          "notS_pass": 5,
+          "notS_pct": 31.25,
+          "exact_classes": {
+            "CHAOS_p1": 6,
+            "S": 5,
+            "FROZEN": 5
+          }
+        }
+      }
+    },
+    "DIR_3stage_bridge_delay1": {
+      "sweep_type": "stage_synchronized_phase_locked (pA=pB=p1, pOut1=pInC=pOut2-delay=p2)",
+      "summary": {
+        "exp1_strict": "69/80 (86.25%)",
+        "exp0_strict_FRZ": "24/48 (50.00%)",
+        "exp0_notS": "48/48 (100.00%)"
+      },
+      "by_input": {
+        "000": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "001": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 8,
+          "strict_FROZEN_pct": 50.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "FROZEN": 8,
+            "CHAOS_p1": 8
+          }
+        },
+        "010": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "011": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 8,
+          "strict_FROZEN_pct": 50.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "FROZEN": 8,
+            "CHAOS_p1": 8
+          }
+        },
+        "100": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "101": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 8,
+          "strict_FROZEN_pct": 50.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "FROZEN": 8,
+            "CHAOS_p1": 8
+          }
+        },
+        "110": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 16,
+          "strict_FROZEN_pct": 100.0,
+          "notS_pass": 16,
+          "notS_pct": 100.0,
+          "exact_classes": {
+            "S": 16
+          }
+        },
+        "111": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 5,
+          "strict_FROZEN_pct": 31.25,
+          "notS_pass": 5,
+          "notS_pct": 31.25,
+          "exact_classes": {
+            "CHAOS_p1": 8,
+            "S": 5,
+            "FROZEN": 3
+          }
+        }
+      }
+    }
+  },
+  "part_3b_3stage_unlocked_audit": {
+    "000_full_4x4": {
+      "expected": 1,
+      "total": 16,
+      "strict_FROZEN_pass": 16,
+      "strict_FROZEN_pct": 100.0,
+      "notS_pass": 16,
+      "notS_pct": 100.0,
+      "exact_classes": {
+        "S": 16
+      }
+    },
+    "001_full_4x4x4": {
+      "expected": 0,
+      "total": 64,
+      "strict_FROZEN_pass": 45,
+      "strict_FROZEN_pct": 70.31,
+      "notS_pass": 62,
+      "notS_pct": 96.88,
+      "exact_classes": {
+        "FROZEN": 45,
+        "CHAOS_p1": 17,
+        "S": 2
+      }
+    },
+    "011_unlocked_O1_C_O2": {
+      "expected": 0,
+      "total": 64,
+      "strict_FROZEN_pass": 45,
+      "strict_FROZEN_pct": 70.31,
+      "notS_pass": 62,
+      "notS_pct": 96.88,
+      "exact_classes": {
+        "FROZEN": 45,
+        "CHAOS_p1": 17,
+        "S": 2
+      }
+    },
+    "101_unlocked_O1_C_O2": {
+      "expected": 0,
+      "total": 64,
+      "strict_FROZEN_pass": 45,
+      "strict_FROZEN_pct": 70.31,
+      "notS_pass": 62,
+      "notS_pct": 96.88,
+      "exact_classes": {
+        "FROZEN": 45,
+        "CHAOS_p1": 17,
+        "S": 2
+      }
+    },
+    "111_unlocked_A_B_O1": {
+      "expected": 1,
+      "total": 64,
+      "strict_FROZEN_pass": 21,
+      "strict_FROZEN_pct": 32.81,
+      "notS_pass": 21,
+      "notS_pct": 32.81,
+      "exact_classes": {
+        "CHAOS_p1": 24,
+        "S": 21,
+        "FROZEN": 19
+      }
+    }
+  },
+  "part_3c_dynamic_sr_latch": {
+    "HOLD_Q1": {
+      "total": 4,
+      "exact_pair_classes": {
+        "Q:S|Qb:CHAOS_p1": 4
+      }
+    },
+    "HOLD_Q0": {
+      "total": 4,
+      "exact_pair_classes": {
+        "Q:CHAOS_p1|Qb:S": 4
+      }
+    },
+    "CONFLICT_11": {
+      "total": 16,
+      "exact_pair_classes": {
+        "Q:S|Qb:CHAOS_p1": 14,
+        "Q:S|Qb:S": 2
+      }
+    },
+    "ZERO_00": {
+      "total": 1,
+      "exact_pair_classes": {
+        "Q:FROZEN|Qb:FROZEN": 1
+      }
+    },
+    "DYNAMIC_HOLD_Q1_to_Q0_n16": {
+      "total": 16,
+      "exact_pair_classes": {
+        "Q:CHAOS_p1|Qb:CHAOS_p1": 7,
+        "Q:FROZEN|Qb:FROZEN": 6,
+        "Q:CHAOS_p1|Qb:S": 2,
+        "Q:FROZEN|Qb:CHAOS_p1": 1
+      },
+      "passing_pairs_pQ_pR": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    "DYNAMIC_HOLD_Q0_to_Q1_n16": {
+      "total": 16,
+      "exact_pair_classes": {
+        "Q:FROZEN|Qb:FROZEN": 6,
+        "Q:S|Qb:CHAOS_p1": 4,
+        "Q:CHAOS_p1|Qb:CHAOS_p1": 3,
+        "Q:FROZEN|Qb:CHAOS_p1": 2,
+        "Q:CHAOS_p1|Qb:FROZEN": 1
+      },
+      "passing_pairs_pQb_pS": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,1847 @@
+{
+  "experiment": "Phase 11 Exp 1 \u2014 Full 4-Hop Self-Extinguishing Wires via Asymmetric Cladding Echo Sinks",
+  "lattice": {
+    "L": 8,
+    "H": 64,
+    "W": 48,
+    "N": 288,
+    "native_junctions": 128,
+    "live_junctions": 128,
+    "bulk_d3_count": 20
+  },
+  "protocol": {
+    "zero_spoke_rotation_hacks": true,
+    "zero_external_observer": true,
+    "zero_manual_bit_flips_in_production_runs": true,
+    "diagnostic_external_controls": [
+      "diagnostic_source_reset_t160 (g[hA]=crystal at t=160, eval t=900)"
+    ],
+    "T_prod": 560,
+    "T_diag": 900,
+    "t_cut": 160,
+    "tail_len": 64
+  },
+  "exhaustive_64_rule_screen_with_full_sinks19": {
+    "total_rules_tested": 64,
+    "transmitting_and_killing_count": 9,
+    "transmitting_and_killing_rules": [
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          30,
+          86,
+          30
+        ],
+        "arrival_t_p0": 148,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0,
+        "diag_t700_hop_p1_lock_p0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "diag_t700_hop_ham_p0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "diag_t700_max_hop_ham_p0": 0.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0,
+        "diag_t700_hop_p1_lock_p0": [
+          1.0,
+          1.0,
+          0.9966,
+          0.7246
+        ],
+        "diag_t700_hop_ham_p0": [
+          0.0,
+          0.0,
+          0.0,
+          0.180556
+        ],
+        "diag_t700_max_hop_ham_p0": 0.180556
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          30,
+          30,
+          86
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0,
+        "diag_t700_hop_p1_lock_p0": [
+          1.0,
+          1.0,
+          0.9931,
+          0.763
+        ],
+        "diag_t700_hop_ham_p0": [
+          0.0,
+          0.0,
+          0.010417,
+          0.239583
+        ],
+        "diag_t700_max_hop_ham_p0": 0.239583
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          30,
+          30,
+          30
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0,
+        "diag_t700_hop_p1_lock_p0": [
+          1.0,
+          1.0,
+          0.9931,
+          0.9861
+        ],
+        "diag_t700_hop_ham_p0": [
+          0.0,
+          0.0,
+          0.006944,
+          0.322917
+        ],
+        "diag_t700_max_hop_ham_p0": 0.322917
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          30,
+          86,
+          30
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0,
+        "diag_t700_hop_p1_lock_p0": [
+          1.0,
+          0.9896,
+          0.9172,
+          0.7596
+        ],
+        "diag_t700_hop_ham_p0": [
+          0.0,
+          0.326389,
+          0.076389,
+          0.256944
+        ],
+        "diag_t700_max_hop_ham_p0": 0.326389
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": 160,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0,
+        "diag_t700_hop_p1_lock_p0": [
+          0.9931,
+          0.9896,
+          0.7483,
+          0.6396
+        ],
+        "diag_t700_hop_ham_p0": [
+          0.006944,
+          0.326389,
+          0.225694,
+          0.340278
+        ],
+        "diag_t700_max_hop_ham_p0": 0.340278
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": 149,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0,
+        "diag_t700_hop_p1_lock_p0": [
+          0.9931,
+          0.9931,
+          0.752,
+          0.6139
+        ],
+        "diag_t700_hop_ham_p0": [
+          0.006944,
+          0.003472,
+          0.229167,
+          0.347222
+        ],
+        "diag_t700_max_hop_ham_p0": 0.347222
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0,
+        "diag_t700_hop_p1_lock_p0": [
+          0.9931,
+          0.9896,
+          0.9931,
+          0.9837
+        ],
+        "diag_t700_hop_ham_p0": [
+          0.006944,
+          0.486111,
+          0.326389,
+          0.166667
+        ],
+        "diag_t700_max_hop_ham_p0": 0.486111
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          30,
+          30,
+          30
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0,
+        "diag_t700_hop_p1_lock_p0": [
+          1.0,
+          0.9896,
+          0.911,
+          0.7576
+        ],
+        "diag_t700_hop_ham_p0": [
+          0.0,
+          0.486111,
+          0.079861,
+          0.270833
+        ],
+        "diag_t700_max_hop_ham_p0": 0.486111
+      }
+    ],
+    "all_64_rules_guardrails": [
+      {
+        "sector_rules": [
+          86,
+          86,
+          86,
+          86,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          86,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          86,
+          86,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          86,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          30,
+          86,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          30,
+          86,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          30,
+          86,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          86,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          86,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          86,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": 160,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          30,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          30,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          30,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          30,
+          86,
+          86
+        ],
+        "arrival_t_p0": 149,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          86,
+          86,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          86,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          86,
+          86,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          86,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          30,
+          86,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          30,
+          86,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          30,
+          86,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          86,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          86,
+          30,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          30,
+          30,
+          86
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          86,
+          30,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          30,
+          30,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          30,
+          30,
+          30,
+          86
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          30,
+          30,
+          30,
+          86
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          86
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          86,
+          86,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          86,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          86,
+          86,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          86,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          30,
+          86,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          30,
+          86,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          30,
+          86,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          86,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          86,
+          30,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          30,
+          86,
+          30
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          86,
+          30,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          30,
+          86,
+          30
+        ],
+        "arrival_t_p0": 148,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          30,
+          30,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          30,
+          30,
+          86,
+          30
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          30,
+          30,
+          86,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          30,
+          86,
+          30
+        ],
+        "arrival_t_p0": 148,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          86,
+          86,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          86,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          86,
+          86,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          86,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          30,
+          86,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          30,
+          86,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          30,
+          86,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          86,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          86,
+          30,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          86,
+          30,
+          30,
+          30
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          86,
+          30,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          30,
+          30,
+          30
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "CHAOS_p1",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          86,
+          30,
+          30,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          86,
+          30,
+          30,
+          30,
+          30
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          86,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "arrival_t_p0": null,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "arrival_t_p0": 147,
+        "hOut_state_p0": "S",
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      }
+    ],
+    "max_backprop_ham_A_over_all_64": 0.0,
+    "min_bulk_d3_lock_over_all_64": 1.0
+  },
+  "featured_configurations": {
+    "Pure_30x6_Base8": {
+      "sector_rules": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "n_specialized_junctions": 8,
+      "production_in_lattice": {
+        "not0_pass": 4,
+        "not0_total": 4,
+        "not1_pass": 16,
+        "not1_total": 16,
+        "not1_classes": {
+          "CHAOS_p1": 16
+        },
+        "true_fwd_arr": 4,
+        "true_fwd_arr_total": 4,
+        "true_fwd_mean_arrival_t": 146.0,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "is_diagnostic_control": true,
+        "t_cut": 160,
+        "T_diag": 900,
+        "n_trials": 4,
+        "exact_full_4hop_crystal_ext": 0,
+        "t_full_ext_per_phase": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "residual_bus_cells_of_1152": [
+          568,
+          559,
+          589,
+          572
+        ],
+        "mean_bus_crystal_pct": 50.3472,
+        "mean_hop_p1_lock": [
+          0.5038,
+          0.5047,
+          0.5032,
+          0.5038
+        ],
+        "mean_hop_ham_to_crystal": [
+          0.488715,
+          0.484375,
+          0.509549,
+          0.503472
+        ],
+        "per_phase_hop_ham": [
+          [
+            0.503472,
+            0.482639,
+            0.482639,
+            0.503472
+          ],
+          [
+            0.496528,
+            0.489583,
+            0.479167,
+            0.475694
+          ],
+          [
+            0.475694,
+            0.479167,
+            0.545139,
+            0.545139
+          ],
+          [
+            0.479167,
+            0.486111,
+            0.53125,
+            0.489583
+          ]
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_4_2_alt_Base8": {
+      "sector_rules": [
+        30,
+        30,
+        86,
+        30,
+        30,
+        86
+      ],
+      "n_specialized_junctions": 8,
+      "production_in_lattice": {
+        "not0_pass": 4,
+        "not0_total": 4,
+        "not1_pass": 16,
+        "not1_total": 16,
+        "not1_classes": {
+          "CHAOS_p1": 16
+        },
+        "true_fwd_arr": 4,
+        "true_fwd_arr_total": 4,
+        "true_fwd_mean_arrival_t": 146.0,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "is_diagnostic_control": true,
+        "t_cut": 160,
+        "T_diag": 900,
+        "n_trials": 4,
+        "exact_full_4hop_crystal_ext": 0,
+        "t_full_ext_per_phase": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "residual_bus_cells_of_1152": [
+          470,
+          588,
+          509,
+          279
+        ],
+        "mean_bus_crystal_pct": 59.9392,
+        "mean_hop_p1_lock": [
+          0.9948,
+          0.9079,
+          0.6654,
+          0.5024
+        ],
+        "mean_hop_ham_to_crystal": [
+          0.125868,
+          0.417535,
+          0.581597,
+          0.477431
+        ],
+        "per_phase_hop_ham": [
+          [
+            0.0,
+            0.569444,
+            0.631944,
+            0.430556
+          ],
+          [
+            0.496528,
+            0.395833,
+            0.649306,
+            0.5
+          ],
+          [
+            0.006944,
+            0.597222,
+            0.65625,
+            0.506944
+          ],
+          [
+            0.0,
+            0.107639,
+            0.388889,
+            0.472222
+          ]
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_4_2_alt_InterHop10": {
+      "sector_rules": [
+        30,
+        30,
+        86,
+        30,
+        30,
+        86
+      ],
+      "n_specialized_junctions": 10,
+      "production_in_lattice": {
+        "not0_pass": 4,
+        "not0_total": 4,
+        "not1_pass": 16,
+        "not1_total": 16,
+        "not1_classes": {
+          "CHAOS_p1": 16
+        },
+        "true_fwd_arr": 4,
+        "true_fwd_arr_total": 4,
+        "true_fwd_mean_arrival_t": 146.0,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "is_diagnostic_control": true,
+        "t_cut": 160,
+        "T_diag": 900,
+        "n_trials": 4,
+        "exact_full_4hop_crystal_ext": 0,
+        "t_full_ext_per_phase": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "residual_bus_cells_of_1152": [
+          508,
+          617,
+          502,
+          152
+        ],
+        "mean_bus_crystal_pct": 61.3932,
+        "mean_hop_p1_lock": [
+          0.9948,
+          0.9896,
+          0.751,
+          0.5517
+        ],
+        "mean_hop_ham_to_crystal": [
+          0.125868,
+          0.328125,
+          0.632812,
+          0.457465
+        ],
+        "per_phase_hop_ham": [
+          [
+            0.0,
+            0.489583,
+            0.722222,
+            0.552083
+          ],
+          [
+            0.496528,
+            0.326389,
+            0.784722,
+            0.534722
+          ],
+          [
+            0.006944,
+            0.489583,
+            0.760417,
+            0.486111
+          ],
+          [
+            0.0,
+            0.006944,
+            0.263889,
+            0.256944
+          ]
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_4_2_alt_FullSinks19": {
+      "sector_rules": [
+        30,
+        30,
+        86,
+        30,
+        30,
+        86
+      ],
+      "n_specialized_junctions": 19,
+      "production_in_lattice": {
+        "not0_pass": 4,
+        "not0_total": 4,
+        "not1_pass": 16,
+        "not1_total": 16,
+        "not1_classes": {
+          "CHAOS_p1": 16
+        },
+        "true_fwd_arr": 4,
+        "true_fwd_arr_total": 4,
+        "true_fwd_mean_arrival_t": 147.0,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "is_diagnostic_control": true,
+        "t_cut": 160,
+        "T_diag": 900,
+        "n_trials": 4,
+        "exact_full_4hop_crystal_ext": 0,
+        "t_full_ext_per_phase": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "residual_bus_cells_of_1152": [
+          284,
+          375,
+          282,
+          93
+        ],
+        "mean_bus_crystal_pct": 77.5608,
+        "mean_hop_p1_lock": [
+          0.9931,
+          0.9931,
+          0.9948,
+          0.9896
+        ],
+        "mean_hop_ham_to_crystal": [
+          0.125868,
+          0.324653,
+          0.244792,
+          0.202257
+        ],
+        "per_phase_hop_ham": [
+          [
+            0.006944,
+            0.486111,
+            0.326389,
+            0.166667
+          ],
+          [
+            0.489583,
+            0.326389,
+            0.326389,
+            0.159722
+          ],
+          [
+            0.006944,
+            0.486111,
+            0.326389,
+            0.159722
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.322917
+          ]
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_5_1_sec2_FullSinks19": {
+      "sector_rules": [
+        30,
+        30,
+        86,
+        30,
+        30,
+        30
+      ],
+      "n_specialized_junctions": 19,
+      "production_in_lattice": {
+        "not0_pass": 4,
+        "not0_total": 4,
+        "not1_pass": 16,
+        "not1_total": 16,
+        "not1_classes": {
+          "CHAOS_p1": 16
+        },
+        "true_fwd_arr": 4,
+        "true_fwd_arr_total": 4,
+        "true_fwd_mean_arrival_t": 147.0,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "is_diagnostic_control": true,
+        "t_cut": 160,
+        "T_diag": 900,
+        "n_trials": 4,
+        "exact_full_4hop_crystal_ext": 0,
+        "t_full_ext_per_phase": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "residual_bus_cells_of_1152": [
+          95,
+          94,
+          93,
+          3
+        ],
+        "mean_bus_crystal_pct": 93.8151,
+        "mean_hop_p1_lock": [
+          1.0,
+          0.9983,
+          0.9965,
+          0.9896
+        ],
+        "mean_hop_ham_to_crystal": [
+          0.0,
+          0.000868,
+          0.00434,
+          0.242188
+        ],
+        "per_phase_hop_ham": [
+          [
+            0.0,
+            0.0,
+            0.006944,
+            0.322917
+          ],
+          [
+            0.0,
+            0.003472,
+            0.0,
+            0.322917
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.322917
+          ],
+          [
+            0.0,
+            0.0,
+            0.010417,
+            0.0
+          ]
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_4_2_s24_FullSinks19": {
+      "sector_rules": [
+        30,
+        30,
+        86,
+        30,
+        86,
+        30
+      ],
+      "n_specialized_junctions": 19,
+      "production_in_lattice": {
+        "not0_pass": 4,
+        "not0_total": 4,
+        "not1_pass": 16,
+        "not1_total": 16,
+        "not1_classes": {
+          "CHAOS_p1": 16
+        },
+        "true_fwd_arr": 4,
+        "true_fwd_arr_total": 4,
+        "true_fwd_mean_arrival_t": 147.5,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "is_diagnostic_control": true,
+        "t_cut": 160,
+        "T_diag": 900,
+        "n_trials": 4,
+        "exact_full_4hop_crystal_ext": 2,
+        "t_full_ext_per_phase": [
+          632,
+          null,
+          null,
+          644
+        ],
+        "residual_bus_cells_of_1152": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "mean_bus_crystal_pct": 99.9566,
+        "mean_hop_p1_lock": [
+          1.0,
+          1.0,
+          0.9983,
+          0.9983
+        ],
+        "mean_hop_ham_to_crystal": [
+          0.0,
+          0.0,
+          0.000868,
+          0.000868
+        ],
+        "per_phase_hop_ham": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.003472,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.003472
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_3_3_s125_FullSinks19": {
+      "sector_rules": [
+        30,
+        86,
+        86,
+        30,
+        30,
+        86
+      ],
+      "n_specialized_junctions": 19,
+      "production_in_lattice": {
+        "not0_pass": 4,
+        "not0_total": 4,
+        "not1_pass": 16,
+        "not1_total": 16,
+        "not1_classes": {
+          "CHAOS_p1": 16
+        },
+        "true_fwd_arr": 4,
+        "true_fwd_arr_total": 4,
+        "true_fwd_mean_arrival_t": 149.25,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "is_diagnostic_control": true,
+        "t_cut": 160,
+        "T_diag": 900,
+        "n_trials": 4,
+        "exact_full_4hop_crystal_ext": 0,
+        "t_full_ext_per_phase": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "residual_bus_cells_of_1152": [
+          73,
+          284,
+          131,
+          1
+        ],
+        "mean_bus_crystal_pct": 89.388,
+        "mean_hop_p1_lock": [
+          0.9948,
+          0.9401,
+          0.9155,
+          0.8141
+        ],
+        "mean_hop_ham_to_crystal": [
+          0.084201,
+          0.06684,
+          0.08941,
+          0.184028
+        ],
+        "per_phase_hop_ham": [
+          [
+            0.0,
+            0.0,
+            0.010417,
+            0.243056
+          ],
+          [
+            0.329861,
+            0.267361,
+            0.170139,
+            0.21875
+          ],
+          [
+            0.006944,
+            0.0,
+            0.177083,
+            0.270833
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.003472
+          ]
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_2_4_s1245_FullSinks19": {
+      "sector_rules": [
+        30,
+        86,
+        86,
+        30,
+        86,
+        86
+      ],
+      "n_specialized_junctions": 19,
+      "production_in_lattice": {
+        "not0_pass": 4,
+        "not0_total": 4,
+        "not1_pass": 16,
+        "not1_total": 16,
+        "not1_classes": {
+          "CHAOS_p1": 16
+        },
+        "true_fwd_arr": 4,
+        "true_fwd_arr_total": 4,
+        "true_fwd_mean_arrival_t": 151.25,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "is_diagnostic_control": true,
+        "t_cut": 160,
+        "T_diag": 900,
+        "n_trials": 4,
+        "exact_full_4hop_crystal_ext": 1,
+        "t_full_ext_per_phase": [
+          833,
+          null,
+          null,
+          null
+        ],
+        "residual_bus_cells_of_1152": [
+          0,
+          431,
+          359,
+          274
+        ],
+        "mean_bus_crystal_pct": 76.9097,
+        "mean_hop_p1_lock": [
+          0.9948,
+          0.8738,
+          0.7908,
+          0.692
+        ],
+        "mean_hop_ham_to_crystal": [
+          0.126736,
+          0.204861,
+          0.267361,
+          0.324653
+        ],
+        "per_phase_hop_ham": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.496528,
+            0.3125,
+            0.253472,
+            0.434028
+          ],
+          [
+            0.0,
+            0.329861,
+            0.486111,
+            0.430556
+          ],
+          [
+            0.010417,
+            0.177083,
+            0.329861,
+            0.434028
+          ]
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    }
+  }
+}

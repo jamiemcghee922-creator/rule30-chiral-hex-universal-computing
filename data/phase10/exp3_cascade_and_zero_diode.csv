@@ -1,0 +1,14 @@
+part,case,n_diodes,pass_rate,detail,max_bp_A,bulk_d3
+3a_diode_min,Baseline_Straight_8diodes,8,20/20 (100.00%),NOT0=4/4 NOT1=16/16 vacuous_stuck0=0 true_fwd_arr=4/4 t=146.0,0.000000,1.00000
+3a_diode_min,Reduced_Straight_5diodes,5,4/20 (20.00%),NOT0=4/4 NOT1=0/16 vacuous_stuck0=0 true_fwd_arr=4/4 t=146.0,0.000000,1.00000
+3a_diode_min,Reduced_Straight_4diodes,4,4/20 (20.00%),NOT0=4/4 NOT1=0/16 vacuous_stuck0=0 true_fwd_arr=4/4 t=145.0,0.000000,1.00000
+3a_diode_min,Reduced_Straight_2diodes,2,16/20 (80.00%),NOT0=0/4 NOT1=16/16 vacuous_stuck0=1 true_fwd_arr=4/4 t=145.0,0.000000,1.00000
+3a_diode_min,ZeroDiode_Straight_0diodes,0,16/20 (80.00%),NOT0=0/4 NOT1=16/16 vacuous_stuck0=1 true_fwd_arr=4/4 t=145.5,0.225694,1.00000
+3a_diode_min,ZeroDiode_60deg_Corner_0diodes,0,16/20 (80.00%),NOT0=0/4 NOT1=16/16 vacuous_stuck0=1 true_fwd_arr=0/4 t=None,0.222222,1.00000
+3a_diode_min,Hybrid_60deg_Corner_2diodes,2,16/20 (80.00%),NOT0=0/4 NOT1=16/16 vacuous_stuck0=1 true_fwd_arr=0/4 t=None,0.000000,1.00000
+3b_cascade,Baseline_30x6_Cascade__NOR_NOR_0_0_0_exp0,18,16/16 (100.00%),"design=exact_16_pM_pO w2_ign=16/16 hops=[16, 16, 16, 16] mid={""S"": 16} out={""CHAOS_p1"": 16}",0.000000,1.00000
+3b_cascade,Baseline_30x6_Cascade__NOR_NOR_1_0_0_exp1,18,0/64 (0.00%),"design=full_factorial_64_pA_pM_pO w2_ign=64/64 hops=[64, 64, 64, 64] mid={""CHAOS_p1"": 64} out={""CHAOS_p1"": 64}",0.000000,1.00000
+3b_cascade,Baseline_30x6_Cascade__NOR_NOR_1_1_0_exp1,18,0/64 (0.00%),"design=balanced_OA64_pA_pB_pM_pO w2_ign=64/64 hops=[64, 64, 64, 64] mid={""CHAOS_p1"": 64} out={""CHAOS_p1"": 64}",0.000000,1.00000
+3b_cascade,BestMixed_4_2_alt_MAJ_Cascade__NOR_NOR_0_0_0_exp0,20,0/16 (0.00%),"design=exact_16_pM_pO w2_ign=0/16 hops=[16, 16, 0, 0] mid={""S"": 16} out={""S"": 16}",0.000000,1.00000
+3b_cascade,BestMixed_4_2_alt_MAJ_Cascade__NOR_NOR_1_0_0_exp1,20,64/64 (100.00%),"design=full_factorial_64_pA_pM_pO w2_ign=0/64 hops=[64, 64, 0, 0] mid={""CHAOS_p1"": 64} out={""S"": 64}",0.000000,1.00000
+3b_cascade,BestMixed_4_2_alt_MAJ_Cascade__NOR_NOR_1_1_0_exp1,20,64/64 (100.00%),"design=balanced_OA64_pA_pB_pM_pO w2_ign=0/64 hops=[64, 64, 0, 0] mid={""CHAOS_p1"": 64} out={""S"": 64}",0.000000,1.00000

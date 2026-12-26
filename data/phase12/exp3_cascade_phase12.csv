@@ -1,0 +1,8 @@
+arch,case,design,pass,w2_ign,mean_t_clk,mean_t_w2,hMid,hOut,bp_A1_B1_B2_Clk,bulk_d3_every_tick
+Unclocked_Baseline_12x12,NOR_NOR_0_0_0_exp0,exact_16_pM_pO,0/16,16/16,None,1.0,"{""S"": 16}","{""S"": 16}",0.000000/0.000000/0.000000/0.000000,1.00000
+Unclocked_Baseline_12x12,NOR_NOR_1_0_0_exp1,full_factorial_64_pA1_pM_pO,64/64,64/64,None,1.0,"{""CHAOS_p1"": 64}","{""S"": 64}",0.000000/0.000000/0.000000/0.000000,1.00000
+Phase12_BreatherClocked_MAJ_12x12,NOR_NOR_0_0_0_exp0,full_factorial_64_pClk_pM_pO,64/64,64/64,148.5,294.75,"{""S"": 64}","{""CHAOS_p1"": 57, ""CHAOS_pNone"": 7}",0.000000/0.000000/0.000000/0.000000,1.00000
+Phase12_BreatherClocked_MAJ_12x12,NOR_NOR_1_0_0_exp1,balanced_OA64_4_pA1_pClk_pM_pO,64/64,0/64,148.5,None,"{""CHAOS_p1"": 64}","{""S"": 64}",0.000000/0.000000/0.000000/0.000000,1.00000
+Phase12_BreatherClocked_MAJ_12x12,NOR_NOR_0_1_0_exp1,balanced_OA64_4_pB1_pClk_pM_pO,64/64,0/64,148.5,None,"{""CHAOS_p1"": 64}","{""S"": 64}",0.000000/0.000000/0.000000/0.000000,1.00000
+Phase12_BreatherClocked_MAJ_12x12,NOR_NOR_1_1_0_exp1,balanced_OA64_5_pA1_pB1_pClk_pM_pO,64/64,0/64,148.5,None,"{""CHAOS_p1"": 64}","{""S"": 64}",0.000000/0.000000/0.000000/0.000000,1.00000
+Phase12_BreatherClocked_MAJ_12x12,NOR_NOR_1_0_1_exp0_hB2_live,balanced_OA64_5_pA1_pB2_pClk_pM_pO,64/64,0/64,148.5,None,"{""CHAOS_p1"": 64}","{""CHAOS_p1"": 64}",0.000000/0.000000/0.000000/0.000000,1.00000

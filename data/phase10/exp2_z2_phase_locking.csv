@@ -1,0 +1,41 @@
+part,case,metric_1,metric_2,classes,max_bp_A,bulk_d3
+2a_anchors,anchors_0_tau2,FRZ_01=0/16,FRZ_10=16/16,"{""FROZEN_101010"": 16}",0.000000,1.00000
+2a_anchors,anchors_0_tau4,FRZ_01=0/16,FRZ_10=16/16,"{""FROZEN_101010"": 16}",0.000000,1.00000
+2a_anchors,anchors_0_tau8,FRZ_01=4/16,FRZ_10=12/16,"{""FROZEN_010101"": 4, ""FROZEN_101010"": 12}",0.000000,1.00000
+2a_anchors,anchors_0_tau16,FRZ_01=4/16,FRZ_10=12/16,"{""FROZEN_010101"": 4, ""FROZEN_101010"": 12}",0.000000,1.00000
+2a_anchors_prod,anchors_0_unclocked,sil_S=4/4,prod_FRZ01=0/16,"{""CHAOS_p1"": 16}",0.000000,1.00000
+2a_anchors,anchors_1_tau2,FRZ_01=0/16,FRZ_10=16/16,"{""FROZEN_101010"": 16}",0.000000,1.00000
+2a_anchors,anchors_1_tau4,FRZ_01=0/16,FRZ_10=16/16,"{""FROZEN_101010"": 16}",0.000000,1.00000
+2a_anchors,anchors_1_tau8,FRZ_01=4/16,FRZ_10=12/16,"{""FROZEN_010101"": 4, ""FROZEN_101010"": 12}",0.000000,1.00000
+2a_anchors,anchors_1_tau16,FRZ_01=4/16,FRZ_10=12/16,"{""FROZEN_010101"": 4, ""FROZEN_101010"": 12}",0.000000,1.00000
+2a_anchors_prod,anchors_1_unclocked,sil_S=4/4,prod_FRZ01=0/16,"{""CHAOS_p1"": 16}",0.000000,1.00000
+2a_anchors,anchors_2_tau2,FRZ_01=0/16,FRZ_10=16/16,"{""FROZEN_101010"": 16}",0.000000,1.00000
+2a_anchors,anchors_2_tau4,FRZ_01=0/16,FRZ_10=16/16,"{""FROZEN_101010"": 16}",0.000000,1.00000
+2a_anchors,anchors_2_tau8,FRZ_01=4/16,FRZ_10=12/16,"{""FROZEN_010101"": 4, ""FROZEN_101010"": 12}",0.000000,1.00000
+2a_anchors,anchors_2_tau16,FRZ_01=4/16,FRZ_10=12/16,"{""FROZEN_010101"": 4, ""FROZEN_101010"": 12}",0.000000,1.00000
+2a_anchors_prod,anchors_2_unclocked,sil_S=4/4,prod_FRZ01=0/16,"{""CHAOS_p1"": 16}",0.000000,1.00000
+2a_anchors,anchors_4_tau2,FRZ_01=0/16,FRZ_10=16/16,"{""FROZEN_101010"": 16}",0.000000,1.00000
+2a_anchors,anchors_4_tau4,FRZ_01=0/16,FRZ_10=16/16,"{""FROZEN_101010"": 16}",0.000000,1.00000
+2a_anchors,anchors_4_tau8,FRZ_01=4/16,FRZ_10=12/16,"{""FROZEN_010101"": 4, ""FROZEN_101010"": 12}",0.000000,1.00000
+2a_anchors,anchors_4_tau16,FRZ_01=4/16,FRZ_10=12/16,"{""FROZEN_010101"": 4, ""FROZEN_101010"": 12}",0.000000,1.00000
+2a_anchors_prod,anchors_4_unclocked,sil_S=4/4,prod_FRZ01=0/16,"{""CHAOS_p1"": 16}",0.000000,1.00000
+2b_entry,Baseline_30x6_XOR__S,ign=4/4,kill=4/4,arr=146.0,0.000000,1.00000
+2b_entry,Baseline_30x6_XOR__FROZEN_010101,ign=0/4,kill=0/4,arr=None,N/A,1.00000
+2b_entry,Baseline_30x6_XOR__FROZEN_101010,ign=4/4,kill=4/4,arr=145.0,N/A,1.00000
+2b_entry,Baseline_30x6_XOR__CHAOS_p1,ign=1/4,kill=1/4,arr=145.0,N/A,1.00000
+2b_entry,Mix_4_2_alt_XOR__S,ign=4/4,kill=4/4,arr=146.0,0.000000,1.00000
+2b_entry,Mix_4_2_alt_XOR__FROZEN_010101,ign=0/4,kill=0/4,arr=None,N/A,1.00000
+2b_entry,Mix_4_2_alt_XOR__FROZEN_101010,ign=4/4,kill=4/4,arr=145.0,N/A,1.00000
+2b_entry,Mix_4_2_alt_XOR__CHAOS_p1,ign=1/4,kill=1/4,arr=145.0,N/A,1.00000
+2b_entry,Chiral_60_SW_Entry__S,ign=0/4,kill=0/4,arr=None,0.000000,1.00000
+2b_entry,Chiral_60_SW_Entry__FROZEN_010101,ign=0/4,kill=0/4,arr=None,N/A,1.00000
+2b_entry,Chiral_60_SW_Entry__FROZEN_101010,ign=0/4,kill=0/4,arr=None,N/A,1.00000
+2b_entry,Chiral_60_SW_Entry__CHAOS_p1,ign=0/4,kill=0/4,arr=None,N/A,1.00000
+2b_entry,MAJ_Crystal_Gated_Entry__S,ign=0/4,kill=0/4,arr=None,0.000000,1.00000
+2b_entry,MAJ_Crystal_Gated_Entry__FROZEN_010101,ign=0/4,kill=0/4,arr=None,N/A,1.00000
+2b_entry,MAJ_Crystal_Gated_Entry__FROZEN_101010,ign=0/4,kill=0/4,arr=None,N/A,1.00000
+2b_entry,MAJ_Crystal_Gated_Entry__CHAOS_p1,ign=0/4,kill=0/4,arr=None,N/A,1.00000
+2b_entry,Offset_d8_XOR_Entry__S,ign=4/4,kill=4/4,arr=142.5,0.000000,1.00000
+2b_entry,Offset_d8_XOR_Entry__FROZEN_010101,ign=0/4,kill=0/4,arr=None,N/A,1.00000
+2b_entry,Offset_d8_XOR_Entry__FROZEN_101010,ign=4/4,kill=4/4,arr=137.0,N/A,1.00000
+2b_entry,Offset_d8_XOR_Entry__CHAOS_p1,ign=4/4,kill=4/4,arr=141.75,N/A,1.00000

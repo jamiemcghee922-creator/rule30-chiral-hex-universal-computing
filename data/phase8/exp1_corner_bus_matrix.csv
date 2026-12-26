@@ -1,0 +1,25 @@
+bus_name,mode,phi,n_seeds,exact_classes,seam0_lock_mean,flank_s5_lock_mean,d3_min_lock
+Straight_3hop,ACTIVE_WIRE_S,0,16,"{""CHAOS_p1"": 16}",0.16146,0.15104,1.0
+Straight_3hop,ACTIVE_WIRE_S,1,16,"{""CHAOS_p1"": 16}",0.15885,0.15365,1.0
+Straight_3hop,ACTIVE_WIRE_S,2,16,"{""CHAOS_p1"": 16}",0.16016,0.15234,1.0
+Straight_3hop,ACTIVE_WIRE_S,3,16,"{""CHAOS_p1"": 16}",0.16016,0.15234,1.0
+Straight_3hop,SILENT_CTRL_S,0,16,"{""S"": 16}",0.25,0.25,1.0
+Straight_3hop,SILENT_CTRL_S,1,16,"{""S"": 16}",0.25,0.25,1.0
+Straight_3hop,SILENT_CTRL_S,2,16,"{""S"": 16}",0.25,0.25,1.0
+Straight_3hop,SILENT_CTRL_S,3,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_120deg_Zbend,ACTIVE_WIRE_S,0,16,"{""CHAOS_p1"": 16}",0.16146,0.15104,1.0
+Corner_120deg_Zbend,ACTIVE_WIRE_S,1,16,"{""CHAOS_p1"": 16}",0.16016,0.15234,1.0
+Corner_120deg_Zbend,ACTIVE_WIRE_S,2,16,"{""CHAOS_p1"": 16}",0.16146,0.15104,1.0
+Corner_120deg_Zbend,ACTIVE_WIRE_S,3,16,"{""CHAOS_p1"": 16}",0.16146,0.15104,1.0
+Corner_120deg_Zbend,SILENT_CTRL_S,0,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_120deg_Zbend,SILENT_CTRL_S,1,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_120deg_Zbend,SILENT_CTRL_S,2,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_120deg_Zbend,SILENT_CTRL_S,3,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_60deg_Sharp,ACTIVE_WIRE_S,0,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_60deg_Sharp,ACTIVE_WIRE_S,1,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_60deg_Sharp,ACTIVE_WIRE_S,2,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_60deg_Sharp,ACTIVE_WIRE_S,3,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_60deg_Sharp,SILENT_CTRL_S,0,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_60deg_Sharp,SILENT_CTRL_S,1,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_60deg_Sharp,SILENT_CTRL_S,2,16,"{""S"": 16}",0.25,0.25,1.0
+Corner_60deg_Sharp,SILENT_CTRL_S,3,16,"{""S"": 16}",0.25,0.25,1.0

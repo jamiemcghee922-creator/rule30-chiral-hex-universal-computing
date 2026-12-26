@@ -1,0 +1,504 @@
+{
+  "params": {
+    "L": 6,
+    "W": 32,
+    "n_y_junctions_total": 72
+  },
+  "part_1a_nand_audit": {
+    "ISOLATED_CONTROL_sim": {
+      "00": {
+        "expected": 1,
+        "total": 4,
+        "strict_FROZEN_pass": 4,
+        "strict_FROZEN_acc": 1.0,
+        "notS_pass": 4,
+        "notS_acc": 1.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_output_classes": {
+          "S": 4
+        }
+      },
+      "01": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 16,
+        "strict_FROZEN_acc": 1.0,
+        "notS_pass": 16,
+        "notS_acc": 1.0,
+        "sync_total": 16,
+        "sync_strict_pass": 16,
+        "sync_notS_pass": 16,
+        "exact_output_classes": {
+          "S": 16
+        }
+      },
+      "10": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 16,
+        "strict_FROZEN_acc": 1.0,
+        "notS_pass": 16,
+        "notS_acc": 1.0,
+        "sync_total": 16,
+        "sync_strict_pass": 16,
+        "sync_notS_pass": 16,
+        "exact_output_classes": {
+          "S": 16
+        }
+      },
+      "11": {
+        "expected": 0,
+        "total": 64,
+        "strict_FROZEN_pass": 14,
+        "strict_FROZEN_acc": 0.2188,
+        "notS_pass": 36,
+        "notS_acc": 0.5625,
+        "sync_total": 16,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 16,
+        "exact_output_classes": {
+          "CHAOS_p1": 22,
+          "FROZEN": 14,
+          "S": 28
+        }
+      }
+    },
+    "ISOLATED_CONTROL_clk": {
+      "00": {
+        "expected": 1,
+        "total": 4,
+        "strict_FROZEN_pass": 4,
+        "strict_FROZEN_acc": 1.0,
+        "notS_pass": 4,
+        "notS_acc": 1.0,
+        "sync_total": 4,
+        "sync_strict_pass": 4,
+        "sync_notS_pass": 4,
+        "exact_output_classes": {
+          "S": 4
+        }
+      },
+      "01": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 16,
+        "strict_FROZEN_acc": 1.0,
+        "notS_pass": 16,
+        "notS_acc": 1.0,
+        "sync_total": 16,
+        "sync_strict_pass": 16,
+        "sync_notS_pass": 16,
+        "exact_output_classes": {
+          "S": 16
+        }
+      },
+      "10": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 16,
+        "strict_FROZEN_acc": 1.0,
+        "notS_pass": 16,
+        "notS_acc": 1.0,
+        "sync_total": 16,
+        "sync_strict_pass": 16,
+        "sync_notS_pass": 16,
+        "exact_output_classes": {
+          "S": 16
+        }
+      },
+      "11": {
+        "expected": 0,
+        "total": 64,
+        "strict_FROZEN_pass": 39,
+        "strict_FROZEN_acc": 0.6094,
+        "notS_pass": 39,
+        "notS_acc": 0.6094,
+        "sync_total": 16,
+        "sync_strict_pass": 15,
+        "sync_notS_pass": 15,
+        "exact_output_classes": {
+          "FROZEN": 39,
+          "S": 25
+        }
+      }
+    },
+    "FULLY_COUPLED_LOCAL_BRIDGE_sim": {
+      "00": {
+        "expected": 1,
+        "total": 4,
+        "strict_FROZEN_pass": 0,
+        "strict_FROZEN_acc": 0.0,
+        "notS_pass": 0,
+        "notS_acc": 0.0,
+        "sync_total": 4,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 0,
+        "exact_output_classes": {
+          "FROZEN": 1,
+          "CHAOS_p1": 3
+        }
+      },
+      "01": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 0,
+        "strict_FROZEN_acc": 0.0,
+        "notS_pass": 0,
+        "notS_acc": 0.0,
+        "sync_total": 16,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 0,
+        "exact_output_classes": {
+          "FROZEN": 4,
+          "CHAOS_p1": 12
+        }
+      },
+      "10": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 0,
+        "strict_FROZEN_acc": 0.0,
+        "notS_pass": 0,
+        "notS_acc": 0.0,
+        "sync_total": 16,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 0,
+        "exact_output_classes": {
+          "FROZEN": 4,
+          "CHAOS_p1": 12
+        }
+      },
+      "11": {
+        "expected": 0,
+        "total": 64,
+        "strict_FROZEN_pass": 18,
+        "strict_FROZEN_acc": 0.2812,
+        "notS_pass": 64,
+        "notS_acc": 1.0,
+        "sync_total": 16,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 16,
+        "exact_output_classes": {
+          "CHAOS_p1": 46,
+          "FROZEN": 18
+        }
+      }
+    },
+    "FULLY_COUPLED_LOCAL_BRIDGE_clk": {
+      "00": {
+        "expected": 1,
+        "total": 4,
+        "strict_FROZEN_pass": 0,
+        "strict_FROZEN_acc": 0.0,
+        "notS_pass": 0,
+        "notS_acc": 0.0,
+        "sync_total": 4,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 0,
+        "exact_output_classes": {
+          "FROZEN": 4
+        }
+      },
+      "01": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 0,
+        "strict_FROZEN_acc": 0.0,
+        "notS_pass": 0,
+        "notS_acc": 0.0,
+        "sync_total": 16,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 0,
+        "exact_output_classes": {
+          "FROZEN": 16
+        }
+      },
+      "10": {
+        "expected": 1,
+        "total": 16,
+        "strict_FROZEN_pass": 0,
+        "strict_FROZEN_acc": 0.0,
+        "notS_pass": 0,
+        "notS_acc": 0.0,
+        "sync_total": 16,
+        "sync_strict_pass": 0,
+        "sync_notS_pass": 0,
+        "exact_output_classes": {
+          "FROZEN": 16
+        }
+      },
+      "11": {
+        "expected": 0,
+        "total": 64,
+        "strict_FROZEN_pass": 62,
+        "strict_FROZEN_acc": 0.9688,
+        "notS_pass": 64,
+        "notS_acc": 1.0,
+        "sync_total": 16,
+        "sync_strict_pass": 14,
+        "sync_notS_pass": 16,
+        "exact_output_classes": {
+          "FROZEN": 62,
+          "CHAOS_p1": 2
+        }
+      }
+    }
+  },
+  "part_1b_local_routing": {
+    "native_alt_hC": {
+      "in_0": {
+        "FROZEN": 1
+      },
+      "in_1": {
+        "CHAOS_p1": 4
+      }
+    },
+    "chaos_30_6_bridge_hC": {
+      "in_0": {
+        "FROZEN": 1
+      },
+      "in_1": {
+        "CHAOS_pNone": 4
+      }
+    },
+    "intra_hex_spoke_copy_hC": {
+      "in_0": {
+        "FROZEN": 1
+      },
+      "in_1": {
+        "CHAOS_p1": 4
+      }
+    }
+  },
+  "part_1c_3stage_and_sr": {
+    "three_stage_NAND": {
+      "delay_0": {
+        "000": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 0,
+          "strict_FROZEN_acc": 0.0,
+          "notS_pass": 0,
+          "notS_acc": 0.0,
+          "exact_output_classes": {
+            "FROZEN": 16
+          }
+        },
+        "001": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 15,
+          "strict_FROZEN_acc": 0.9375,
+          "notS_pass": 15,
+          "notS_acc": 0.9375,
+          "exact_output_classes": {
+            "FROZEN": 15,
+            "S": 1
+          }
+        },
+        "010": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 0,
+          "strict_FROZEN_acc": 0.0,
+          "notS_pass": 0,
+          "notS_acc": 0.0,
+          "exact_output_classes": {
+            "FROZEN": 16
+          }
+        },
+        "011": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 15,
+          "strict_FROZEN_acc": 0.9375,
+          "notS_pass": 15,
+          "notS_acc": 0.9375,
+          "exact_output_classes": {
+            "FROZEN": 15,
+            "S": 1
+          }
+        },
+        "100": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 0,
+          "strict_FROZEN_acc": 0.0,
+          "notS_pass": 0,
+          "notS_acc": 0.0,
+          "exact_output_classes": {
+            "FROZEN": 16
+          }
+        },
+        "101": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 15,
+          "strict_FROZEN_acc": 0.9375,
+          "notS_pass": 15,
+          "notS_acc": 0.9375,
+          "exact_output_classes": {
+            "FROZEN": 15,
+            "S": 1
+          }
+        },
+        "110": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 3,
+          "strict_FROZEN_acc": 0.1875,
+          "notS_pass": 3,
+          "notS_acc": 0.1875,
+          "exact_output_classes": {
+            "FROZEN": 12,
+            "S": 3,
+            "CHAOS_p1": 1
+          }
+        },
+        "111": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 1,
+          "strict_FROZEN_acc": 0.0625,
+          "notS_pass": 1,
+          "notS_acc": 0.0625,
+          "exact_output_classes": {
+            "FROZEN": 10,
+            "CHAOS_p1": 5,
+            "S": 1
+          }
+        }
+      },
+      "delay_1": {
+        "000": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 0,
+          "strict_FROZEN_acc": 0.0,
+          "notS_pass": 0,
+          "notS_acc": 0.0,
+          "exact_output_classes": {
+            "FROZEN": 16
+          }
+        },
+        "001": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 15,
+          "strict_FROZEN_acc": 0.9375,
+          "notS_pass": 15,
+          "notS_acc": 0.9375,
+          "exact_output_classes": {
+            "FROZEN": 15,
+            "S": 1
+          }
+        },
+        "010": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 0,
+          "strict_FROZEN_acc": 0.0,
+          "notS_pass": 0,
+          "notS_acc": 0.0,
+          "exact_output_classes": {
+            "FROZEN": 16
+          }
+        },
+        "011": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 15,
+          "strict_FROZEN_acc": 0.9375,
+          "notS_pass": 15,
+          "notS_acc": 0.9375,
+          "exact_output_classes": {
+            "FROZEN": 15,
+            "S": 1
+          }
+        },
+        "100": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 0,
+          "strict_FROZEN_acc": 0.0,
+          "notS_pass": 0,
+          "notS_acc": 0.0,
+          "exact_output_classes": {
+            "FROZEN": 16
+          }
+        },
+        "101": {
+          "expected": 0,
+          "total": 16,
+          "strict_FROZEN_pass": 15,
+          "strict_FROZEN_acc": 0.9375,
+          "notS_pass": 15,
+          "notS_acc": 0.9375,
+          "exact_output_classes": {
+            "FROZEN": 15,
+            "S": 1
+          }
+        },
+        "110": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 3,
+          "strict_FROZEN_acc": 0.1875,
+          "notS_pass": 3,
+          "notS_acc": 0.1875,
+          "exact_output_classes": {
+            "FROZEN": 12,
+            "S": 3,
+            "CHAOS_p1": 1
+          }
+        },
+        "111": {
+          "expected": 1,
+          "total": 16,
+          "strict_FROZEN_pass": 2,
+          "strict_FROZEN_acc": 0.125,
+          "notS_pass": 2,
+          "notS_acc": 0.125,
+          "exact_output_classes": {
+            "FROZEN": 13,
+            "CHAOS_p1": 1,
+            "S": 2
+          }
+        }
+      }
+    },
+    "cross_coupled_SR_latch_static_hold": {
+      "HOLD_Q1": {
+        "total": 4,
+        "bistable_static_hold_notS": 4,
+        "exact_pair_classes": {
+          "Q:S|Qb:CHAOS_p1": 4
+        }
+      },
+      "HOLD_Q0": {
+        "total": 4,
+        "bistable_static_hold_notS": 4,
+        "exact_pair_classes": {
+          "Q:CHAOS_p1|Qb:S": 4
+        }
+      },
+      "CONFLICT_11": {
+        "total": 16,
+        "bistable_static_hold_notS": 0,
+        "exact_pair_classes": {
+          "Q:FROZEN|Qb:FROZEN": 11,
+          "Q:FROZEN|Qb:CHAOS_p1": 5
+        }
+      },
+      "ZERO_00": {
+        "total": 1,
+        "bistable_static_hold_notS": 0,
+        "exact_pair_classes": {
+          "Q:FROZEN|Qb:FROZEN": 1
+        }
+      }
+    }
+  }
+}

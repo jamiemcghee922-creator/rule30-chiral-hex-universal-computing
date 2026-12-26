@@ -1,0 +1,290 @@
+{
+  "experiment": "Phase 12 Exp 1 \u2014 Unequal-Length Temporal Delay-XOR Detectors & Z2 Relay-Ignition Obstruction",
+  "lattice": {
+    "L_1b": 8,
+    "H_1b": 64,
+    "W": 48,
+    "N": 288,
+    "live_junctions_1b": 128,
+    "L_topo": 10,
+    "live_junctions_topo": 200
+  },
+  "protocol": {
+    "zero_spoke_rotation_hacks": true,
+    "zero_external_observer": true,
+    "zero_manual_bit_flips_in_production_runs": true,
+    "diagnostic_external_controls": [
+      "harvest_frozen_and_chaos_states (tau=2 gated pulse at t=160 to generate 4 distinct FROZEN_101010 inputs)"
+    ],
+    "T_sim": 360,
+    "every_tick_bulk_and_bp_asserted": true
+  },
+  "part_1a_topology_and_relay_diagnosis": {
+    "unequal_length_2path_topology_10x10": {
+      "L0_L1": {
+        "L1": 0,
+        "L2": 1,
+        "distinct_seam_hits": 12,
+        "same_seam_ysplit_hits": 0
+      },
+      "L0_L2": {
+        "L1": 0,
+        "L2": 2,
+        "distinct_seam_hits": 48,
+        "same_seam_ysplit_hits": 0
+      },
+      "L1_L2": {
+        "L1": 1,
+        "L2": 2,
+        "distinct_seam_hits": 216,
+        "same_seam_ysplit_hits": 36
+      },
+      "L1_L3": {
+        "L1": 1,
+        "L2": 3,
+        "distinct_seam_hits": 1080,
+        "same_seam_ysplit_hits": 144
+      },
+      "L2_L3": {
+        "L1": 2,
+        "L2": 3,
+        "distinct_seam_hits": 6600,
+        "same_seam_ysplit_hits": 684
+      }
+    },
+    "single_hop_frozen101010_relay_diagnosis_64_rules": {
+      "total_rules_tested": 64,
+      "static_p1_gt_0p99_count": 0,
+      "spreads_to_other_seams_count": 64,
+      "min_p1_lock": 0.5065,
+      "max_p1_lock": 0.9885,
+      "min_bulk_d3_lock_every_tick": 1.0
+    }
+  },
+  "part_1b_unequal_delay_xor_detectors": {
+    "Direct_Plus_2Hop_30": {
+      "n_specialized_junctions": 6,
+      "bulk_d3_count": 34,
+      "S": {
+        "n_trials": 4,
+        "ignited": 4,
+        "ignited_pct": 100.0,
+        "mean_ignition_t": 1.0,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "ignited": 0,
+        "ignited_pct": 0.0,
+        "mean_ignition_t": null,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "ignited": 4,
+        "ignited_pct": 100.0,
+        "mean_ignition_t": 1.0,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "ignited": 1,
+        "ignited_pct": 25.0,
+        "mean_ignition_t": 1.0,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "z2_blind_S_selective": false
+    },
+    "Direct_Plus_2Hop_s24": {
+      "n_specialized_junctions": 6,
+      "bulk_d3_count": 34,
+      "S": {
+        "n_trials": 4,
+        "ignited": 4,
+        "ignited_pct": 100.0,
+        "mean_ignition_t": 1.0,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "ignited": 0,
+        "ignited_pct": 0.0,
+        "mean_ignition_t": null,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "ignited": 4,
+        "ignited_pct": 100.0,
+        "mean_ignition_t": 1.0,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "ignited": 1,
+        "ignited_pct": 25.0,
+        "mean_ignition_t": 1.0,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "z2_blind_S_selective": false
+    },
+    "SameSeam_Ysplit_1Hop_vs_2Hop_30": {
+      "n_specialized_junctions": 9,
+      "bulk_d3_count": 31,
+      "S": {
+        "n_trials": 4,
+        "ignited": 4,
+        "ignited_pct": 100.0,
+        "mean_ignition_t": 193.5,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "ignited": 0,
+        "ignited_pct": 0.0,
+        "mean_ignition_t": null,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "ignited": 4,
+        "ignited_pct": 100.0,
+        "mean_ignition_t": 192.0,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "ignited": 1,
+        "ignited_pct": 25.0,
+        "mean_ignition_t": 192.0,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "z2_blind_S_selective": false
+    },
+    "SameSeam_Ysplit_1Hop_vs_2Hop_s24": {
+      "n_specialized_junctions": 9,
+      "bulk_d3_count": 31,
+      "S": {
+        "n_trials": 4,
+        "ignited": 0,
+        "ignited_pct": 0.0,
+        "mean_ignition_t": null,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "ignited": 0,
+        "ignited_pct": 0.0,
+        "mean_ignition_t": null,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "ignited": 0,
+        "ignited_pct": 0.0,
+        "mean_ignition_t": null,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "ignited": 0,
+        "ignited_pct": 0.0,
+        "mean_ignition_t": null,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "z2_blind_S_selective": false
+    },
+    "SameSeam_Ysplit_SpeedAsym_30_s24": {
+      "n_specialized_junctions": 7,
+      "bulk_d3_count": 34,
+      "S": {
+        "n_trials": 4,
+        "ignited": 4,
+        "ignited_pct": 100.0,
+        "mean_ignition_t": 48.5,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "ignited": 0,
+        "ignited_pct": 0.0,
+        "mean_ignition_t": null,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "ignited": 4,
+        "ignited_pct": 100.0,
+        "mean_ignition_t": 48.0,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "ignited": 1,
+        "ignited_pct": 25.0,
+        "mean_ignition_t": 48.0,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "z2_blind_S_selective": false
+    },
+    "SameSeam_Ysplit_Chiral_s24_s24": {
+      "n_specialized_junctions": 7,
+      "bulk_d3_count": 34,
+      "S": {
+        "n_trials": 4,
+        "ignited": 4,
+        "ignited_pct": 100.0,
+        "mean_ignition_t": 97.5,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "ignited": 0,
+        "ignited_pct": 0.0,
+        "mean_ignition_t": null,
+        "max_backprop_ham_Src": 0.0,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "ignited": 4,
+        "ignited_pct": 100.0,
+        "mean_ignition_t": 96.0,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "ignited": 1,
+        "ignited_pct": 25.0,
+        "mean_ignition_t": 96.0,
+        "max_backprop_ham_Src": null,
+        "min_bulk_d3_lock_every_tick": 1.0
+      },
+      "z2_blind_S_selective": false
+    }
+  },
+  "selective_count": 0,
+  "total_detectors_tested": 6
+}

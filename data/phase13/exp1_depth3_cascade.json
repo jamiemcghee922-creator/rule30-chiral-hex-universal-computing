@@ -1,0 +1,198 @@
+{
+  "experiment": "Exp 1: Depth-3 Breather-Clocked NOR1 -> NOR2 -> NOR3 Cascade",
+  "lattice": {
+    "L": 16,
+    "W": 48,
+    "H": 256,
+    "live_junctions": 512,
+    "specialized_ops": 116,
+    "maj_sinks": 34,
+    "bulk_d3": 123
+  },
+  "T_sim": 1150,
+  "total_pass": 96,
+  "total_runs": 96,
+  "summary": [
+    {
+      "case": "0,0;0;0",
+      "expected": 1,
+      "pass": 16,
+      "total": 16,
+      "S": 16,
+      "FROZEN_010101": 0,
+      "FROZEN_101010": 0,
+      "CHAOS_p1": 0,
+      "CHAOS_pNone": 0,
+      "max_bp": "0.000000",
+      "min_bulk_d3": "1.00000",
+      "tc1_range": [
+        147,
+        150
+      ],
+      "tw2_range": [
+        293,
+        297
+      ],
+      "tc2_range": [
+        533,
+        536
+      ],
+      "tw3_range": null,
+      "drain1_max": null,
+      "drain2_max": 596
+    },
+    {
+      "case": "1,0;0;0",
+      "expected": 0,
+      "pass": 16,
+      "total": 16,
+      "S": 0,
+      "FROZEN_010101": 0,
+      "FROZEN_101010": 0,
+      "CHAOS_p1": 16,
+      "CHAOS_pNone": 0,
+      "max_bp": "0.000000",
+      "min_bulk_d3": "1.00000",
+      "tc1_range": [
+        147,
+        150
+      ],
+      "tw2_range": null,
+      "tc2_range": [
+        533,
+        536
+      ],
+      "tw3_range": [
+        678,
+        682
+      ],
+      "drain1_max": 266,
+      "drain2_max": null
+    },
+    {
+      "case": "0,1;0;0",
+      "expected": 0,
+      "pass": 16,
+      "total": 16,
+      "S": 0,
+      "FROZEN_010101": 0,
+      "FROZEN_101010": 0,
+      "CHAOS_p1": 16,
+      "CHAOS_pNone": 0,
+      "max_bp": "0.000000",
+      "min_bulk_d3": "1.00000",
+      "tc1_range": [
+        147,
+        150
+      ],
+      "tw2_range": null,
+      "tc2_range": [
+        533,
+        536
+      ],
+      "tw3_range": [
+        678,
+        682
+      ],
+      "drain1_max": 201,
+      "drain2_max": null
+    },
+    {
+      "case": "1,1;0;0",
+      "expected": 0,
+      "pass": 16,
+      "total": 16,
+      "S": 0,
+      "FROZEN_010101": 0,
+      "FROZEN_101010": 0,
+      "CHAOS_p1": 16,
+      "CHAOS_pNone": 0,
+      "max_bp": "0.000000",
+      "min_bulk_d3": "1.00000",
+      "tc1_range": [
+        147,
+        150
+      ],
+      "tw2_range": null,
+      "tc2_range": [
+        533,
+        536
+      ],
+      "tw3_range": [
+        678,
+        682
+      ],
+      "drain1_max": 201,
+      "drain2_max": null
+    },
+    {
+      "case": "1,0;1;0",
+      "expected": 1,
+      "pass": 16,
+      "total": 16,
+      "S": 16,
+      "FROZEN_010101": 0,
+      "FROZEN_101010": 0,
+      "CHAOS_p1": 0,
+      "CHAOS_pNone": 0,
+      "max_bp": "0.000000",
+      "min_bulk_d3": "1.00000",
+      "tc1_range": [
+        147,
+        150
+      ],
+      "tw2_range": null,
+      "tc2_range": [
+        533,
+        536
+      ],
+      "tw3_range": null,
+      "drain1_max": 266,
+      "drain2_max": 220
+    },
+    {
+      "case": "0,0;0;1",
+      "expected": 0,
+      "pass": 16,
+      "total": 16,
+      "S": 0,
+      "FROZEN_010101": 0,
+      "FROZEN_101010": 0,
+      "CHAOS_p1": 16,
+      "CHAOS_pNone": 0,
+      "max_bp": "0.000000",
+      "min_bulk_d3": "1.00000",
+      "tc1_range": [
+        147,
+        150
+      ],
+      "tw2_range": [
+        293,
+        297
+      ],
+      "tc2_range": [
+        533,
+        536
+      ],
+      "tw3_range": null,
+      "drain1_max": null,
+      "drain2_max": 596
+    }
+  ],
+  "long_horizon_T1800": [
+    {
+      "case": "0,0;0;0",
+      "T": 1800,
+      "cls_out": "S",
+      "pass": true,
+      "min_bulk_d3": 1.0
+    },
+    {
+      "case": "1,0;0;0",
+      "T": 1800,
+      "cls_out": "CHAOS_p1",
+      "pass": true,
+      "min_bulk_d3": 1.0
+    }
+  ]
+}

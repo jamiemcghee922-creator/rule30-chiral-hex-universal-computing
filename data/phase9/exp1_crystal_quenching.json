@@ -1,0 +1,366 @@
+{
+  "experiment": "Phase 9 Exp 1 \u2014 Crystal Quenching, Finite-Pulse Threshold, and In-Lattice Discriminator Audit",
+  "lattice": {
+    "L": 8,
+    "H": 64,
+    "W": 48,
+    "N": 288,
+    "native_junctions": 128,
+    "live_junctions": 128
+  },
+  "protocol": {
+    "T_sim_1a": 720,
+    "t_open_1a": 160,
+    "tail_window_1a": [
+      656,
+      719
+    ],
+    "frozen_definition": "seam-0 / sectors 5 & 0 FROZEN under classify_hex_seam(..., seam_k=0, W)",
+    "zero_spoke_rotation_hacks": true,
+    "zero_external_observer": true,
+    "zero_manual_bit_flips_in_production_runs": true,
+    "diagnostic_external_controls": [
+      "1a-i/1a-ii externally gated Y_tap pulse-width sweep (t_open=160)",
+      "1b-i external source reset g[hA]=crystal at t=80"
+    ],
+    "bulk_d3_count": 20
+  },
+  "part_1a_diagnostic_pulse_S": {
+    "1": {
+      "tau": 1,
+      "n_trials": 16,
+      "frozen_count": 8,
+      "frozen_pct": 50.0,
+      "classes": {
+        "S": 8,
+        "FROZEN": 8
+      },
+      "pre_gate_seam0_S_asserted": true,
+      "max_pre_gate_hOut_err_seam3_coupling": 0.010417,
+      "min_ham_vs_crystal": 0.1875,
+      "max_ham_vs_crystal": 0.340278,
+      "min_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "2": {
+      "tau": 2,
+      "n_trials": 16,
+      "frozen_count": 16,
+      "frozen_pct": 100.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "pre_gate_seam0_S_asserted": true,
+      "max_pre_gate_hOut_err_seam3_coupling": 0.010417,
+      "min_ham_vs_crystal": 0.329861,
+      "max_ham_vs_crystal": 0.340278,
+      "min_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "4": {
+      "tau": 4,
+      "n_trials": 16,
+      "frozen_count": 16,
+      "frozen_pct": 100.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "pre_gate_seam0_S_asserted": true,
+      "max_pre_gate_hOut_err_seam3_coupling": 0.010417,
+      "min_ham_vs_crystal": 0.329861,
+      "max_ham_vs_crystal": 0.34375,
+      "min_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "8": {
+      "tau": 8,
+      "n_trials": 16,
+      "frozen_count": 16,
+      "frozen_pct": 100.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "pre_gate_seam0_S_asserted": true,
+      "max_pre_gate_hOut_err_seam3_coupling": 0.010417,
+      "min_ham_vs_crystal": 0.006944,
+      "max_ham_vs_crystal": 0.340278,
+      "min_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_frozen_core_diff_vs_inv_crystal": 1.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "16": {
+      "tau": 16,
+      "n_trials": 16,
+      "frozen_count": 16,
+      "frozen_pct": 100.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "pre_gate_seam0_S_asserted": true,
+      "max_pre_gate_hOut_err_seam3_coupling": 0.010417,
+      "min_ham_vs_crystal": 0.006944,
+      "max_ham_vs_crystal": 0.340278,
+      "min_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_frozen_core_diff_vs_inv_crystal": 1.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "32": {
+      "tau": 32,
+      "n_trials": 16,
+      "frozen_count": 16,
+      "frozen_pct": 100.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "pre_gate_seam0_S_asserted": true,
+      "max_pre_gate_hOut_err_seam3_coupling": 0.010417,
+      "min_ham_vs_crystal": 0.010417,
+      "max_ham_vs_crystal": 0.340278,
+      "min_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_frozen_core_diff_vs_inv_crystal": 1.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "64": {
+      "tau": 64,
+      "n_trials": 16,
+      "frozen_count": 16,
+      "frozen_pct": 100.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "pre_gate_seam0_S_asserted": true,
+      "max_pre_gate_hOut_err_seam3_coupling": 0.010417,
+      "min_ham_vs_crystal": 0.006944,
+      "max_ham_vs_crystal": 0.340278,
+      "min_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_frozen_core_diff_vs_inv_crystal": 1.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "128": {
+      "tau": 128,
+      "n_trials": 16,
+      "frozen_count": 16,
+      "frozen_pct": 100.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "pre_gate_seam0_S_asserted": true,
+      "max_pre_gate_hOut_err_seam3_coupling": 0.010417,
+      "min_ham_vs_crystal": 0.006944,
+      "max_ham_vs_crystal": 0.340278,
+      "min_frozen_core_diff_vs_inv_crystal": 0.0,
+      "max_frozen_core_diff_vs_inv_crystal": 1.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    }
+  },
+  "part_1a_diagnostic_pulse_AL_write1": {
+    "d0_tau1": {
+      "d_tap": 0,
+      "tau": 1,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d0_tau2": {
+      "d_tap": 0,
+      "tau": 2,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d0_tau4": {
+      "d_tap": 0,
+      "tau": 4,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d0_tau8": {
+      "d_tap": 0,
+      "tau": 8,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d0_tau16": {
+      "d_tap": 0,
+      "tau": 16,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d0_tau32": {
+      "d_tap": 0,
+      "tau": 32,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "FROZEN": 16
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d8_tau1": {
+      "d_tap": 8,
+      "tau": 1,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "A_L": 8,
+        "FROZEN": 8
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d8_tau2": {
+      "d_tap": 8,
+      "tau": 2,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "FROZEN": 12,
+        "A_L": 4
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d8_tau4": {
+      "d_tap": 8,
+      "tau": 4,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "A_L": 8,
+        "FROZEN": 8
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d8_tau8": {
+      "d_tap": 8,
+      "tau": 8,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "FROZEN": 12,
+        "A_L": 4
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d8_tau16": {
+      "d_tap": 8,
+      "tau": 16,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "FROZEN": 12,
+        "A_L": 4
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "d8_tau32": {
+      "d_tap": 8,
+      "tau": 32,
+      "n_trials": 16,
+      "S_count": 0,
+      "S_pct": 0.0,
+      "classes": {
+        "FROZEN": 12,
+        "A_L": 4
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    }
+  },
+  "part_1b_i_diagnostic_wire_persistence_external_reset_t80": {
+    "reset_tick": 80,
+    "eval_tick": 400,
+    "wire_hams_vs_crystal": [
+      0.441,
+      0.4826,
+      0.4653,
+      0.441
+    ],
+    "min_bulk_d3_lock": 1.0
+  },
+  "part_1b_ii_unclocked_maj_clamp": {
+    "S_silent_wire": {
+      "n_trials": 4,
+      "classes": {
+        "S": 4
+      },
+      "max_backprop_ham_A": null,
+      "min_bulk_d3_lock": 1.0
+    },
+    "CHAOS_p1_active_wire": {
+      "n_trials": 16,
+      "classes": {
+        "CHAOS_p1": 16
+      },
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    }
+  },
+  "part_1b_iii_unclocked_z2_inv_crystal_discriminator": {
+    "FROZEN_inv_on_101010_wire": {
+      "n_trials": 4,
+      "distinct_input_states": 4,
+      "wire_ignited": 4,
+      "wire_ignited_pct": 100.0,
+      "mean_arrival_t": 337.0,
+      "min_bulk_d3_lock_vs_inv_crystal": 1.0
+    },
+    "S_on_101010_wire": {
+      "n_trials": 4,
+      "distinct_input_states": 4,
+      "wire_ignited": 4,
+      "wire_ignited_pct": 100.0,
+      "mean_arrival_t": 145.5,
+      "min_bulk_d3_lock_vs_inv_crystal": 1.0
+    }
+  }
+}

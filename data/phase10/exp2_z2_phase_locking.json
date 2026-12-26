@@ -1,0 +1,618 @@
+{
+  "experiment": "Phase 10 Exp 2 \u2014 Z2 Phase-Locked (010101) Crystal Quenching & Wire-2 Entry Discriminators",
+  "lattice": {
+    "L": 8,
+    "H": 64,
+    "W": 48,
+    "N": 288,
+    "native_junctions": 128,
+    "live_junctions": 128
+  },
+  "protocol": {
+    "T_diag_2a": 720,
+    "t_open_2a": 160,
+    "tail_window_2a_diag": [
+      656,
+      719
+    ],
+    "T_prod": 560,
+    "tail_len": 64,
+    "zero_spoke_rotation_hacks": true,
+    "zero_external_observer": true,
+    "zero_manual_bit_flips_in_production_runs": true,
+    "diagnostic_external_controls": [
+      "2a diagnostic_pulses: externally gated Y_tap at t_open=160 for tau in {2, 4, 8, 16}"
+    ],
+    "bulk_d3_count": 20
+  },
+  "part_2a_010101_crystal_anchors": {
+    "anchors_0": {
+      "n_anchors": 0,
+      "silent_control": {
+        "n_trials": 4,
+        "classes": {
+          "S": 4
+        },
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_pulses": {
+        "2": {
+          "tau": 2,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 16
+          },
+          "frozen_010101_count": 0,
+          "frozen_101010_count": 16,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 0.9896,
+          "max_lk": 0.9896,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 3,
+          "max_oscillating_cells": 3
+        },
+        "4": {
+          "tau": 4,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 16
+          },
+          "frozen_010101_count": 0,
+          "frozen_101010_count": 16,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 0.9896,
+          "max_lk": 0.9896,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 3,
+          "max_oscillating_cells": 3
+        },
+        "8": {
+          "tau": 8,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 12,
+            "FROZEN_010101": 4
+          },
+          "frozen_010101_count": 4,
+          "frozen_101010_count": 12,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 0.9896,
+          "max_lk": 0.9896,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 3,
+          "max_oscillating_cells": 3
+        },
+        "16": {
+          "tau": 16,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 12,
+            "FROZEN_010101": 4
+          },
+          "frozen_010101_count": 4,
+          "frozen_101010_count": 12,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 0.9896,
+          "max_lk": 0.9896,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 3,
+          "max_oscillating_cells": 3
+        }
+      },
+      "production_unclocked_drive": {
+        "n_trials": 16,
+        "classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "anchors_1": {
+      "n_anchors": 1,
+      "silent_control": {
+        "n_trials": 4,
+        "classes": {
+          "S": 4
+        },
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_pulses": {
+        "2": {
+          "tau": 2,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 16
+          },
+          "frozen_010101_count": 0,
+          "frozen_101010_count": 16,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 0.9896,
+          "max_lk": 0.9896,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 3,
+          "max_oscillating_cells": 3
+        },
+        "4": {
+          "tau": 4,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 16
+          },
+          "frozen_010101_count": 0,
+          "frozen_101010_count": 16,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 0.9896,
+          "max_lk": 0.9896,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 3,
+          "max_oscillating_cells": 3
+        },
+        "8": {
+          "tau": 8,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 12,
+            "FROZEN_010101": 4
+          },
+          "frozen_010101_count": 4,
+          "frozen_101010_count": 12,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 0.9896,
+          "max_lk": 0.9896,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 3,
+          "max_oscillating_cells": 3
+        },
+        "16": {
+          "tau": 16,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 12,
+            "FROZEN_010101": 4
+          },
+          "frozen_010101_count": 4,
+          "frozen_101010_count": 12,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 0.9896,
+          "max_lk": 0.9896,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 3,
+          "max_oscillating_cells": 3
+        }
+      },
+      "production_unclocked_drive": {
+        "n_trials": 16,
+        "classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "anchors_2": {
+      "n_anchors": 2,
+      "silent_control": {
+        "n_trials": 4,
+        "classes": {
+          "S": 4
+        },
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_pulses": {
+        "2": {
+          "tau": 2,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 16
+          },
+          "frozen_010101_count": 0,
+          "frozen_101010_count": 16,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 1.0,
+          "max_lk": 1.0,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 0,
+          "max_oscillating_cells": 0
+        },
+        "4": {
+          "tau": 4,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 16
+          },
+          "frozen_010101_count": 0,
+          "frozen_101010_count": 16,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 1.0,
+          "max_lk": 1.0,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 0,
+          "max_oscillating_cells": 0
+        },
+        "8": {
+          "tau": 8,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 12,
+            "FROZEN_010101": 4
+          },
+          "frozen_010101_count": 4,
+          "frozen_101010_count": 12,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 1.0,
+          "max_lk": 1.0,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 0,
+          "max_oscillating_cells": 0
+        },
+        "16": {
+          "tau": 16,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 12,
+            "FROZEN_010101": 4
+          },
+          "frozen_010101_count": 4,
+          "frozen_101010_count": 12,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 1.0,
+          "max_lk": 1.0,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 0,
+          "max_oscillating_cells": 0
+        }
+      },
+      "production_unclocked_drive": {
+        "n_trials": 16,
+        "classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "anchors_4": {
+      "n_anchors": 4,
+      "silent_control": {
+        "n_trials": 4,
+        "classes": {
+          "S": 4
+        },
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_pulses": {
+        "2": {
+          "tau": 2,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 16
+          },
+          "frozen_010101_count": 0,
+          "frozen_101010_count": 16,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 1.0,
+          "max_lk": 1.0,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 0,
+          "max_oscillating_cells": 0
+        },
+        "4": {
+          "tau": 4,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 16
+          },
+          "frozen_010101_count": 0,
+          "frozen_101010_count": 16,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 1.0,
+          "max_lk": 1.0,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 0,
+          "max_oscillating_cells": 0
+        },
+        "8": {
+          "tau": 8,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 12,
+            "FROZEN_010101": 4
+          },
+          "frozen_010101_count": 4,
+          "frozen_101010_count": 12,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 1.0,
+          "max_lk": 1.0,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 0,
+          "max_oscillating_cells": 0
+        },
+        "16": {
+          "tau": 16,
+          "n_trials": 16,
+          "pre_gate_seam0_S_asserted": true,
+          "classes": {
+            "FROZEN_101010": 12,
+            "FROZEN_010101": 4
+          },
+          "frozen_010101_count": 4,
+          "frozen_101010_count": 12,
+          "max_backprop_ham_A": 0.0,
+          "min_bulk_d3_lock": 1.0,
+          "min_lk": 1.0,
+          "max_lk": 1.0,
+          "min_lk_L_sector5": 1.0,
+          "min_lk_R_sector0": 1.0,
+          "min_oscillating_cells": 0,
+          "max_oscillating_cells": 0
+        }
+      },
+      "production_unclocked_drive": {
+        "n_trials": 16,
+        "classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      }
+    }
+  },
+  "part_2b_wire2_entry_discriminators": {
+    "Baseline_30x6_XOR": {
+      "S": {
+        "n_trials": 4,
+        "wire_ignited": 4,
+        "wire_ignited_pct": 100.0,
+        "target_killed": 4,
+        "target_killed_pct": 100.0,
+        "mean_arrival_t": 146.0,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "wire_ignited": 4,
+        "wire_ignited_pct": 100.0,
+        "target_killed": 4,
+        "target_killed_pct": 100.0,
+        "mean_arrival_t": 145.0,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "wire_ignited": 1,
+        "wire_ignited_pct": 25.0,
+        "target_killed": 1,
+        "target_killed_pct": 25.0,
+        "mean_arrival_t": 145.0,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_4_2_alt_XOR": {
+      "S": {
+        "n_trials": 4,
+        "wire_ignited": 4,
+        "wire_ignited_pct": 100.0,
+        "target_killed": 4,
+        "target_killed_pct": 100.0,
+        "mean_arrival_t": 146.0,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "wire_ignited": 4,
+        "wire_ignited_pct": 100.0,
+        "target_killed": 4,
+        "target_killed_pct": 100.0,
+        "mean_arrival_t": 145.0,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "wire_ignited": 1,
+        "wire_ignited_pct": 25.0,
+        "target_killed": 1,
+        "target_killed_pct": 25.0,
+        "mean_arrival_t": 145.0,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Chiral_60_SW_Entry": {
+      "S": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "MAJ_Crystal_Gated_Entry": {
+      "S": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Offset_d8_XOR_Entry": {
+      "S": {
+        "n_trials": 4,
+        "wire_ignited": 4,
+        "wire_ignited_pct": 100.0,
+        "target_killed": 4,
+        "target_killed_pct": 100.0,
+        "mean_arrival_t": 142.5,
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "FROZEN_010101": {
+        "n_trials": 4,
+        "wire_ignited": 0,
+        "wire_ignited_pct": 0.0,
+        "target_killed": 0,
+        "target_killed_pct": 0.0,
+        "mean_arrival_t": null,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      },
+      "FROZEN_101010": {
+        "n_trials": 4,
+        "wire_ignited": 4,
+        "wire_ignited_pct": 100.0,
+        "target_killed": 4,
+        "target_killed_pct": 100.0,
+        "mean_arrival_t": 137.0,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      },
+      "CHAOS_p1": {
+        "n_trials": 4,
+        "wire_ignited": 4,
+        "wire_ignited_pct": 100.0,
+        "target_killed": 4,
+        "target_killed_pct": 100.0,
+        "mean_arrival_t": 141.75,
+        "max_backprop_ham_A": null,
+        "min_bulk_d3_lock": 1.0
+      }
+    }
+  }
+}

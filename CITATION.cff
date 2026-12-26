@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this paper or code package, please cite it as below.
+title: "Universal Combinational Boolean Computing in Pure Two-State Chiral Hexagonal Rule 30 / Rule 86 Cellular Automata"
+authors:
+  - family-names: McGhee
+    given-names: Jamie
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/jamiemcghee922-creator/rule30-chiral-hex-universal-computing"
+type: generic
+abstract: >-
+  A complete, self-timed universal combinational Boolean computing architecture
+  operating strictly in pure two-state {0, 1} Rule 30 / Rule 86 dynamics on 2D
+  chiral hexagonal torus lattices with 100% live native three-arm XOR/MAJ
+  Y-junctions, zero spoke-rotation hacks, and zero external clocks or readers.
+  Establishes crystal-walled chaos waveguides (minimum safe pitch d_wall = 2),
+  a zero-diode purely geometric 60-degree one-way corner, 4/4 exact 0-cell full
+  4-hop self-extinguishing wires, native breather-clocked depth-2 (320/320) and
+  depth-3 (96/96) NOR cascades, zero-crosstalk fan-out = 2 splitting (128/128),
+  and composite 3-NOR AND(A, B) (64/64), alongside proved obstructions and the
+  exact >= 20x20 torus footprint bound for 5-NOR XOR(A, B). No physical claim
+  is made.

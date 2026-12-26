@@ -1,0 +1,403 @@
+{
+  "experiment": "Phase 11 Exp 3 \u2014 10x10 2-Stage NOR->NOR Cascade Integration & Wire-2 Self-Extinction",
+  "lattice": {
+    "L": 10,
+    "H": 100,
+    "W": 48,
+    "N": 288,
+    "native_junctions": 200,
+    "live_junctions": 200,
+    "bulk_d3_count": 34
+  },
+  "protocol": {
+    "zero_spoke_rotation_hacks": true,
+    "zero_external_observer": true,
+    "zero_manual_bit_flips_in_production_runs": true,
+    "diagnostic_external_controls": [
+      "part_3b_diag_w2_quench (g[hMid]=crystal at t=160, eval t=900)"
+    ],
+    "T_sim": 800,
+    "T_diag": 900,
+    "t_cut": 160,
+    "tail_len": 64
+  },
+  "part_3a_unclocked_10x10_cascade": {
+    "Baseline_30x6_Cascade": {
+      "sector_rules": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "n_specialized_junctions": 18,
+      "NOR_NOR_0_0_0_exp0": {
+        "n_trials": 16,
+        "phase_design": "exact_16_pM_pO",
+        "expected_out": 0,
+        "pass_count": 16,
+        "pass_pct": 100.0,
+        "w2_ignited": 16,
+        "w2_hop_arrived": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.25,
+          191.25,
+          239.25
+        ],
+        "hMid_classes": {
+          "S": 16
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "NOR_NOR_1_0_0_exp1": {
+        "n_trials": 64,
+        "phase_design": "full_factorial_64_pA_pM_pO",
+        "expected_out": 1,
+        "pass_count": 0,
+        "pass_pct": 0.0,
+        "w2_ignited": 64,
+        "w2_hop_arrived": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.25,
+          191.25,
+          239.25
+        ],
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 64
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "NOR_NOR_1_1_0_exp1": {
+        "n_trials": 64,
+        "phase_design": "balanced_OA64_pA_pB_pM_pO",
+        "expected_out": 1,
+        "pass_count": 0,
+        "pass_pct": 0.0,
+        "w2_ignited": 64,
+        "w2_hop_arrived": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.25,
+          191.25,
+          239.25
+        ],
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 64
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Phase10_Mix42_alt_Cascade": {
+      "sector_rules": [
+        30,
+        30,
+        86,
+        30,
+        30,
+        86
+      ],
+      "n_specialized_junctions": 18,
+      "NOR_NOR_0_0_0_exp0": {
+        "n_trials": 16,
+        "phase_design": "exact_16_pM_pO",
+        "expected_out": 0,
+        "pass_count": 0,
+        "pass_pct": 0.0,
+        "w2_ignited": 0,
+        "w2_hop_arrived": [
+          16,
+          16,
+          0,
+          0
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.75,
+          null,
+          null
+        ],
+        "hMid_classes": {
+          "S": 16
+        },
+        "hOut_classes": {
+          "S": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "NOR_NOR_1_0_0_exp1": {
+        "n_trials": 64,
+        "phase_design": "full_factorial_64_pA_pM_pO",
+        "expected_out": 1,
+        "pass_count": 64,
+        "pass_pct": 100.0,
+        "w2_ignited": 0,
+        "w2_hop_arrived": [
+          64,
+          64,
+          0,
+          0
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.75,
+          null,
+          null
+        ],
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "S": 64
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "NOR_NOR_1_1_0_exp1": {
+        "n_trials": 64,
+        "phase_design": "balanced_OA64_pA_pB_pM_pO",
+        "expected_out": 1,
+        "pass_count": 64,
+        "pass_pct": 100.0,
+        "w2_ignited": 0,
+        "w2_hop_arrived": [
+          64,
+          64,
+          0,
+          0
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.75,
+          null,
+          null
+        ],
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "S": 64
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Phase11_DampFuse_s24_Cascade": {
+      "sector_rules": [
+        30,
+        30,
+        86,
+        30,
+        86,
+        30
+      ],
+      "n_specialized_junctions": 38,
+      "NOR_NOR_0_0_0_exp0": {
+        "n_trials": 16,
+        "phase_design": "exact_16_pM_pO",
+        "expected_out": 0,
+        "pass_count": 16,
+        "pass_pct": 100.0,
+        "w2_ignited": 16,
+        "w2_hop_arrived": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          49.75,
+          99.0,
+          148.0
+        ],
+        "hMid_classes": {
+          "S": 16
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "NOR_NOR_1_0_0_exp1": {
+        "n_trials": 64,
+        "phase_design": "full_factorial_64_pA_pM_pO",
+        "expected_out": 1,
+        "pass_count": 0,
+        "pass_pct": 0.0,
+        "w2_ignited": 64,
+        "w2_hop_arrived": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          49.75,
+          99.0,
+          148.0
+        ],
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 64
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "NOR_NOR_1_1_0_exp1": {
+        "n_trials": 64,
+        "phase_design": "balanced_OA64_pA_pB_pM_pO",
+        "expected_out": 1,
+        "pass_count": 0,
+        "pass_pct": 0.0,
+        "w2_ignited": 64,
+        "w2_hop_arrived": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          49.75,
+          99.0,
+          148.0
+        ],
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 64
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      }
+    }
+  },
+  "part_3b_diagnostic_w2_quench": {
+    "Baseline_30x6_Cascade": {
+      "is_diagnostic_control": true,
+      "t_cut": 160,
+      "T_diag": 900,
+      "n_trials": 4,
+      "exact_full_4hop_w2_crystal_ext": 0,
+      "t_full_ext_per_phase": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "residual_w2_cells_of_1152": [
+        598,
+        561,
+        569,
+        535
+      ],
+      "mean_w2_crystal_pct": 50.8898,
+      "mean_w2_hop_p1_lock": [
+        0.5033,
+        0.5002,
+        0.5055,
+        0.5018
+      ],
+      "mean_w2_hop_ham_to_crystal": [
+        0.481771,
+        0.477431,
+        0.518229,
+        0.486979
+      ],
+      "min_bulk_d3_lock": 1.0,
+      "max_backprop_ham_A": 0.0,
+      "max_backprop_ham_B1": 0.0,
+      "max_backprop_ham_B2": 0.0
+    },
+    "Phase11_DampFuse_s24_Cascade": {
+      "is_diagnostic_control": true,
+      "t_cut": 160,
+      "T_diag": 900,
+      "n_trials": 4,
+      "exact_full_4hop_w2_crystal_ext": 0,
+      "t_full_ext_per_phase": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "residual_w2_cells_of_1152": [
+        164,
+        50,
+        251,
+        11
+      ],
+      "mean_w2_crystal_pct": 89.6701,
+      "mean_w2_hop_p1_lock": [
+        0.9948,
+        0.9145,
+        0.9137,
+        0.8555
+      ],
+      "mean_w2_hop_ham_to_crystal": [
+        0.083333,
+        0.101562,
+        0.090278,
+        0.138021
+      ],
+      "min_bulk_d3_lock": 1.0,
+      "max_backprop_ham_A": 0.0,
+      "max_backprop_ham_B1": 0.0,
+      "max_backprop_ham_B2": 0.0
+    }
+  }
+}

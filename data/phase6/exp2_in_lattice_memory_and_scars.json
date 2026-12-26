@@ -1,0 +1,1185 @@
+{
+  "params": {
+    "L": 6,
+    "W_primary": 32
+  },
+  "part_2a_in_lattice_SET": {
+    "8": {
+      "all_16_S": 0,
+      "sync_4_S": 0,
+      "hC_classes": {
+        "FROZEN": 16
+      },
+      "hA_hB_classes": {
+        "FROZEN|FROZEN": 16
+      },
+      "passing_pairs_detail": []
+    },
+    "16": {
+      "all_16_S": 0,
+      "sync_4_S": 0,
+      "hC_classes": {
+        "FROZEN": 15,
+        "CHAOS_p1": 1
+      },
+      "hA_hB_classes": {
+        "FROZEN|FROZEN": 15,
+        "FROZEN|CHAOS_p1": 1
+      },
+      "passing_pairs_detail": []
+    },
+    "32": {
+      "all_16_S": 0,
+      "sync_4_S": 0,
+      "hC_classes": {
+        "FROZEN": 16
+      },
+      "hA_hB_classes": {
+        "FROZEN|FROZEN": 16
+      },
+      "passing_pairs_detail": []
+    },
+    "64": {
+      "all_16_S": 1,
+      "sync_4_S": 1,
+      "hC_classes": {
+        "FROZEN": 15,
+        "S": 1
+      },
+      "hA_hB_classes": {
+        "FROZEN|FROZEN": 15,
+        "CHAOS_p1|CHAOS_p1": 1
+      },
+      "passing_pairs_detail": [
+        {
+          "pA": 1,
+          "pB": 1,
+          "hA": "CHAOS_p1",
+          "hB": "CHAOS_p1",
+          "hC": "S"
+        }
+      ]
+    },
+    "128": {
+      "all_16_S": 2,
+      "sync_4_S": 1,
+      "hC_classes": {
+        "FROZEN": 14,
+        "S": 2
+      },
+      "hA_hB_classes": {
+        "FROZEN|FROZEN": 14,
+        "CHAOS_p1|CHAOS_p1": 2
+      },
+      "passing_pairs_detail": [
+        {
+          "pA": 0,
+          "pB": 1,
+          "hA": "CHAOS_p1",
+          "hB": "CHAOS_p1",
+          "hC": "S"
+        },
+        {
+          "pA": 1,
+          "pB": 1,
+          "hA": "CHAOS_p1",
+          "hB": "CHAOS_p1",
+          "hC": "S"
+        }
+      ]
+    }
+  },
+  "part_2b_scar_phase_law_W32": {
+    "1bit_dx0": {
+      "scar_free_of_16": 2,
+      "set2_xor_of_16": 4,
+      "set2_abs_of_16": 4,
+      "by_eff_phase": {
+        "0": {
+          "scar_free_of_4": 2,
+          "mean_hA_dw": 0.0013,
+          "mean_torus_dw": 0.00018,
+          "set2_xor_of_4": 4,
+          "set2_abs_of_4": 4
+        },
+        "1": {
+          "scar_free_of_4": 0,
+          "mean_hA_dw": 0.2917,
+          "mean_torus_dw": 0.02322,
+          "set2_xor_of_4": 0,
+          "set2_abs_of_4": 0
+        },
+        "2": {
+          "scar_free_of_4": 0,
+          "mean_hA_dw": 0.2904,
+          "mean_torus_dw": 0.02329,
+          "set2_xor_of_4": 0,
+          "set2_abs_of_4": 0
+        },
+        "3": {
+          "scar_free_of_4": 0,
+          "mean_hA_dw": 0.2943,
+          "mean_torus_dw": 0.0234,
+          "set2_xor_of_4": 0,
+          "set2_abs_of_4": 0
+        }
+      },
+      "matrix": [
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 0,
+          "dt": 0,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.00521,
+          "hC_domain_wall": 0.00521,
+          "torus_mean_dw": 0.00029,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 0,
+          "dt": 1,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.28646,
+          "hB_domain_wall": 0.15625,
+          "hC_domain_wall": 0.19792,
+          "torus_mean_dw": 0.02271,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 0,
+          "dt": 2,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.28646,
+          "hB_domain_wall": 0.15625,
+          "hC_domain_wall": 0.19792,
+          "torus_mean_dw": 0.023,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 0,
+          "dt": 3,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.3125,
+          "hB_domain_wall": 0.1875,
+          "hC_domain_wall": 0.19271,
+          "torus_mean_dw": 0.02517,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 1,
+          "dt": 0,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.28646,
+          "hB_domain_wall": 0.15104,
+          "hC_domain_wall": 0.19792,
+          "torus_mean_dw": 0.02286,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 1,
+          "dt": 1,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.28646,
+          "hB_domain_wall": 0.15104,
+          "hC_domain_wall": 0.19271,
+          "torus_mean_dw": 0.02271,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 1,
+          "dt": 2,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.28125,
+          "hB_domain_wall": 0.14583,
+          "hC_domain_wall": 0.19271,
+          "torus_mean_dw": 0.02214,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 1,
+          "dt": 3,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 2,
+          "dt": 0,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.29167,
+          "hB_domain_wall": 0.15625,
+          "hC_domain_wall": 0.19271,
+          "torus_mean_dw": 0.02329,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 2,
+          "dt": 1,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.29167,
+          "hB_domain_wall": 0.15625,
+          "hC_domain_wall": 0.19271,
+          "torus_mean_dw": 0.023,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 2,
+          "dt": 2,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.00521,
+          "hB_domain_wall": 0.00521,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.00043,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 2,
+          "dt": 3,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.29688,
+          "hB_domain_wall": 0.16667,
+          "hC_domain_wall": 0.19792,
+          "torus_mean_dw": 0.02373,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 3,
+          "dt": 0,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.29167,
+          "hB_domain_wall": 0.16146,
+          "hC_domain_wall": 0.19271,
+          "torus_mean_dw": 0.02329,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 3,
+          "dt": 1,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 3,
+          "dt": 2,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.29688,
+          "hB_domain_wall": 0.16667,
+          "hC_domain_wall": 0.19792,
+          "torus_mean_dw": 0.02358,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx0",
+          "phi0": 3,
+          "dt": 3,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.29688,
+          "hB_domain_wall": 0.17188,
+          "hC_domain_wall": 0.19271,
+          "torus_mean_dw": 0.02416,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        }
+      ]
+    },
+    "1bit_dx_m1": {
+      "scar_free_of_16": 5,
+      "set2_xor_of_16": 12,
+      "set2_abs_of_16": 12,
+      "by_eff_phase": {
+        "0": {
+          "scar_free_of_4": 0,
+          "mean_hA_dw": 0.2891,
+          "mean_torus_dw": 0.0234,
+          "set2_xor_of_4": 0,
+          "set2_abs_of_4": 0
+        },
+        "1": {
+          "scar_free_of_4": 3,
+          "mean_hA_dw": 0.0039,
+          "mean_torus_dw": 0.00033,
+          "set2_xor_of_4": 4,
+          "set2_abs_of_4": 4
+        },
+        "2": {
+          "scar_free_of_4": 1,
+          "mean_hA_dw": 0.0026,
+          "mean_torus_dw": 0.00051,
+          "set2_xor_of_4": 4,
+          "set2_abs_of_4": 4
+        },
+        "3": {
+          "scar_free_of_4": 1,
+          "mean_hA_dw": 0.0052,
+          "mean_torus_dw": 0.00065,
+          "set2_xor_of_4": 4,
+          "set2_abs_of_4": 4
+        }
+      },
+      "matrix": [
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 0,
+          "dt": 0,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.28125,
+          "hB_domain_wall": 0.15104,
+          "hC_domain_wall": 0.19792,
+          "torus_mean_dw": 0.02271,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 0,
+          "dt": 1,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 0,
+          "dt": 2,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.01042,
+          "torus_mean_dw": 0.00087,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 0,
+          "dt": 3,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 1,
+          "dt": 0,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 1,
+          "dt": 1,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 1,
+          "dt": 2,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.01042,
+          "torus_mean_dw": 0.00087,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 1,
+          "dt": 3,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.28646,
+          "hB_domain_wall": 0.15625,
+          "hC_domain_wall": 0.19792,
+          "torus_mean_dw": 0.023,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 2,
+          "dt": 0,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.01042,
+          "hB_domain_wall": 0.01042,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.00087,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 2,
+          "dt": 1,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.01042,
+          "hB_domain_wall": 0.01042,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.00087,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 2,
+          "dt": 2,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.29167,
+          "hB_domain_wall": 0.16146,
+          "hC_domain_wall": 0.19792,
+          "torus_mean_dw": 0.02344,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 2,
+          "dt": 3,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.01562,
+          "hB_domain_wall": 0.01562,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0013,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 3,
+          "dt": 0,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.01042,
+          "hB_domain_wall": 0.01042,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.00087,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 3,
+          "dt": 1,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.29688,
+          "hB_domain_wall": 0.17708,
+          "hC_domain_wall": 0.19792,
+          "torus_mean_dw": 0.02445,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 3,
+          "dt": 2,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "1bit_dx_m1",
+          "phi0": 3,
+          "dt": 3,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.00521,
+          "hC_domain_wall": 0.00521,
+          "torus_mean_dw": 0.00029,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        }
+      ]
+    },
+    "xor_collision_S_p0": {
+      "scar_free_of_16": 5,
+      "set2_xor_of_16": 11,
+      "set2_abs_of_16": 11,
+      "by_eff_phase": {
+        "0": {
+          "scar_free_of_4": 2,
+          "mean_hA_dw": 0.0013,
+          "mean_torus_dw": 0.00033,
+          "set2_xor_of_4": 4,
+          "set2_abs_of_4": 4
+        },
+        "1": {
+          "scar_free_of_4": 2,
+          "mean_hA_dw": 0.0039,
+          "mean_torus_dw": 0.00047,
+          "set2_xor_of_4": 4,
+          "set2_abs_of_4": 4
+        },
+        "2": {
+          "scar_free_of_4": 1,
+          "mean_hA_dw": 0.0221,
+          "mean_torus_dw": 0.00184,
+          "set2_xor_of_4": 3,
+          "set2_abs_of_4": 3
+        },
+        "3": {
+          "scar_free_of_4": 0,
+          "mean_hA_dw": 0.095,
+          "mean_torus_dw": 0.00615,
+          "set2_xor_of_4": 0,
+          "set2_abs_of_4": 0
+        }
+      },
+      "matrix": [
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 0,
+          "dt": 0,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.01042,
+          "torus_mean_dw": 0.00087,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 0,
+          "dt": 1,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 0,
+          "dt": 2,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.01042,
+          "torus_mean_dw": 0.00087,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 0,
+          "dt": 3,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "CHAOS_p1",
+          "post_reset_hB": "CHAOS_p1",
+          "post_reset_hC": "CHAOS_p1",
+          "hA_domain_wall": 0.11979,
+          "hB_domain_wall": 0.11458,
+          "hC_domain_wall": 0.06771,
+          "torus_mean_dw": 0.00984,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 1,
+          "dt": 0,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 1,
+          "dt": 1,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 1,
+          "dt": 2,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.08333,
+          "hB_domain_wall": 0.08333,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.00463,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 1,
+          "dt": 3,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 2,
+          "dt": 0,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.01042,
+          "hB_domain_wall": 0.01042,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.00087,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 2,
+          "dt": 1,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.09375,
+          "hB_domain_wall": 0.09375,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0055,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 2,
+          "dt": 2,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.00521,
+          "hB_domain_wall": 0.00521,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.00043,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 2,
+          "dt": 3,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.01562,
+          "hB_domain_wall": 0.02083,
+          "hC_domain_wall": 0.00521,
+          "torus_mean_dw": 0.00159,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 3,
+          "dt": 0,
+          "eff_reset_phase": 3,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.08333,
+          "hB_domain_wall": 0.08333,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.00463,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 3,
+          "dt": 1,
+          "eff_reset_phase": 0,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.0,
+          "hC_domain_wall": 0.0,
+          "torus_mean_dw": 0.0,
+          "scar_free": true,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 3,
+          "dt": 2,
+          "eff_reset_phase": 1,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.0,
+          "hB_domain_wall": 0.00521,
+          "hC_domain_wall": 0.00521,
+          "torus_mean_dw": 0.00029,
+          "scar_free": false,
+          "set2_xor_4bit": "S",
+          "set2_abs_12bit": "S"
+        },
+        {
+          "W": 32,
+          "proto": "xor_collision_S_p0",
+          "phi0": 3,
+          "dt": 3,
+          "eff_reset_phase": 2,
+          "post_reset_hA": "FROZEN",
+          "post_reset_hB": "FROZEN",
+          "post_reset_hC": "FROZEN",
+          "hA_domain_wall": 0.07812,
+          "hB_domain_wall": 0.07812,
+          "hC_domain_wall": 0.01562,
+          "torus_mean_dw": 0.00564,
+          "scar_free": false,
+          "set2_xor_4bit": "FROZEN",
+          "set2_abs_12bit": "FROZEN"
+        }
+      ]
+    }
+  },
+  "part_2b_defect_permanence_W32": {
+    "1bit_dx0_phi0_2_dt_2": {
+      "T_after_500": {
+        "hA_dw": 0.00521,
+        "hA_defect_cells": 1
+      },
+      "T_after_2000": {
+        "hA_dw": 0.00521,
+        "hA_defect_cells": 1
+      }
+    },
+    "1bit_dx_m1_phi0_2_dt_3": {
+      "T_after_500": {
+        "hA_dw": 0.01562,
+        "hA_defect_cells": 3
+      },
+      "T_after_2000": {
+        "hA_dw": 0.01562,
+        "hA_defect_cells": 3
+      }
+    }
+  },
+  "part_2b_finite_size": {
+    "W24": {
+      "1bit_dx0": {
+        "scar_free_of_16": 2,
+        "set2_abs_of_16": 7,
+        "by_eff_phase": {
+          "0": {
+            "scar_free_of_4": 2,
+            "mean_hA_dw": 0.0035,
+            "mean_torus_dw": 0.00039,
+            "set2_xor_of_4": 4,
+            "set2_abs_of_4": 4
+          },
+          "1": {
+            "scar_free_of_4": 0,
+            "mean_hA_dw": 0.2014,
+            "mean_torus_dw": 0.0163,
+            "set2_xor_of_4": 1,
+            "set2_abs_of_4": 1
+          },
+          "2": {
+            "scar_free_of_4": 0,
+            "mean_hA_dw": 0.2031,
+            "mean_torus_dw": 0.01572,
+            "set2_xor_of_4": 1,
+            "set2_abs_of_4": 1
+          },
+          "3": {
+            "scar_free_of_4": 0,
+            "mean_hA_dw": 0.2066,
+            "mean_torus_dw": 0.01567,
+            "set2_xor_of_4": 1,
+            "set2_abs_of_4": 1
+          }
+        }
+      },
+      "1bit_dx_m1": {
+        "scar_free_of_16": 2,
+        "set2_abs_of_16": 9,
+        "by_eff_phase": {
+          "0": {
+            "scar_free_of_4": 0,
+            "mean_hA_dw": 0.2691,
+            "mean_torus_dw": 0.02141,
+            "set2_xor_of_4": 0,
+            "set2_abs_of_4": 0
+          },
+          "1": {
+            "scar_free_of_4": 0,
+            "mean_hA_dw": 0.0712,
+            "mean_torus_dw": 0.00656,
+            "set2_xor_of_4": 3,
+            "set2_abs_of_4": 3
+          },
+          "2": {
+            "scar_free_of_4": 0,
+            "mean_hA_dw": 0.0729,
+            "mean_torus_dw": 0.00637,
+            "set2_xor_of_4": 3,
+            "set2_abs_of_4": 3
+          },
+          "3": {
+            "scar_free_of_4": 2,
+            "mean_hA_dw": 0.0712,
+            "mean_torus_dw": 0.00545,
+            "set2_xor_of_4": 3,
+            "set2_abs_of_4": 3
+          }
+        }
+      }
+    },
+    "W48": {
+      "1bit_dx0": {
+        "scar_free_of_16": 4,
+        "set2_abs_of_16": 4,
+        "by_eff_phase": {
+          "0": {
+            "scar_free_of_4": 4,
+            "mean_hA_dw": 0.0,
+            "mean_torus_dw": 0.0,
+            "set2_xor_of_4": 4,
+            "set2_abs_of_4": 4
+          },
+          "1": {
+            "scar_free_of_4": 0,
+            "mean_hA_dw": 0.3038,
+            "mean_torus_dw": 0.02452,
+            "set2_xor_of_4": 0,
+            "set2_abs_of_4": 0
+          },
+          "2": {
+            "scar_free_of_4": 0,
+            "mean_hA_dw": 0.3047,
+            "mean_torus_dw": 0.02479,
+            "set2_xor_of_4": 0,
+            "set2_abs_of_4": 0
+          },
+          "3": {
+            "scar_free_of_4": 0,
+            "mean_hA_dw": 0.3003,
+            "mean_torus_dw": 0.02411,
+            "set2_xor_of_4": 0,
+            "set2_abs_of_4": 0
+          }
+        }
+      },
+      "1bit_dx_m1": {
+        "scar_free_of_16": 7,
+        "set2_abs_of_16": 12,
+        "by_eff_phase": {
+          "0": {
+            "scar_free_of_4": 0,
+            "mean_hA_dw": 0.3012,
+            "mean_torus_dw": 0.0244,
+            "set2_xor_of_4": 0,
+            "set2_abs_of_4": 0
+          },
+          "1": {
+            "scar_free_of_4": 1,
+            "mean_hA_dw": 0.0078,
+            "mean_torus_dw": 0.00065,
+            "set2_xor_of_4": 4,
+            "set2_abs_of_4": 4
+          },
+          "2": {
+            "scar_free_of_4": 4,
+            "mean_hA_dw": 0.0,
+            "mean_torus_dw": 0.0,
+            "set2_xor_of_4": 4,
+            "set2_abs_of_4": 4
+          },
+          "3": {
+            "scar_free_of_4": 2,
+            "mean_hA_dw": 0.0078,
+            "mean_torus_dw": 0.00077,
+            "set2_xor_of_4": 4,
+            "set2_abs_of_4": 4
+          }
+        }
+      }
+    }
+  }
+}

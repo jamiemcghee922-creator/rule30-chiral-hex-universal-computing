@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Universal Combinational Boolean Computing in Pure Two-State Chiral Hexagonal Rule 30 / Rule 86 Cellular Automata</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 17mm 19mm 17mm;
+    @top-left {
+      content: "McGhee (2026) — Unified Flagship Paper 5 (Phases 6–13)";
+      font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+      font-size: 7.5pt;
+      color: #64748b;
+    }
+    @top-right {
+      content: "Pure 2-State Chiral Hexagonal Rule 30 / Rule 86 Computing";
+      font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+      font-size: 7.5pt;
+      color: #64748b;
+    }
+    @bottom-center {
+      content: "Page " counter(page) " of " counter(pages);
+      font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+      font-size: 8pt;
+      color: #475569;
+    }
+  }
+  @page :first {
+    @top-left { content: none; }
+    @top-right { content: none; }
+  }
+  body {
+    font-family: "Liberation Serif", Georgia, "Times New Roman", serif;
+    font-size: 9.8pt;
+    line-height: 1.44;
+    color: #1e293b;
+    margin: 0;
+    padding: 0;
+  }
+  .paper-header {
+    border-bottom: 1.5pt solid #0f172a;
+    padding-bottom: 10pt;
+    margin-bottom: 12pt;
+  }
+  .paper-kicker {
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 7.5pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #1d4ed8;
+    margin-bottom: 5pt;
+  }
+  h1 {
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 16.5pt;
+    line-height: 1.2;
+    color: #0f172a;
+    margin: 0 0 6pt 0;
+  }
+  .subtitle {
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 9.6pt;
+    color: #334155;
+    margin: 0 0 8pt 0;
+    font-style: italic;
+  }
+  .meta-bar {
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 8.3pt;
+    color: #334155;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2pt 14pt;
+    background: #f8fafc;
+    border: 0.6pt solid #cbd5e1;
+    border-radius: 3px;
+    padding: 6pt 9pt;
+  }
+  .abstract-box {
+    background: #f8fafc;
+    border-left: 3pt solid #1d4ed8;
+    padding: 8pt 11pt;
+    margin: 10pt 0 12pt 0;
+    font-size: 9.2pt;
+  }
+  .abstract-box h2 {
+    margin-top: 0;
+    border: none;
+    padding: 0;
+    font-size: 10.5pt;
+    color: #1d4ed8;
+  }
+  .caveat-box {
+    background: #fffbeb;
+    border: 0.8pt solid #f59e0b;
+    border-left: 3pt solid #d97706;
+    border-radius: 3px;
+    padding: 8pt 11pt;
+    margin: 10pt 0 14pt 0;
+    break-inside: avoid;
+  }
+  .caveat-box h2 {
+    margin-top: 0;
+    border: none;
+    padding: 0;
+    font-size: 10.5pt;
+    color: #92400e;
+  }
+  h2 {
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 12pt;
+    color: #0f172a;
+    border-bottom: 0.8pt solid #cbd5e1;
+    padding-bottom: 2.5pt;
+    margin: 15pt 0 6pt 0;
+    break-after: avoid;
+  }
+  h3 {
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 10.4pt;
+    color: #1e3a8a;
+    margin: 11pt 0 4pt 0;
+    break-after: avoid;
+  }
+  h4 {
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 9.6pt;
+    color: #0f172a;
+    margin: 9pt 0 3pt 0;
+    break-after: avoid;
+  }
+  p {
+    margin: 0 0 6.5pt 0;
+    text-align: justify;
+  }
+  ul, ol {
+    margin: 3pt 0 7pt 0;
+    padding-left: 16pt;
+  }
+  li {
+    margin-bottom: 3pt;
+  }
+  code {
+    font-family: "Liberation Mono", "DejaVu Sans Mono", monospace;
+    font-size: 8.3pt;
+    background: #f1f5f9;
+    padding: 0.5pt 2.5pt;
+    border-radius: 2px;
+    color: #0f172a;
+  }
+  .table-wrap {
+    margin: 8pt 0 10pt 0;
+    break-inside: avoid;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 7.7pt;
+    line-height: 1.3;
+  }
+  thead th {
+    background: #f1f5f9;
+    color: #0f172a;
+    font-weight: 700;
+    border-top: 1.2pt solid #0f172a;
+    border-bottom: 0.9pt solid #475569;
+    padding: 4pt 4.5pt;
+  }
+  tbody td {
+    border-bottom: 0.4pt solid #cbd5e1;
+    padding: 3.5pt 4.5pt;
+    vertical-align: top;
+  }
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+  tbody tr:last-child td {
+    border-bottom: 1.2pt solid #0f172a;
+  }
+  figure {
+    margin: 10pt 0 11pt 0;
+    padding: 6pt;
+    border: 0.6pt solid #cbd5e1;
+    border-radius: 3px;
+    background: #ffffff;
+    text-align: center;
+    break-inside: avoid;
+  }
+  figure img {
+    max-width: 100%;
+    max-height: 112mm;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 5pt auto;
+  }
+  figcaption {
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 8pt;
+    color: #334155;
+    text-align: left;
+    line-height: 1.35;
+  }
+</style>
+</head>
+<body>
+<header class="paper-header">
+<div class="paper-kicker">UNIFIED FLAGSHIP PAPER 5 &nbsp;&middot;&nbsp; PHASES 6&ndash;13 &nbsp;&middot;&nbsp; CLEAN-ROOM AUDITED</div>
+<h1>Universal Combinational Boolean Computing in Pure Two-State Chiral Hexagonal Rule 30 / Rule 86 Cellular Automata</h1>
+<p class="subtitle">Crystal-Walled Chaos Waveguides, Zero-Diode 60° One-Way Corners, Exact Self-Extinguishing Wires, Breather-Clocked Depth-3 NOR Cascades, and Zero-Crosstalk Fan-Out = 2 Splitting</p>
+<div class="meta-bar"><div><strong>Author:</strong> Jamie McGhee (<code>jamiemcghee922-creator</code>), Darwin, NT, Australia</div><div><strong>Date:</strong> December 2026</div><div><strong>Status:</strong> Private Draft Flagship Paper 5 (Unified Phases 6–13; Clean-Room Audited)</div><div><strong>Physical Claims:</strong> None. This paper studies discrete deterministic two-state cellular automata on 2D hexagonal torus lattices.</div></div>
+</header>
+<div class="abstract-box"><h2>Abstract</h2>
+<p>Elementary cellular automaton Rule 30 and its left–right mirror Rule 86 are canonical benchmarks of deterministic one-dimensional chaos, widely treated as pseudorandom generators rather than controllable circuit substrates. Building on our published foundation establishing the 36-generation obstruction and chiral alternating Rule 30 / Rule 86 hexagonal lattices (Papers 1–4), we construct and exhaustively verify a complete, self-timed, <strong>universal combinational Boolean computing architecture</strong> operating strictly within pure two-state <code>{0, 1}</code> Rule 30 / Rule 86 dynamics on 2D honeycomb tori, with zero spoke-rotation hacks (<code>0</code> <code>np.roll</code>), 100% live native three-arm <code>XOR</code>/<code>MAJ</code> Y-junctions, and zero external Python clocks or signal readers.</p>
+<p>Across eight independently audited experimental phases (Phases 6–13), we establish every primitive required for arbitrary finite-depth combinational logic: (1) a complementary crystal-scar parity law (<code>4/16</code> vs <code>12/16</code> at <code>W = 32, 48</code>, breaking down at <code>W = 24</code>); (2) an engineered two-junction directional diode (<code>0.000000</code> every-tick back-propagation, <code>16/16</code> source survival); (3) unclocked single-stage <code>NOT</code> (<code>20/20 = 100.00%</code>), <code>NOR</code> (<code>100/100 = 100.00%</code>), and <code>120°</code> Z-bend routing (<code>64/64</code>); (4) a <strong>zero-diode, purely geometric <code>60°</code> chiral one-way corner</strong> (<code>16/16</code> forward at <code>97.25</code> ticks vs <code>0/16</code> reverse through <code>T = 1500</code> across <code>128</code> symmetric native junctions) alongside an exact minimum safe parallel wire pitch of <code>d_wall = 2</code> crystal hexagons (<code>0/64</code> crosstalk vs <code>64/64</code> leak at <code>d_wall = 1</code>); (5) a unique 64-rule mixed wire <code>Mix_4_2_s24 = (30,30,86,30,86,30)</code> with asymmetric <code>MAJ</code> cladding echo sinks and <code>Y_inA</code> offset <code>d = 5</code> achieving <strong><code>4/4 (100.000%)</code> exact 0-cell full 4-hop crystal extinction</strong> (<code>[0,0,0,0]</code> residual cells of <code>1,152</code>, stable to <code>T = 1500</code>); (6) a native breather-clocked <code>MAJ</code> stage-gating architecture with chiral seam-1 drainage achieving <strong><code>320/320 (100.00%)</code></strong> all-in-lattice depth-2 <code>NOR -&gt; NOR</code> on <code>12×12</code> (<code>288/288</code> live junctions); and (7) closure of both remaining universality loopholes in Phase 13 — <strong>inductive depth-3 <code>NOR1 -&gt; NOR2 -&gt; NOR3</code></strong> paced by a single staggered native clock tree (<code>96/96 = 100.00%</code>, margins <code>&gt;= 27</code> and <code>&gt;= 82</code> ticks, plus <code>32/32</code> adversarial stress checks), <strong>zero-crosstalk in-lattice fan-out = 2 splitting</strong> driving two simultaneous <code>NOR</code> gates (<code>128/128 = 100.00%</code>, all <code>8/8</code> truth-table rows, <code>0.000000</code> crosstalk), and a <strong>composite 3-<code>NOR</code> <code>AND(A, B) = NOR(NOT A, NOT B)</code></strong> (<code>64/64 = 100.00%</code>, all <code>4/4</code> rows, margins <code>&gt;= 122</code> and <code>&gt;= 805</code> ticks). We also document every proved negative result, including the <code>Z_2</code> <code>101010</code> static relay obstruction (<code>0/64</code>), the hexagonal symmetry obstruction against differential delay-<code>XOR</code> (<code>0/6</code>), and the exact <code>16×16</code> torus footprint bound showing that true 5-<code>NOR</code> <code>XOR(A, B)</code> at <code>d_wall &gt;= 2</code> requires a <code>&gt;= 20×20</code> torus.</p>
+</div>
+<div class="caveat-box"><h2>1. Scope &amp; Honest Caveats</h2>
+<p>To keep the scientific boundary unambiguous for referees and independent replicators, we state two scope caveats upfront:</p>
+<ol>
+<li><strong>Not a solution to Wolfram's 1D Rule 30 Prizes.</strong> Wolfram's Rule 30 Prizes concern the asymptotic statistics and predictability of the untouched 1D Rule 30 centre column from a single black cell. Our breakthrough is a <strong>2D coupled Rule 30 / Rule 86 hexagonal computing architecture</strong>, not a solution to the 1D Rule 30 Prizes.</li>
+<li><strong>Engineered local 3-arm Y-junctions.</strong> While every hexagon evolves strictly under pure 2-state <code>{0, 1}</code> Rule 30 or Rule 86 and every junction is 100% local, live, and inside the lattice (zero <code>np.roll</code>, zero disabled <code>(False, False, False)</code> junctions, zero external Python clocks or signal readers), circuits are laid out by choosing local <code>XOR</code> or <code>MAJ</code> rules and directional write masks at specific honeycomb Y-junctions — analogous to etching copper traces and vias onto a uniform silicon substrate, rather than computing on a spatially homogeneous unpatterned grid.</li>
+</ol>
+</div>
+<h2>2. Prior Work &amp; Literature Positioning</h2>
+<h3>2.1 Author's Published Foundation</h3>
+<p>This paper unifies Phases 6–13 of our honeycomb computing program into one flagship Paper 5 (superseding and folding in the earlier held Phases 6–8 draft). It builds directly on five published repositories archived on Zenodo:</p>
+<ul>
+<li><strong>36-Generation Obstruction (2026):</strong> <code>github.com/jamiemcghee922-creator/rule30-36gen-obstruction</code> — DOI: <code>10.5281/zenodo.25634077</code>.</li>
+<li><strong>Paper 1 (2026):</strong> <em>Rule 30 Left-Beam AND Gates</em> — <code>github.com/jamiemcghee922-creator/rule30-left-beam-and-gates</code> — DOI: <code>10.5281/zenodo.25634081</code>.</li>
+<li><strong>Paper 2 (2026):</strong> <em>Rule 30 Delayed Obstructions</em> — <code>github.com/jamiemcghee922-creator/rule30-delayed-obstructions</code> — DOI: <code>10.5281/zenodo.25634090</code>.</li>
+<li><strong>Paper 3 (2026):</strong> <em>Rule 30 Sideways Period-2</em> — <code>github.com/jamiemcghee922-creator/rule30-sideways-period2</code> — DOI: <code>10.5281/zenodo.25634094</code>.</li>
+<li><strong>Paper 4 (2026):</strong> <em>Chiral Hexagonal Rule 30 / Rule 86 Networks</em> — <code>github.com/jamiemcghee922-creator/rule30-chiral-hex-30-86</code> — DOI: <code>10.5281/zenodo.25634099</code>.</li>
+</ul>
+<h3>2.2 Positioning Within the Scientific Literature</h3>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Research Thread</th><th style="text-align:left">Representative Prior Work</th><th style="text-align:left">Relation to Present Architecture</th></tr></thead><tbody>
+<tr><td style="text-align:left"><strong>1D Rule 30 / Rule 86 Chaos &amp; Algebra</strong></td><td style="text-align:left">Wolfram (1983); Chan-López &amp; Martín-Ruiz (2026, <code>arXiv:2604.00165</code>); Nersissian (2026, <code>arXiv:2609.25077</code>)</td><td style="text-align:left">Prior work studies 1D chaotic statistics, algebraic references, and diagonal periods of Rules 30, 86, and 135. We exploit the exact left–right mirror chirality between Rules 30 and 86 in 2D hexagonal rings to trap chaos inside crystal-walled waveguides.</td></tr>
+<tr><td style="text-align:left"><strong>Hexagonal Cellular Automata Computing</strong></td><td style="text-align:left">Morita, Margenstern &amp; Imai (1999); Adamatzky, Wuensche &amp; De Lacy Costello (2006)</td><td style="text-align:left">Morita et al. proved universality in reversible multi-state partitioned hexagonal CAs; Adamatzky et al. constructed glider-based gates in reaction-diffusion hexagonal CAs. Our architecture uses strictly pure 2-state <code>{0,1}</code> Rule 30 / Rule 86 rings where chaotic waveguides, not free-space gliders, carry signals between localized period-4 breathers.</td></tr>
+<tr><td style="text-align:left"><strong>Chaotic &amp; Wave-Based Majority Gates</strong></td><td style="text-align:left">Martínez, Adamatzky, Ninagawa &amp; Morita (2021, <code>arXiv:2110.06013</code>); Bhoyar &amp; Gade (2026, <code>arXiv:2610.16290</code>)</td><td style="text-align:left">Martínez et al. built wave-based majority gates in Life-like CAs; Bhoyar &amp; Gade demonstrated universal Boolean gates in continuous coupled circle-map lattices. We achieve fully discrete, bit-for-bit deterministic universal <code>NOR</code> cascades, fan-out = 2 splitters, and composite <code>AND</code> inside pure 2-state Rule 30 / Rule 86.</td></tr>
+<tr><td style="text-align:left"><strong>Excitable &amp; Geometric Diodes / 120° Waveguides</strong></td><td style="text-align:left">Dupont, Agladze &amp; Krinsky (1998); Safonov et al. (2025); Dai et al. (2023, <code>arXiv:2310.17487</code>)</td><td style="text-align:left">Chemical diodes break left–right symmetry via excitable medium geometry, and photonic crystals route waves around <code>120°</code> bends. Our honeycomb exhibits both engineered 2-junction diodes (<code>0.000000</code> back-prop) and a <strong>zero-diode purely geometric <code>60°</code> chiral one-way corner</strong> (<code>16/16</code> forward vs <code>0/16</code> reverse) arising solely from Rule 30 / Rule 86 seam shadowing.</td></tr>
+</tbody></table></div>
+<h2>3. Exact Lattice Model, Encoding &amp; Verification Invariants</h2>
+<h3>3.1 Honeycomb Torus Geometry &amp; Six-Sector Rule 30 / Rule 86 Update</h3>
+<p>We consider an <code>Lx × Ly</code> periodic hexagonal torus containing <code>H = Lx · Ly</code> hexagons. Each hexagon <code>h = (x, y)</code> is a closed 1D binary ring of perimeter <code>6W</code> cells (<code>W = 32</code> in Phase 6/7 single-junction tests; <code>W = 48</code>, i.e. <code>288</code> cells per hexagon, in all Phase 8–13 multi-hop routing and computing circuits), partitioned into six equal sectors <code>s ∈ {0, 1, 2, 3, 4, 5}</code> of width <code>W</code> ordered around the ring.</p>
+<p>At every discrete time step <code>t -&gt; t + 1</code>, each cell <code>i ∈ {0, ..., 6W - 1}</code> in sector <code>s</code> updates simultaneously under either <strong>Rule 30</strong> or <strong>Rule 86</strong>:</p>
+<ul>
+<li><strong>Rule 30:</strong> <code>x_i(t+1) = x_{i-1}(t) XOR (x_i(t) OR x_{i+1}(t))</code></li>
+<li><strong>Rule 86:</strong> <code>x_i(t+1) = (x_{i-1}(t) OR x_i(t)) XOR x_{i+1}(t)</code></li>
+</ul>
+<p>A hexagon's rule vector <code>R_h ∈ {30, 86}^6</code> assigns one rule per sector:</p>
+<ul>
+<li><strong>Cladding &amp; Breather Hexagons:</strong> Alternating chiral parity <code>alt_m = (30, 86, 30, 86, 30, 86)</code> or its complement <code>~alt_m = (86, 30, 86, 30, 86, 30)</code>. In this alternating background, the period-1 checkerboard <code>010101...</code> is an exact fixed-point <strong>crystal vacuum</strong> (<code>FROZEN</code>) that absorbs small perturbations and insulates nearby chaotic wires.</li>
+<li><strong>Chaotic Waveguides:</strong> Pure <code>30^6 = (30,30,30,30,30,30)</code>, mirror <code>86^6</code>, or the Phase 11–13 damp-fuse optimal mix <code>Mix_4_2_s24 = (30, 30, 86, 30, 86, 30)</code>.</li>
+</ul>
+<h3>3.2 Native Three-Arm Y-Junctions</h3>
+<p>Every <code>Lx × Ly</code> hexagonal torus has exactly <code>2H</code> native three-arm Y-junctions: <code>H</code> upward junctions <code>Y+(x, y)</code> and <code>H</code> downward junctions <code>Y-(x, y)</code>, each coupling three mutually adjacent hexagons at their shared vertex seams. Each junction applies a local binary combiner — either 3-arm <code>XOR</code> or 3-arm <code>MAJ</code> (majority) — at a fixed seam offset <code>d</code> (typically <code>d = 0, 5, 8</code>), with a write mask <code>(b0, b1, b2) ∈ {False, True}^3 \ {(False, False, False)}</code>.</p>
+<p>Crucially, <strong>zero junctions are ever disabled</strong>: every production circuit verifies <code>2H / 2H</code> live native junctions (<code>128/128</code> on <code>8×8</code>, <code>200/200</code> on <code>10×10</code>, <code>288/288</code> on <code>12×12</code>, <code>512/512</code> on <code>16×16</code>), zero <code>np.roll</code> spoke-rotation hacks, zero external Python clocks, and zero external signal readers.</p>
+<h3>3.3 Signal Encoding &amp; Every-Tick Hard Invariants</h3>
+<ul>
+<li><strong>Logical <code>1</code> (<code>S</code>):</strong> A localized period-4 breather <code>S</code> pinned to a target seam of an alternating <code>alt_m</code> / <code>~alt_m</code> hexagon, cycling cleanly through 4 discrete phases <code>phi ∈ {0, 1, 2, 3}</code>.</li>
+<li><strong>Logical <code>0</code> (<code>CHAOS_p1</code> / <code>not-S</code>):</strong> Destruction of the <code>S</code> breather into sustained chaotic wire activity (<code>CHAOS_p1</code>, or transient <code>CHAOS_pNone</code> verified to settle to <code>CHAOS_p1</code> at extended horizons).</li>
+<li><strong>Crystal Vacuum (<code>FROZEN_010101</code>) vs Inverted Crystal (<code>FROZEN_101010</code>):</strong> The <code>010101</code> bulk vacuum and its <code>Z_2</code>-flipped twin <code>101010</code>.</li>
+<li><strong>Every-Tick Verification Invariants:</strong> Across all Phase 8–13 production circuits, two invariants are computed and programmatically asserted on <strong>every tick</strong> of every trial:</li>
+</ul>
+<ol>
+<li><strong>Zero Back-Propagation (<code>max_bp = 0.000000</code>):</strong> Every active and idle input port breather (and clock source) suffers exact <code>0.000000</code> Hamming perturbation relative to its uncoupled free-running orbit.</li>
+<li><strong>Bulk Crystal Integrity (<code>min_bulk_d3 = 1.00000</code>):</strong> Every bulk cladding hexagon at BFS graph distance <code>d &gt;= 3</code> from active wires and ports remains <code>100.000%</code> locked in the <code>010101</code> crystal vacuum.</li>
+</ol>
+<h2>4. Verified Building Blocks &amp; Universal Circuits (Phases 6–13)</h2>
+<h3>4.1 Phase 6 — Complementary Crystal-Scar Parity Law &amp; Width Bound</h3>
+<p>Phase 6 audited local 2D routing without external teleportation (exposing why naive symmetric bridges fail stuck-at-0) and discovered the <strong>Complementary Crystal-Scar Parity Law</strong> for post-<code>RESET</code> recovery of a breather hexagon across all 16 phase pairs <code>(phi0, dt) ∈ {0..3}^2</code> (<code>eff_phi = (phi0 + dt) mod 4</code>):</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Protocol (<code>W = 32</code>)</th><th style="text-align:right"><code>SET_2</code> Pass (<code>n = 16</code>)</th><th style="text-align:right">Exact <code>scar_free</code></th><th style="text-align:left"><code>eff_phi = 0</code></th><th style="text-align:left"><code>eff_phi = 1, 2, 3</code></th></tr></thead><tbody>
+<tr><td style="text-align:left"><code>1bit_dx0</code></td><td style="text-align:right"><strong>4/16 (25.00%)</strong></td><td style="text-align:right">2/16 (12.50%)</td><td style="text-align:left"><strong>4/4</strong> (<code>0.13%</code> mean defect)</td><td style="text-align:left">0/4 each (<code>29.0%–29.4%</code>)</td></tr>
+<tr><td style="text-align:left"><code>1bit_dx_m1</code></td><td style="text-align:right"><strong>12/16 (75.00%)</strong></td><td style="text-align:right">5/16 (31.25%)</td><td style="text-align:left">0/4 (<code>28.91%</code>)</td><td style="text-align:left"><strong>4/4 each</strong> (<code>0.26%–0.52%</code>)</td></tr>
+</tbody></table></div>
+<p>Long-horizon checks at <code>T_after = 500</code> and <code>T_after = 2000</code> proved that the <code>0.13%–0.52%</code> residuals are permanent 1–3 cell Y-junction-pinned defects, not transients. Finite-size sweeps across <code>W ∈ {24, 32, 48}</code> proved the complementary <code>4/16 + 12/16 = 16/16</code> partition holds strictly at <code>W = 32</code> and <code>W = 48</code> (where <code>1bit_dx0</code> achieves <code>4/4</code> strictly <code>scar_free</code> on <code>eff_phi = 0</code>), and <strong>breaks down at <code>W = 24</code></strong> (<code>7/16</code> vs <code>9/16</code>).</p>
+<figure><img src="../figures/fig1_p6_scar_parity_law.png" alt="Figure 1: Phase 6 Complementary Crystal-Scar Parity Law across W = 24, 32, 48" /><figcaption>Figure 1: Phase 6 Complementary Crystal-Scar Parity Law across W = 24, 32, 48</figcaption></figure>
+<h3>4.2 Phase 7 — Engineered Two-Junction Directional Diode</h3>
+<p>To eliminate back-propagation without disabling any native junction, Phase 7 constructed a <strong>2-junction directional diode</strong> (<code>DIR_XOR_d0_2junc</code> and <code>DIR_XOR_d8_2junc</code>) on a <code>6×6</code> torus (<code>72/72</code> live junctions):</p>
+<ul>
+<li>Native symmetric <code>SYM_XOR_d8_uniform</code> fails completely (<code>0/16</code> source survival, <code>0.22396</code> back-prop).</li>
+<li><code>DIR_XOR_d0_2junc</code> achieves <strong><code>0.000000</code> back-propagation</strong>, <strong><code>16/16 (100.00%)</code> source <code>S</code> survival</strong>, <strong><code>16/16 (100.00%)</code> forward <code>not-S</code> kill</strong>, and <code>1.00000</code> bulk cladding lock at <code>d &gt;= 3</code>.</li>
+<li>Scaling to an <code>8×8</code> torus (<code>W = 48</code>, <code>128/128</code> live junctions), the 2-junction shielded tap achieves genuine 3-hop propagation (mean arrival <code>96.31</code> ticks), <strong><code>64/64 (100.00%)</code></strong> active-wire kill, and <strong><code>0/64 (0.00%)</code></strong> false triggers on silent wires.</li>
+</ul>
+<h3>4.3 Phase 8 — Unclocked, Zero-<code>np.roll</code> <code>NOT</code>, <code>NOR</code>, and <code>120°</code> Z-Bend Routing</h3>
+<p>Phase 8 eliminated all spoke-rotation hacks (<code>0</code> <code>np.roll</code>) on <code>8×8</code> tori (<code>W = 48</code>, <code>128/128</code> live junctions) and verified single-stage functionally complete Boolean logic:</p>
+<ul>
+<li><strong><code>Straight_3hop</code> &amp; <code>Corner_120deg_Zbend</code>:</strong> Both achieve <strong><code>64/64 (100.00%)</code></strong> active-wire kill and <strong><code>64/64 (100.00%)</code></strong> silent-wire preservation (arrivals <code>96.31</code> and <code>96.38</code> ticks; <code>1.00000</code> bulk lock on 25 hexes).</li>
+<li><strong>Remote <code>NOT</code> Gate (<code>20/20 = 100.00%</code>):</strong> <code>NOT(0) = 4/4 S</code>, <code>NOT(1) = 16/16 CHAOS_p1</code> (arrival <code>146.0</code> ticks), <code>max_bp_A = 0.000000</code>, bulk lock <code>1.00000</code>.</li>
+<li><strong>Dual-Input <code>NOR</code> Gate (<code>100/100 = 100.00%</code>):</strong> <code>NOR(00) = 4/4 S</code>, <code>NOR(01) = 16/16 CHAOS_p1</code> (<code>98.5</code> ticks), <code>NOR(10) = 16/16 CHAOS_p1</code> (<code>146.0</code> ticks), <code>NOR(11) = 64/64 CHAOS_p1</code> (<code>98.5</code> ticks), with <code>max_bp_A = max_bp_B = 0.000000</code> and bulk lock <code>1.00000</code>.</li>
+</ul>
+<figure><img src="../figures/fig2_p8_not_nor_gates.png" alt="Figure 2: Phase 8 Unclocked Zero-Roll Remote NOT (20/20) and Dual-Input NOR (100/100) Gates" /><figcaption>Figure 2: Phase 8 Unclocked Zero-Roll Remote NOT (20/20) and Dual-Input NOR (100/100) Gates</figcaption></figure>
+<h3>4.4 Phase 9 — Zero-Diode <code>60°</code> Chiral One-Way Corner &amp; Minimum Safe Routing Pitch <code>d_wall = 2</code></h3>
+<p>Phase 9 turned the sharp <code>60°</code> seam-shadowing anomaly discovered in Phase 8 into two fundamental circuit-board laws of the Rule 30 / Rule 86 honeycomb:</p>
+<ol>
+<li><strong>Zero-Diode Purely Geometric <code>60°</code> One-Way Corner:</strong> Removing <strong>all</strong> directional diodes on <code>Bend_60_SW</code> <code>[(1,1), (2,1), (1,2), (0,3)]</code> (leaving <code>128/128</code> 100% symmetric <code>(True, True, True)</code> native junctions) produces a <strong>100% vs 0% geometric diode</strong>:</li>
+</ol>
+<ul>
+<li><code>30^6 FWD</code> <code>(1,1) -&gt; (0,3)</code>: <strong><code>16/16 (100.00%)</code></strong> arrival at <code>97.25</code> ticks, <code>1.00000</code> bulk lock.</li>
+<li><code>30^6 REV</code> <code>(0,3) -&gt; (1,1)</code>: <strong><code>0/16 (0.00%)</code></strong> through <code>T = 1500</code>, <code>1.00000</code> bulk lock.</li>
+<li><code>86^6 FWD</code> and <code>86^6 REV</code>: <strong><code>0/16 (0.00%)</code></strong> each.</li>
+</ul>
+<figure><img src="../figures/fig3_p9_chiral_corner_oneway.png" alt="Figure 3: Phase 9 Chiral Corner Shadowing and Zero-Diode Purely Geometric 60° One-Way Waveguide" /><figcaption>Figure 3: Phase 9 Chiral Corner Shadowing and Zero-Diode Purely Geometric 60° One-Way Waveguide</figcaption></figure>
+<ol>
+<li><strong>Exact Minimum Safe Parallel Wire Pitch (<code>d_wall = 2</code>):</strong> On a <code>10×10</code> torus (<code>200/200</code> live junctions), sweeping <code>d_wall ∈ {1, 2, 3}</code> crystal hexagons between parallel 4-hop wires across <code>CoProp_Straight</code>, <code>CounterProp_Straight</code>, and <code>Parallel_120_Zbend</code> (<code>64</code> trials/mode) proves a sharp semiconductor-style design rule:</li>
+</ol>
+<ul>
+<li><strong><code>d_wall = 1</code> (UNSAFE):</strong> <code>CoProp_Straight</code> leaks <code>64/64 (100%)</code> into Wire B and causes <code>64/64 (100%)</code> false triggers; <code>Parallel_120_Zbend</code> leaks <code>64/64 (100%)</code>; <code>CounterProp_Straight</code> distorts Wire A arrival from <code>96.31t</code> down to <code>49.25t</code>.</li>
+<li><strong><code>d_wall = 2</code> and <code>d_wall = 3</code> (SAFE):</strong> <strong><code>0/64 (0%)</code></strong> wire leakage, <strong><code>0/64 (0%)</code></strong> false target triggers, and zero arrival-time perturbation across all three geometries.</li>
+</ul>
+<figure><img src="../figures/fig4_p9_parallel_wire_spacing.png" alt="Figure 4: Phase 9 Parallel Chaos-Wire Spacing Audit — Sharp Safe Threshold at d_wall = 2" /><figcaption>Figure 4: Phase 9 Parallel Chaos-Wire Spacing Audit — Sharp Safe Threshold at d_wall = 2</figcaption></figure>
+<h3>4.5 Phases 10–12 — Exact <code>4/4 (100.000%)</code> 0-Cell Full 4-Hop Self-Extinguishing Wires</h3>
+<p>Raw <code>30^6</code> chaos wires never self-quench once their source is removed (<code>50.347%</code> crystal return, <code>~572/1,152</code> chaotic cells remaining permanently). Across Phases 10–12, we solved wire reset cleanly inside pure 2-state dynamics:</p>
+<ul>
+<li><strong>Phase 10:</strong> Showed mixed <code>30/86</code> wires self-extinguish hop 0 to <code>99.4%</code>, while symmetric cladding echoes keep hop 3 alive.</li>
+<li><strong>Phase 11:</strong> Exhaustively screened all <code>64</code> six-sector <code>(30/86)^6</code> rules with inter-hop forward diodes and asymmetric <code>MAJ</code> cladding echo sinks (<code>19</code> specialized junctions, strictly <code>n_wire = 1, n_io = 0</code>), discovering the unique optimal damp-fuse rule <strong><code>Mix_4_2_s24 = (30, 30, 86, 30, 86, 30)</code></strong> (<code>99.957%</code> crystal return, residuals <code>[0, 1, 1, 0]</code> of <code>1,152</code> cells).</li>
+<li><strong>Phase 12 (Exp 2a):</strong> Adjusting the entry coupling offset to <code>Y_inA d = 5</code> eliminated the final two single-cell defects (<code>pos 45</code>), achieving <strong><code>4/4 (100.000%)</code> exact 0-cell full 4-hop crystal extinction</strong> (<code>res900 = [0, 0, 0, 0]</code>, <code>res1500 = [0, 0, 0, 0]</code> of <code>1,152</code> cells; exact extinction times <code>t_ext = [698, 697, 696, 695]</code>), while preserving <code>NOT(0) = 4/4</code>, <code>NOT(1) = 16/16</code> (<code>CHAOS_p1</code>), true forward arrival <code>143.5t</code>, <code>max_bp_A = 0.000000</code>, and <code>bulk d &gt;= 3 = 1.00000</code>.</li>
+</ul>
+<figure><img src="../figures/fig5_p12_exact_extinction_clock.png" alt="Figure 5: Phase 12 Exact 4/4 0-Cell Full 4-Hop Wire Extinction and Native Breather-Clocked MAJ Stage Gate" /><figcaption>Figure 5: Phase 12 Exact 4/4 0-Cell Full 4-Hop Wire Extinction and Native Breather-Clocked MAJ Stage Gate</figcaption></figure>
+<h3>4.6 Phase 12 — Native Breather-Clocked Depth-2 <code>NOR -&gt; NOR</code> Cascade (<code>320/320 = 100.00%</code>)</h3>
+<p>Unclocked always-live cascades suffer an immediate race condition (pre-loaded <code>hMid = S</code> ignites Wire 2 at <code>t = 1</code> before Stage 1 arrives). Phase 12 solved this <strong>100% inside the lattice</strong> with zero Python clocks:</p>
+<ul>
+<li><strong>Chiral Seam-1 Drainage:</strong> Placing <code>hMid</code> on <code>~alt_m</code> with breather <code>S1</code> centered at seam 1 ensures that when Stage 1 kills <code>hMid</code>, seam 1 drains cleanly to <code>010101</code> before the clock arrives.</li>
+<li><strong>Native Breather Clock (<code>hClk</code>) + <code>MAJ</code> Stage Gate:</strong> A dedicated <code>S</code> breather drives a 5-hop clock bus into <code>Y_gate = MAJ(clk_end, hMid, w2[0])</code>. Wire 2 launches <strong>if and only if</strong> both <code>hMid = S</code> survives AND the clock pulse arrives (<code>clk_OFF + S: 0/4</code>; <code>clk_ON + FRZ_01: 0/4</code>; <code>clk_ON + S: 16/16</code> at <code>193.0t</code>).</li>
+<li><strong>End-to-End <code>12×12</code> Depth-2 <code>NOR -&gt; NOR</code> (<code>288/288</code> live junctions, <code>62</code> specialized junctions, <code>19</code> <code>MAJ</code> sinks, <code>54</code> bulk hexes):</strong> Across all 5 canonical cases covering the full 8-row 3-input truth table (<code>64</code> balanced <code>OA</code> trials each), the circuit achieved <strong><code>320/320 (100.00%)</code></strong>:</li>
+<li><code>NOR_NOR(0,0;0) -&gt; 0</code>: <code>64/64</code> (<code>w2_ign = 64/64</code> at <code>294.75t</code>; <code>57 CHAOS_p1, 7 CHAOS_pNone</code>).</li>
+<li><code>NOR_NOR(1,0;0) -&gt; 1</code>, <code>(0,1;0) -&gt; 1</code>, <code>(1,1;0) -&gt; 1</code>: <code>64/64</code> each (<code>w2_ign = 0/64</code>, <code>64 S</code>).</li>
+<li><code>NOR_NOR(1,0;1) -&gt; 0</code> (<code>hB2</code> live): <code>64/64</code> (<code>w2_ign = 0/64</code>, <code>64 CHAOS_p1</code>).</li>
+<li>Every-tick <code>max_bp = 0.000000</code> on all 4 ports (<code>hA1, hB1, hB2, hClk</code>) and <code>min_bulk_d3 = 1.00000</code>.</li>
+</ul>
+<figure><img src="../figures/fig6_p12_depth2_cascade.png" alt="Figure 6: Phase 12 All-In-Lattice Breather-Clocked Depth-2 NOR -&gt; NOR Cascade on 12×12 Torus (320/320 PASS)" /><figcaption>Figure 6: Phase 12 All-In-Lattice Breather-Clocked Depth-2 NOR -&gt; NOR Cascade on 12×12 Torus (320/320 PASS)</figcaption></figure>
+<h3>4.7 Phase 13 — Universal Combinational Completeness Closure (<code>288/288 = 100.00%</code> + <code>43/43</code> Adversarial Checks)</h3>
+<p>Phase 13 closed the final two technical loopholes separating a 2-gate demonstration from a genuinely universal combinational Boolean computer: <strong>arbitrary inductive depth</strong> and <strong>zero-crosstalk fan-out = 2 branching</strong>, plus a <strong>composite multi-branch <code>AND(A, B)</code></strong> gate.</p>
+<h4>Experiment 1 — Depth-3 <code>NOR1 -&gt; NOR2 -&gt; NOR3</code> on One Native Clock Tree (<code>96/96 = 100.00%</code>)</h4>
+<p>On a <code>16×16</code> torus (<code>512/512</code> live native junctions, <code>116</code> specialized ops, <code>34</code> <code>MAJ</code> sinks strictly <code>n_wire = 1, n_io = 0</code>, <code>123</code> bulk <code>d &gt;= 3</code> hexes), a single native breather <code>hClk = (0,5)</code> splits at <code>(3,4)</code> into two staggered clock branches gating Stage 2 (<code>clk1</code>) and Stage 3 (<code>clk2</code>). Across 6 canonical 4-input rows × exact strength-2 <code>OA(16, 5, 4, 2)</code> phase sweeps at <code>T = 1150</code>:</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Input <code>(A1,B1;B2;B3)</code></th><th style="text-align:center">Exp</th><th style="text-align:right">Pass</th><th style="text-align:right"><code>S</code></th><th style="text-align:right"><code>CHAOS_p1</code></th><th style="text-align:right"><code>tw2</code> Launch</th><th style="text-align:right"><code>tw3</code> Launch</th><th style="text-align:right"><code>drain1_max</code></th><th style="text-align:right"><code>drain2_max</code></th></tr></thead><tbody>
+<tr><td style="text-align:left"><code>0,0;0;0</code></td><td style="text-align:center"><code>1</code></td><td style="text-align:right"><strong>16/16</strong></td><td style="text-align:right">16</td><td style="text-align:right">0</td><td style="text-align:right"><code>[293, 297]</code></td><td style="text-align:right">None</td><td style="text-align:right">None</td><td style="text-align:right"><code>596</code></td></tr>
+<tr><td style="text-align:left"><code>1,0;0;0</code></td><td style="text-align:center"><code>0</code></td><td style="text-align:right"><strong>16/16</strong></td><td style="text-align:right">0</td><td style="text-align:right">16</td><td style="text-align:right">None</td><td style="text-align:right"><code>[678, 682]</code></td><td style="text-align:right"><code>266</code></td><td style="text-align:right">None</td></tr>
+<tr><td style="text-align:left"><code>0,1;0;0</code></td><td style="text-align:center"><code>0</code></td><td style="text-align:right"><strong>16/16</strong></td><td style="text-align:right">0</td><td style="text-align:right">16</td><td style="text-align:right">None</td><td style="text-align:right"><code>[678, 682]</code></td><td style="text-align:right"><code>201</code></td><td style="text-align:right">None</td></tr>
+<tr><td style="text-align:left"><code>1,1;0;0</code></td><td style="text-align:center"><code>0</code></td><td style="text-align:right"><strong>16/16</strong></td><td style="text-align:right">0</td><td style="text-align:right">16</td><td style="text-align:right">None</td><td style="text-align:right"><code>[678, 682]</code></td><td style="text-align:right"><code>201</code></td><td style="text-align:right">None</td></tr>
+<tr><td style="text-align:left"><code>1,0;1;0</code></td><td style="text-align:center"><code>1</code></td><td style="text-align:right"><strong>16/16</strong></td><td style="text-align:right">16</td><td style="text-align:right">0</td><td style="text-align:right">None</td><td style="text-align:right">None</td><td style="text-align:right"><code>266</code></td><td style="text-align:right"><code>220</code></td></tr>
+<tr><td style="text-align:left"><code>0,0;0;1</code></td><td style="text-align:center"><code>0</code></td><td style="text-align:right"><strong>16/16</strong></td><td style="text-align:right">0</td><td style="text-align:right">16</td><td style="text-align:right"><code>[293, 297]</code></td><td style="text-align:right">None</td><td style="text-align:right">None</td><td style="text-align:right"><code>596</code></td></tr>
+</tbody></table></div>
+<p>Remarkably, the inductive timing margin <strong>widens</strong> with depth: Stage 1-&gt;2 clears with <code>&gt;= 27</code> ticks (<code>266 &lt; 293</code>), and Stage 2-&gt;3 clears with <code>&gt;= 82</code> ticks (<code>596 &lt; 678</code>). Every-tick <code>max_bp = 0.000000</code> on all 5 ports, <code>min_bulk_d3 = 1.00000</code>, <code>T = 1800</code> stability verified, and independent adversarial audit confirmed 6 additional 4-input rows (<code>24/24</code>) plus relative phase offsets <code>delta ∈ {0..3}</code> (<code>8/8</code>).</p>
+<figure><img src="../figures/fig7_p13_depth3_cascade.png" alt="Figure 7: Phase 13 Exp 1 — Depth-3 Breather-Clocked NOR1 -&gt; NOR2 -&gt; NOR3 Cascade on 16×16 Torus (96/96 PASS)" /><figcaption>Figure 7: Phase 13 Exp 1 — Depth-3 Breather-Clocked NOR1 -&gt; NOR2 -&gt; NOR3 Cascade on 16×16 Torus (96/96 PASS)</figcaption></figure>
+<h4>Experiment 2 — In-Lattice Fan-Out = 2 Splitter (<code>128/128 = 100.00%</code>, <code>0.000000</code> Crosstalk)</h4>
+<p>On a <code>12×12</code> torus (<code>288/288</code> live junctions, <code>79</code> ops, <code>28</code> <code>MAJ</code> sinks, <code>min_branch_sep = 2</code>, <code>43</code> bulk <code>d &gt;= 3</code> hexes), one source breather <code>hSrc = (0,5)</code> splits in-lattice at <code>(2,4)</code> to drive two simultaneous downstream <code>NOR</code> gates (<code>G_top = NOR(Src, B_top)</code> via a Rule 86 chiral turn at <code>(4,2)</code>, and <code>G_bot = NOR(Src, B_bot)</code>). Across <strong>all 8 truth-table rows</strong> <code>(Src, B_top, B_bot) ∈ {0, 1}^3</code> × <code>OA(16, 5, 4, 2)</code> at <code>T = 700</code>: <strong><code>128/128 (100.00%)</code></strong> pass (<code>6/6</code> <code>CHAOS_pNone</code> transient cases independently verified settled to <code>CHAOS_p1</code> by <code>T = 1500</code>), <code>max_bp = 0.000000</code>, <code>min_bulk_d3 = 1.00000</code>, and exact <strong><code>max_crosstalk = 0.000000</code></strong> on every tick of both asymmetric cases <code>(0,0,1)</code> and <code>(0,1,0)</code>.</p>
+<figure><img src="../figures/fig8_p13_fanout2_splitter.png" alt="Figure 8: Phase 13 Exp 2 — In-Lattice Fan-Out = 2 Splitter Driving Two Simultaneous NOR Gates (128/128 PASS, 0.000000 Crosstalk)" /><figcaption>Figure 8: Phase 13 Exp 2 — In-Lattice Fan-Out = 2 Splitter Driving Two Simultaneous NOR Gates (128/128 PASS, 0.000000 Crosstalk)</figcaption></figure>
+<h4>Experiment 3 — Composite 3-<code>NOR</code> <code>AND(A, B) = NOR(NOT A, NOT B)</code> (<code>64/64 = 100.00%</code>)</h4>
+<p>On a <code>16×16</code> torus (<code>512/512</code> live junctions, <code>187</code> ops, <code>77</code> <code>MAJ</code> sinks, <code>59</code> bulk <code>d &gt;= 3</code> hexes), two parallel <code>NOT</code> stages (<code>h_nA</code>, <code>h_nB</code>) gated by a single fan-out = 2 native <code>hClk</code> clock tree merge into a final <code>NOR</code> stage computing <code>AND(A, B)</code>. Across <strong>all 4 truth-table rows</strong> at <code>T = 2000</code>:</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Input <code>(A, B)</code></th><th style="text-align:center">Expected</th><th style="text-align:right">Pass</th><th style="text-align:right"><code>S</code></th><th style="text-align:right"><code>CHAOS_p1</code></th><th style="text-align:right"><code>CHAOS_pNone</code></th><th style="text-align:right"><code>tA</code> Launch</th><th style="text-align:right"><code>tB</code> Launch</th><th style="text-align:left">Margins</th></tr></thead><tbody>
+<tr><td style="text-align:left"><code>AND(0,0)</code></td><td style="text-align:center"><code>0</code></td><td style="text-align:right"><strong>16/16</strong></td><td style="text-align:right">0</td><td style="text-align:right">16</td><td style="text-align:right">0</td><td style="text-align:right"><code>[388, 397]</code></td><td style="text-align:right"><code>[1071, 1079]</code></td><td style="text-align:left">—</td></tr>
+<tr><td style="text-align:left"><code>AND(0,1)</code></td><td style="text-align:center"><code>0</code></td><td style="text-align:right"><strong>16/16</strong></td><td style="text-align:right">0</td><td style="text-align:right">16</td><td style="text-align:right">0</td><td style="text-align:right"><code>[388, 397]</code></td><td style="text-align:right">None</td><td style="text-align:left"><code>&gt;= 805t</code></td></tr>
+<tr><td style="text-align:left"><code>AND(1,0)</code></td><td style="text-align:center"><code>0</code></td><td style="text-align:right"><strong>16/16</strong></td><td style="text-align:right">0</td><td style="text-align:right">15</td><td style="text-align:right">1*</td><td style="text-align:right">None</td><td style="text-align:right"><code>[1071, 1079]</code></td><td style="text-align:left"><code>&gt;= 122t</code></td></tr>
+<tr><td style="text-align:left"><code>AND(1,1)</code></td><td style="text-align:center"><code>1</code></td><td style="text-align:right"><strong>16/16</strong></td><td style="text-align:right">16</td><td style="text-align:right">0</td><td style="text-align:right">0</td><td style="text-align:right">None</td><td style="text-align:right">None</td><td style="text-align:left"><code>&gt;= 122t, &gt;= 805t</code></td></tr>
+</tbody></table></div>
+<p>*<em>Single <code>CHAOS_pNone</code> case independently verified settled to <code>CHAOS_p1</code> by <code>T = 2500</code>; <code>AND(1,1) -&gt; S</code> verified stable to <code>T = 2500</code>, plus <code>4/4</code> relative phase-offset checks. Every-tick <code>max_bp = 0.000000</code> on all 3 ports and <code>min_bulk_d3 = 1.00000</code>.</em></p>
+<figure><img src="../figures/fig9_p13_composite_and_footprint.png" alt="Figure 9: Phase 13 Exp 3 — Composite 3-NOR AND(A, B) with Fan-Out = 2 Clock Tree (64/64 PASS) and 5-NOR XOR Footprint Bound" /><figcaption>Figure 9: Phase 13 Exp 3 — Composite 3-NOR AND(A, B) with Fan-Out = 2 Clock Tree (64/64 PASS) and 5-NOR XOR Footprint Bound</figcaption></figure>
+<h2>5. Honest Negative Results, Obstructions &amp; Area Scaling Bounds</h2>
+<p>Mapping what fails is as important as proving what works. Across Phases 6–13, we rigorously falsified six tempting shortcuts and established exact obstructions:</p>
+<ol>
+<li><strong>Finite-pulse write-<code>1</code> (<code>A_L -&gt; S</code>) falsified (<code>0/192</code>):</strong> Across pulse durations <code>tau = 1..32</code> and offsets <code>d ∈ {0, 8}</code>, finite chaos pulses never reconstruct an <code>S</code> breather from <code>A_L</code> (Phase 9 Exp 1a-ii).</li>
+<li><strong>Unclocked <code>MAJ</code> crystal clamping on <code>CHAOS_p1</code> falsified (<code>0/16</code>):</strong> Adding cladding <code>MAJ</code> anchors preserves <code>S</code> (<code>4/4</code>) but fails <code>0/16</code> to cool active <code>CHAOS_p1</code> back to <code>FROZEN</code> (Phase 9 Exp 1b-ii, Phase 10 Exp 2a).</li>
+<li><strong><code>Z_2</code> <code>101010</code> static relay obstruction (<code>0/64</code>):</strong> Exhaustive 64-rule screening proved that <code>0/64</code> <code>(30/86)^6</code> rules propagate an inverted <code>101010</code> crystal seam statically (<code>p1 &gt; 0.99</code>); all <code>64/64</code> ignite chaos spreading to other seams, causing unclocked <code>101010</code> wire discriminators to fail <code>0/4</code> (Phase 9 Exp 1b-iii, Phase 12 Exp 1a).</li>
+<li><strong>3-branch hexagonal symmetry obstruction on equal-length differential <code>XOR</code> (<code>0</code> translational twins):</strong> Distinct-seam exits from a source hexagon admit <code>0</code> translationally-identical equal-length 2-path twins at <code>k = 1</code> and <code>k = 2</code> (only <code>6</code> mirror-symmetric pairs), and single-hex <code>(30/86)^6</code> filters achieve <code>0/64</code> selectivity between <code>S</code> and <code>FROZEN_101010</code> (Phase 11 Exp 2a).</li>
+<li><strong>Unequal-length temporal delay-<code>XOR</code> falsified (<code>0/6</code> selective):</strong> Even though unequal-length native 2-path pairs exist in abundance, <code>5/6</code> differential 3-arm <code>XOR</code> detectors falsely ignite <code>4/4</code> on <code>FROZEN_101010</code> while the 6th blocks <code>S</code> (<code>0/4</code>), proving a clean no-go boundary for unclocked differential <code>Z_2</code> detection (Phase 12 Exp 1b).</li>
+<li><strong>Exact Boolean &amp; <code>16×16</code> Torus Footprint Bound for <code>XOR(A, B)</code>:</strong> A 4-<code>NOR</code> wiring <code>NOR(NOR(A, NOR(A,B)), NOR(B, NOR(A,B)))</code> computes <strong><code>XNOR(A, B)</code></strong>, not <code>XOR(A, B)</code>. True depth-3 <code>XOR(A, B)</code> in pure <code>NOR</code> logic requires <strong>5 <code>NOR</code> gates</strong>, 2 input fan-out splitters, and 4 clock taps. Because the 3-<code>NOR</code> <code>AND(A, B)</code> sub-circuit already occupies <strong><code>197/256</code> hexes (<code>77.0%</code>)</strong> of a <code>16×16</code> torus within <code>d &lt;= 2</code> (preserving the <code>d_wall &gt;= 2</code> safe pitch), embedding a full 5-<code>NOR</code> <code>XOR(A, B)</code> requires a <strong><code>&gt;= 20×20</code> torus</strong> (<code>~340+</code> hexes).</li>
+</ol>
+<h2>6. Clean-Room Reproducibility &amp; Independent Audit Summary</h2>
+<p>Every phase from Phase 6 through Phase 13 underwent independent adversarial clean-room auditing (zero blocking issues, 100% bit-for-bit SHA-256 identical regeneration of data and figures):</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Phase</th><th style="text-align:left">Core Result</th><th style="text-align:left">Audit Verdict</th><th style="text-align:center">Bit-for-Bit Repro</th><th style="text-align:left">Hard-Mode Invariants</th></tr></thead><tbody>
+<tr><td style="text-align:left"><strong>Phase 6</strong></td><td style="text-align:left">Scar Parity Law (<code>4/16</code> vs <code>12/16</code>, <code>W = 32, 48</code>; fails <code>W = 24</code>)</td><td style="text-align:left">Round 2 PASS (0 blocking)</td><td style="text-align:center">100%</td><td style="text-align:left"><code>72/72</code>, <code>128/128</code> native live</td></tr>
+<tr><td style="text-align:left"><strong>Phase 7</strong></td><td style="text-align:left">2-Junction Directional Diode (<code>0.000000</code> bp, <code>16/16</code> survival)</td><td style="text-align:left">Round 2 PASS (0 blocking)</td><td style="text-align:center">100%</td><td style="text-align:left"><code>72/72</code>, <code>128/128</code> live</td></tr>
+<tr><td style="text-align:left"><strong>Phase 8</strong></td><td style="text-align:left">Zero-Roll <code>NOT</code> (<code>20/20</code>), <code>NOR</code> (<code>100/100</code>), <code>120°</code> Z-Bend (<code>64/64</code>)</td><td style="text-align:left">Round 3 PASS (0 blocking)</td><td style="text-align:center">100%</td><td style="text-align:left"><code>0</code> <code>np.roll</code>, <code>max_bp = 0</code></td></tr>
+<tr><td style="text-align:left"><strong>Phase 9</strong></td><td style="text-align:left">Zero-Diode <code>60°</code> One-Way Corner (<code>16/16</code> vs <code>0/16</code>) &amp; <code>d_wall = 2</code></td><td style="text-align:left">Round 2 PASS (0 blocking)</td><td style="text-align:center">100%</td><td style="text-align:left"><code>128/128</code> sym, <code>200/200</code> live</td></tr>
+<tr><td style="text-align:left"><strong>Phase 10</strong></td><td style="text-align:left">Mixed <code>30/86</code> Transmission Law &amp; 1–2 Hop Damp Fuse</td><td style="text-align:left">Round 2 PASS (0 blocking)</td><td style="text-align:center">100%</td><td style="text-align:left"><code>128/128</code> live, <code>max_bp = 0</code></td></tr>
+<tr><td style="text-align:left"><strong>Phase 11</strong></td><td style="text-align:left">Unique 64-Rule <code>Mix_4_2_s24</code> + <code>19</code> <code>MAJ</code> Sinks (<code>99.957%</code> return)</td><td style="text-align:left">Round 2 PASS (0 blocking)</td><td style="text-align:center">100%</td><td style="text-align:left"><code>128/128</code>, <code>200/200</code> live</td></tr>
+<tr><td style="text-align:left"><strong>Phase 12</strong></td><td style="text-align:left"><code>4/4</code> 0-Cell Extinction + <code>320/320</code> Breather-Clocked Depth-2 <code>NOR</code></td><td style="text-align:left">Round 1 PASS (0 blocking)</td><td style="text-align:center">100%</td><td style="text-align:left"><code>288/288</code> live, <code>0</code> Py clocks</td></tr>
+<tr><td style="text-align:left"><strong>Phase 13</strong></td><td style="text-align:left">Depth-3 (<code>96/96</code>), Fan-Out=2 (<code>128/128</code>), <code>AND</code> (<code>64/64</code>) + <code>43/43</code> audit</td><td style="text-align:left">Round 1 PASS (0 blocking)</td><td style="text-align:center">100%</td><td style="text-align:left"><code>512/512</code> live, <code>0</code> crosstalk</td></tr>
+</tbody></table></div>
+<p><strong>One-Command Verification:</strong> From the package root, run <code>bash run_all.sh</code> to verify every bundled Phase 6–13 metric against its JSON/CSV artifacts, run the leak and hygiene scanner (<code>0</code> local machine path leaks, <code>0</code> <code>np.roll</code>, <code>0</code> disabled junctions, <code>0</code> control characters), and verify <code>SHA256SUMS.txt</code>. Pass <code>bash run_all.sh --reproduce-phase13</code> to regenerate all Phase 13 data files from scratch (~150 s on a single CPU).</p>
+<h2>7. References</h2>
+<ol>
+<li><strong>McGhee, J. (2026a).</strong> <em>Rule 30 36-Generation Obstruction.</em> GitHub &amp; Zenodo. DOI: <code>10.5281/zenodo.25634077</code>.</li>
+<li><strong>McGhee, J. (2026b).</strong> <em>Rule 30 Left-Beam AND Gates (Paper 1).</em> GitHub &amp; Zenodo. DOI: <code>10.5281/zenodo.25634081</code>.</li>
+<li><strong>McGhee, J. (2026c).</strong> <em>Rule 30 Delayed Obstructions (Paper 2).</em> GitHub &amp; Zenodo. DOI: <code>10.5281/zenodo.25634090</code>.</li>
+<li><strong>McGhee, J. (2026d).</strong> <em>Rule 30 Sideways Period-2 (Paper 3).</em> GitHub &amp; Zenodo. DOI: <code>10.5281/zenodo.25634094</code>.</li>
+<li><strong>McGhee, J. (2026e).</strong> <em>Chiral Hexagonal Rule 30 / Rule 86 Networks (Paper 4).</em> GitHub &amp; Zenodo. DOI: <code>10.5281/zenodo.25634099</code>.</li>
+<li><strong>Wolfram, S. (1983).</strong> Statistical mechanics of cellular automata. <em>Reviews of Modern Physics</em>, 55(3), 601–644. DOI: <code>10.1103/RevModPhys.55.601</code>.</li>
+<li><strong>Dupont, C., Agladze, K., &amp; Krinsky, V. (1998).</strong> Excitable medium with left–right symmetry breaking. <em>Physica A: Statistical Mechanics and its Applications</em>, 249(1–4), 47–52. DOI: <code>10.1016/S0378-4371(97)00430-5</code>.</li>
+<li><strong>Morita, K., Margenstern, M., &amp; Imai, K. (1999).</strong> Universality of Reversible Hexagonal Cellular Automata. <em>RAIRO - Theoretical Informatics and Applications</em>, 33(6), 535–550. DOI: <code>10.1051/ita:1999131</code>.</li>
+<li><strong>Adamatzky, A., Wuensche, A., &amp; De Lacy Costello, B. (2006).</strong> Glider-based computing in reaction-diffusion hexagonal cellular automata. <em>Chaos, Solitons &amp; Fractals</em>, 27(2), 287–295. DOI: <code>10.1016/j.chaos.2005.03.048</code>.</li>
+<li><strong>Martínez, G. J., Adamatzky, A., Ninagawa, S., &amp; Morita, K. (2021).</strong> On Wave-Based Majority Gates with Cellular Automata. <code>arXiv:2110.06013</code>. DOI: <code>10.1142/9789811235740_0009</code>.</li>
+<li><strong>Dai, W., Yoda, T., Moritake, Y., Ono, M., Kuramochi, E., &amp; Notomi, M. (2023).</strong> High Transmission in 120-degree Sharp Bends of Inversion-symmetric and Inversion-asymmetric Photonic Crystal Waveguides. <code>arXiv:2310.17487</code>.</li>
+<li><strong>Safonov, D., Proskurkin, I., Mallphanov, I., &amp; Lavrova, A. (2025).</strong> A chemical diode for neuromorphic computing: design, simulation, and experimental validation of unidirectional signal transmission. <em>The European Physical Journal Special Topics</em>, 234(15), 4067–4078. DOI: <code>10.1140/epjs/s11734-025-01506-1</code>.</li>
+<li><strong>Chan-López, E., &amp; Martín-Ruiz, A. (2026).</strong> Symmetric Nonlinear Cellular Automata as Algebraic References for Rule 30. <code>arXiv:2604.00165</code>.</li>
+<li><strong>Nersissian, T. (2026).</strong> Diagonal Periods and Newton Supports of Rules 30, 86 and 135. <code>arXiv:2609.25077</code>. DOI: <code>10.5281/zenodo.22747716</code>.</li>
+<li><strong>Bhoyar, P. D., &amp; Gade, P. M. (2026).</strong> Universal Boolean Computation in Negatively Coupled Circle Map Lattices. <code>arXiv:2610.16290</code>.</li>
+</ol>
+</body>
+</html>

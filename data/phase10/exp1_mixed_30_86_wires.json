@@ -1,0 +1,842 @@
+{
+  "experiment": "Phase 10 Exp 1 \u2014 Mixed 30/86 Self-Extinguishing (Damp Fuse) Wires",
+  "lattice": {
+    "L": 8,
+    "H": 64,
+    "W": 48,
+    "N": 288,
+    "native_junctions": 128,
+    "live_junctions": 128
+  },
+  "protocol": {
+    "T_prod": 560,
+    "T_diag": 600,
+    "t_cut_diag": 160,
+    "tail_len": 64,
+    "zero_spoke_rotation_hacks": true,
+    "zero_external_observer": true,
+    "zero_manual_bit_flips_in_production_runs": true,
+    "diagnostic_external_controls": [
+      "diagnostic_source_reset_t160: external g[hA]=crystal reset at t=160 to test wire self-extinguishing"
+    ],
+    "bulk_d3_count": 20
+  },
+  "compositions": {
+    "Pure_30x6": {
+      "hop_rules": [
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 16,
+        "hop3_arrived_pct": 100.0,
+        "mean_arrival_t": 146.0,
+        "hOut_killed": 16,
+        "hOut_killed_pct": 100.0,
+        "hOut_classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 0,
+        "self_extinguished_pct": 0.0,
+        "min_max_bus_ham_t600": 0.527778,
+        "max_max_bus_ham_t600": 0.541667,
+        "hOut_classes_after_cut": {
+          "CHAOS_p1": 4
+        },
+        "mean_hop_p1_lock": [
+          0.0,
+          0.0035,
+          0.0035,
+          0.0035
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Pure_86x6": {
+      "hop_rules": [
+        [
+          86,
+          86,
+          86,
+          86,
+          86,
+          86
+        ],
+        [
+          86,
+          86,
+          86,
+          86,
+          86,
+          86
+        ],
+        [
+          86,
+          86,
+          86,
+          86,
+          86,
+          86
+        ],
+        [
+          86,
+          86,
+          86,
+          86,
+          86,
+          86
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 0,
+        "hop3_arrived_pct": 0.0,
+        "mean_arrival_t": null,
+        "hOut_killed": 0,
+        "hOut_killed_pct": 0.0,
+        "hOut_classes": {
+          "S": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 0,
+        "self_extinguished_pct": 0.0,
+        "min_max_bus_ham_t600": 0.479167,
+        "max_max_bus_ham_t600": 0.5625,
+        "hOut_classes_after_cut": {
+          "S": 4
+        },
+        "mean_hop_p1_lock": [
+          0.0,
+          0.4965,
+          0.9965,
+          1.0
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_5_1_sec5_86": {
+      "hop_rules": [
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          86
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 16,
+        "hop3_arrived_pct": 100.0,
+        "mean_arrival_t": 146.0,
+        "hOut_killed": 16,
+        "hOut_killed_pct": 100.0,
+        "hOut_classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 0,
+        "self_extinguished_pct": 0.0,
+        "min_max_bus_ham_t600": 0.517361,
+        "max_max_bus_ham_t600": 0.888889,
+        "hOut_classes_after_cut": {
+          "CHAOS_p1": 4
+        },
+        "mean_hop_p1_lock": [
+          0.658,
+          0.0069,
+          0.0069,
+          0.0069
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_5_1_sec3_86": {
+      "hop_rules": [
+        [
+          30,
+          30,
+          30,
+          86,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          86,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          86,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          86,
+          30,
+          30
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 0,
+        "hop3_arrived_pct": 0.0,
+        "mean_arrival_t": null,
+        "hOut_killed": 0,
+        "hOut_killed_pct": 0.0,
+        "hOut_classes": {
+          "S": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 2,
+        "self_extinguished_pct": 50.0,
+        "min_max_bus_ham_t600": 0.0,
+        "max_max_bus_ham_t600": 0.010417,
+        "hOut_classes_after_cut": {
+          "S": 4
+        },
+        "mean_hop_p1_lock": [
+          0.9939,
+          0.9965,
+          1.0,
+          1.0
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_4_2_alt": {
+      "hop_rules": [
+        [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ],
+        [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ],
+        [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ],
+        [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 16,
+        "hop3_arrived_pct": 100.0,
+        "mean_arrival_t": 146.0,
+        "hOut_killed": 16,
+        "hOut_killed_pct": 100.0,
+        "hOut_classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 0,
+        "self_extinguished_pct": 0.0,
+        "min_max_bus_ham_t600": 0.458333,
+        "max_max_bus_ham_t600": 0.677083,
+        "hOut_classes_after_cut": {
+          "CHAOS_p1": 4
+        },
+        "mean_hop_p1_lock": [
+          0.9939,
+          0.809,
+          0.3003,
+          0.0069
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_4_2_adj45": {
+      "hop_rules": [
+        [
+          30,
+          30,
+          30,
+          30,
+          86,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          86,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          86,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          86,
+          86
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 16,
+        "hop3_arrived_pct": 100.0,
+        "mean_arrival_t": 146.0,
+        "hOut_killed": 16,
+        "hOut_killed_pct": 100.0,
+        "hOut_classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 0,
+        "self_extinguished_pct": 0.0,
+        "min_max_bus_ham_t600": 0.520833,
+        "max_max_bus_ham_t600": 0.954861,
+        "hOut_classes_after_cut": {
+          "CHAOS_p1": 4
+        },
+        "mean_hop_p1_lock": [
+          0.8038,
+          0.0408,
+          0.0,
+          0.0
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_4_2_adj34": {
+      "hop_rules": [
+        [
+          30,
+          30,
+          30,
+          86,
+          86,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          86,
+          86,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          86,
+          86,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          86,
+          86,
+          30
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 0,
+        "hop3_arrived_pct": 0.0,
+        "mean_arrival_t": null,
+        "hOut_killed": 0,
+        "hOut_killed_pct": 0.0,
+        "hOut_classes": {
+          "S": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 2,
+        "self_extinguished_pct": 50.0,
+        "min_max_bus_ham_t600": 0.0,
+        "max_max_bus_ham_t600": 0.010417,
+        "hOut_classes_after_cut": {
+          "S": 4
+        },
+        "mean_hop_p1_lock": [
+          0.9939,
+          0.9965,
+          1.0,
+          1.0
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_3_3_alt": {
+      "hop_rules": [
+        [
+          30,
+          86,
+          30,
+          86,
+          30,
+          86
+        ],
+        [
+          30,
+          86,
+          30,
+          86,
+          30,
+          86
+        ],
+        [
+          30,
+          86,
+          30,
+          86,
+          30,
+          86
+        ],
+        [
+          30,
+          86,
+          30,
+          86,
+          30,
+          86
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 0,
+        "hop3_arrived_pct": 0.0,
+        "mean_arrival_t": null,
+        "hOut_killed": 0,
+        "hOut_killed_pct": 0.0,
+        "hOut_classes": {
+          "S": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 0,
+        "self_extinguished_pct": 0.0,
+        "min_max_bus_ham_t600": 0.003472,
+        "max_max_bus_ham_t600": 0.329861,
+        "hOut_classes_after_cut": {
+          "S": 4
+        },
+        "mean_hop_p1_lock": [
+          0.9939,
+          0.9922,
+          1.0,
+          1.0
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_3_3_split": {
+      "hop_rules": [
+        [
+          30,
+          30,
+          30,
+          86,
+          86,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          86,
+          86,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          86,
+          86,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          86,
+          86,
+          86
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 0,
+        "hop3_arrived_pct": 0.0,
+        "mean_arrival_t": null,
+        "hOut_killed": 0,
+        "hOut_killed_pct": 0.0,
+        "hOut_classes": {
+          "S": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 0,
+        "self_extinguished_pct": 0.0,
+        "min_max_bus_ham_t600": 0.15625,
+        "max_max_bus_ham_t600": 1.0,
+        "hOut_classes_after_cut": {
+          "S": 4
+        },
+        "mean_hop_p1_lock": [
+          0.9505,
+          0.638,
+          0.9931,
+          1.0
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "HopChain_30_86": {
+      "hop_rules": [
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          86,
+          86,
+          86,
+          86,
+          86,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          86,
+          86,
+          86,
+          86,
+          86,
+          86
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 16,
+        "hop3_arrived_pct": 100.0,
+        "mean_arrival_t": 191.0,
+        "hOut_killed": 0,
+        "hOut_killed_pct": 0.0,
+        "hOut_classes": {
+          "S": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 0,
+        "self_extinguished_pct": 0.0,
+        "min_max_bus_ham_t600": 0.475694,
+        "max_max_bus_ham_t600": 0.493056,
+        "hOut_classes_after_cut": {
+          "S": 4
+        },
+        "mean_hop_p1_lock": [
+          0.0,
+          0.3333,
+          0.6632,
+          0.8333
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "HopChain_30_30_86_30": {
+      "hop_rules": [
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          86,
+          86,
+          86,
+          86,
+          86,
+          86
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 0,
+        "hop3_arrived_pct": 0.0,
+        "mean_arrival_t": null,
+        "hOut_killed": 0,
+        "hOut_killed_pct": 0.0,
+        "hOut_classes": {
+          "S": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 0,
+        "self_extinguished_pct": 0.0,
+        "min_max_bus_ham_t600": 0.475694,
+        "max_max_bus_ham_t600": 0.520833,
+        "hOut_classes_after_cut": {
+          "S": 4
+        },
+        "mean_hop_p1_lock": [
+          0.0,
+          0.0035,
+          0.5,
+          1.0
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "Mix_4_2_alt_InterHopDiodes": {
+      "hop_rules": [
+        [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ],
+        [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ],
+        [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ],
+        [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ]
+      ],
+      "production_unclocked": {
+        "n_trials": 16,
+        "hop3_arrived": 16,
+        "hop3_arrived_pct": 100.0,
+        "mean_arrival_t": 146.0,
+        "hOut_killed": 16,
+        "hOut_killed_pct": 100.0,
+        "hOut_classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "diagnostic_source_reset_t160": {
+        "n_trials": 4,
+        "t_cut": 160,
+        "T_eval": 600,
+        "self_extinguished_to_crystal": 0,
+        "self_extinguished_pct": 0.0,
+        "min_max_bus_ham_t600": 0.524306,
+        "max_max_bus_ham_t600": 0.739583,
+        "hOut_classes_after_cut": {
+          "CHAOS_p1": 4
+        },
+        "mean_hop_p1_lock": [
+          0.9939,
+          0.9818,
+          0.3542,
+          0.0069
+        ],
+        "min_bulk_d3_lock": 1.0
+      }
+    }
+  }
+}

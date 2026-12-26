@@ -1,0 +1,459 @@
+{
+  "experiment": "Phase 10 Exp 3 \u2014 Diode Minimization, Zero-Diode 60-deg Corner, & 10x10 2-Stage NOR->NOR Stress Test",
+  "protocol": {
+    "zero_spoke_rotation_hacks": true,
+    "zero_external_observer": true,
+    "zero_manual_bit_flips_in_production_runs": true,
+    "unclocked": true,
+    "live_junctions_3a": 128,
+    "live_junctions_3b": 200,
+    "bulk_d3_count_3b": 34
+  },
+  "part_3a_diode_minimization_and_60deg_corner": {
+    "Baseline_Straight_8diodes": {
+      "n_diodes": 8,
+      "diodes_eliminated_vs_baseline": 0,
+      "not0_pass": 4,
+      "not0_total": 4,
+      "not0_classes": {
+        "S": 4
+      },
+      "not1_wire_arrived_with_hOut_S_confounded": 16,
+      "true_fwd_wire_arr": 4,
+      "true_fwd_wire_arr_total": 4,
+      "true_fwd_wire_arr_of_16": 16,
+      "true_fwd_wire_arr_of_16_total": 16,
+      "true_fwd_note": "hOut is held at crystal, so only the 4 source phases pA are distinct. The /16 figure pairs each of those 4 phases with the 4 pO labels of the NOT(1) grid; pO is not an independent degree of freedom.",
+      "true_fwd_mean_arrival_t": 146.0,
+      "not1_vacuous_stuck_at_0": false,
+      "not1_pass": 16,
+      "not1_total": 16,
+      "not1_classes": {
+        "CHAOS_p1": 16
+      },
+      "total_pass": 20,
+      "total_trials": 20,
+      "total_pass_pct": 100.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "Reduced_Straight_5diodes": {
+      "n_diodes": 5,
+      "diodes_eliminated_vs_baseline": 3,
+      "not0_pass": 4,
+      "not0_total": 4,
+      "not0_classes": {
+        "S": 4
+      },
+      "not1_wire_arrived_with_hOut_S_confounded": 16,
+      "true_fwd_wire_arr": 4,
+      "true_fwd_wire_arr_total": 4,
+      "true_fwd_wire_arr_of_16": 16,
+      "true_fwd_wire_arr_of_16_total": 16,
+      "true_fwd_note": "hOut is held at crystal, so only the 4 source phases pA are distinct. The /16 figure pairs each of those 4 phases with the 4 pO labels of the NOT(1) grid; pO is not an independent degree of freedom.",
+      "true_fwd_mean_arrival_t": 146.0,
+      "not1_vacuous_stuck_at_0": false,
+      "not1_pass": 0,
+      "not1_total": 16,
+      "not1_classes": {
+        "S": 16
+      },
+      "total_pass": 4,
+      "total_trials": 20,
+      "total_pass_pct": 20.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "Reduced_Straight_4diodes": {
+      "n_diodes": 4,
+      "diodes_eliminated_vs_baseline": 4,
+      "not0_pass": 4,
+      "not0_total": 4,
+      "not0_classes": {
+        "S": 4
+      },
+      "not1_wire_arrived_with_hOut_S_confounded": 16,
+      "true_fwd_wire_arr": 4,
+      "true_fwd_wire_arr_total": 4,
+      "true_fwd_wire_arr_of_16": 16,
+      "true_fwd_wire_arr_of_16_total": 16,
+      "true_fwd_note": "hOut is held at crystal, so only the 4 source phases pA are distinct. The /16 figure pairs each of those 4 phases with the 4 pO labels of the NOT(1) grid; pO is not an independent degree of freedom.",
+      "true_fwd_mean_arrival_t": 145.0,
+      "not1_vacuous_stuck_at_0": false,
+      "not1_pass": 0,
+      "not1_total": 16,
+      "not1_classes": {
+        "S": 16
+      },
+      "total_pass": 4,
+      "total_trials": 20,
+      "total_pass_pct": 20.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "Reduced_Straight_2diodes": {
+      "n_diodes": 2,
+      "diodes_eliminated_vs_baseline": 6,
+      "not0_pass": 0,
+      "not0_total": 4,
+      "not0_classes": {
+        "CHAOS_pNone": 4
+      },
+      "not1_wire_arrived_with_hOut_S_confounded": 16,
+      "true_fwd_wire_arr": 4,
+      "true_fwd_wire_arr_total": 4,
+      "true_fwd_wire_arr_of_16": 16,
+      "true_fwd_wire_arr_of_16_total": 16,
+      "true_fwd_note": "hOut is held at crystal, so only the 4 source phases pA are distinct. The /16 figure pairs each of those 4 phases with the 4 pO labels of the NOT(1) grid; pO is not an independent degree of freedom.",
+      "true_fwd_mean_arrival_t": 145.0,
+      "not1_vacuous_stuck_at_0": true,
+      "not1_pass": 16,
+      "not1_total": 16,
+      "not1_classes": {
+        "CHAOS_pNone": 16
+      },
+      "total_pass": 16,
+      "total_trials": 20,
+      "total_pass_pct": 80.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    },
+    "ZeroDiode_Straight_0diodes": {
+      "n_diodes": 0,
+      "diodes_eliminated_vs_baseline": 8,
+      "not0_pass": 0,
+      "not0_total": 4,
+      "not0_classes": {
+        "CHAOS_pNone": 4
+      },
+      "not1_wire_arrived_with_hOut_S_confounded": 16,
+      "true_fwd_wire_arr": 4,
+      "true_fwd_wire_arr_total": 4,
+      "true_fwd_wire_arr_of_16": 16,
+      "true_fwd_wire_arr_of_16_total": 16,
+      "true_fwd_note": "hOut is held at crystal, so only the 4 source phases pA are distinct. The /16 figure pairs each of those 4 phases with the 4 pO labels of the NOT(1) grid; pO is not an independent degree of freedom.",
+      "true_fwd_mean_arrival_t": 145.5,
+      "not1_vacuous_stuck_at_0": true,
+      "not1_pass": 16,
+      "not1_total": 16,
+      "not1_classes": {
+        "CHAOS_pNone": 16
+      },
+      "total_pass": 16,
+      "total_trials": 20,
+      "total_pass_pct": 80.0,
+      "max_backprop_ham_A": 0.225694,
+      "min_bulk_d3_lock": 1.0
+    },
+    "ZeroDiode_60deg_Corner_0diodes": {
+      "n_diodes": 0,
+      "diodes_eliminated_vs_baseline": 8,
+      "not0_pass": 0,
+      "not0_total": 4,
+      "not0_classes": {
+        "CHAOS_pNone": 4
+      },
+      "not1_wire_arrived_with_hOut_S_confounded": 16,
+      "true_fwd_wire_arr": 0,
+      "true_fwd_wire_arr_total": 4,
+      "true_fwd_wire_arr_of_16": 0,
+      "true_fwd_wire_arr_of_16_total": 16,
+      "true_fwd_note": "hOut is held at crystal, so only the 4 source phases pA are distinct. The /16 figure pairs each of those 4 phases with the 4 pO labels of the NOT(1) grid; pO is not an independent degree of freedom.",
+      "true_fwd_mean_arrival_t": null,
+      "not1_vacuous_stuck_at_0": true,
+      "not1_pass": 16,
+      "not1_total": 16,
+      "not1_classes": {
+        "CHAOS_pNone": 16
+      },
+      "total_pass": 16,
+      "total_trials": 20,
+      "total_pass_pct": 80.0,
+      "max_backprop_ham_A": 0.222222,
+      "min_bulk_d3_lock": 1.0
+    },
+    "Hybrid_60deg_Corner_2diodes": {
+      "n_diodes": 2,
+      "diodes_eliminated_vs_baseline": 6,
+      "not0_pass": 0,
+      "not0_total": 4,
+      "not0_classes": {
+        "CHAOS_pNone": 4
+      },
+      "not1_wire_arrived_with_hOut_S_confounded": 16,
+      "true_fwd_wire_arr": 0,
+      "true_fwd_wire_arr_total": 4,
+      "true_fwd_wire_arr_of_16": 0,
+      "true_fwd_wire_arr_of_16_total": 16,
+      "true_fwd_note": "hOut is held at crystal, so only the 4 source phases pA are distinct. The /16 figure pairs each of those 4 phases with the 4 pO labels of the NOT(1) grid; pO is not an independent degree of freedom.",
+      "true_fwd_mean_arrival_t": null,
+      "not1_vacuous_stuck_at_0": true,
+      "not1_pass": 16,
+      "not1_total": 16,
+      "not1_classes": {
+        "CHAOS_pNone": 16
+      },
+      "total_pass": 16,
+      "total_trials": 20,
+      "total_pass_pct": 80.0,
+      "max_backprop_ham_A": 0.0,
+      "min_bulk_d3_lock": 1.0
+    }
+  },
+  "part_3b_10x10_cascade_head_to_head": {
+    "Baseline_30x6_Cascade": {
+      "n_directional_junctions": 18,
+      "cladding_maj_on_hMid": false,
+      "NOR_NOR_0_0_0_exp0": {
+        "n_trials": 16,
+        "phase_design": "exact_16_pM_pO",
+        "expected_out": 0,
+        "pass_count": 16,
+        "pass_pct": 100.0,
+        "w2_ignited": 16,
+        "w2_hop_arrived": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.25,
+          191.25,
+          239.25
+        ],
+        "hMid_classes": {
+          "S": 16
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "NOR_NOR_1_0_0_exp1": {
+        "n_trials": 64,
+        "phase_design": "full_factorial_64_pA_pM_pO",
+        "expected_out": 1,
+        "pass_count": 0,
+        "pass_pct": 0.0,
+        "w2_ignited": 64,
+        "w2_hop_arrived": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.25,
+          191.25,
+          239.25
+        ],
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 64
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "NOR_NOR_1_1_0_exp1": {
+        "n_trials": 64,
+        "phase_design": "balanced_OA64_pA_pB_pM_pO",
+        "expected_out": 1,
+        "pass_count": 0,
+        "pass_pct": 0.0,
+        "w2_ignited": 64,
+        "w2_hop_arrived": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.25,
+          191.25,
+          239.25
+        ],
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 64
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "BestMixed_4_2_alt_MAJ_Cascade": {
+      "n_directional_junctions": 20,
+      "cladding_maj_on_hMid": true,
+      "NOR_NOR_0_0_0_exp0": {
+        "n_trials": 16,
+        "phase_design": "exact_16_pM_pO",
+        "expected_out": 0,
+        "pass_count": 0,
+        "pass_pct": 0.0,
+        "w2_ignited": 0,
+        "w2_hop_arrived": [
+          16,
+          16,
+          0,
+          0
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.75,
+          null,
+          null
+        ],
+        "hMid_classes": {
+          "S": 16
+        },
+        "hOut_classes": {
+          "S": 16
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "NOR_NOR_1_0_0_exp1": {
+        "n_trials": 64,
+        "phase_design": "full_factorial_64_pA_pM_pO",
+        "expected_out": 1,
+        "pass_count": 64,
+        "pass_pct": 100.0,
+        "w2_ignited": 0,
+        "w2_hop_arrived": [
+          64,
+          64,
+          0,
+          0
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.75,
+          null,
+          null
+        ],
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "S": 64
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      },
+      "NOR_NOR_1_1_0_exp1": {
+        "n_trials": 64,
+        "phase_design": "balanced_OA64_pA_pB_pM_pO",
+        "expected_out": 1,
+        "pass_count": 64,
+        "pass_pct": 100.0,
+        "w2_ignited": 0,
+        "w2_hop_arrived": [
+          64,
+          64,
+          0,
+          0
+        ],
+        "w2_hop_mean_arrival_t": [
+          1.0,
+          96.75,
+          null,
+          null
+        ],
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "S": 64
+        },
+        "max_backprop_ham_A": 0.0,
+        "max_backprop_ham_B1": 0.0,
+        "max_backprop_ham_B2": 0.0,
+        "min_bulk_d3_lock": 1.0
+      }
+    },
+    "sector_probe_wire2_hop_arrivals": {
+      "mix_4_2_alt": {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          30,
+          30,
+          86
+        ],
+        "w2_hop_arrival_t": [
+          1,
+          97,
+          null,
+          null
+        ]
+      },
+      "only_sector2_86": {
+        "sector_rules": [
+          30,
+          30,
+          86,
+          30,
+          30,
+          30
+        ],
+        "w2_hop_arrival_t": [
+          1,
+          97,
+          192,
+          240
+        ]
+      },
+      "only_sector5_86": {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          86
+        ],
+        "w2_hop_arrival_t": [
+          1,
+          97,
+          null,
+          null
+        ]
+      },
+      "pure_30": {
+        "sector_rules": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "w2_hop_arrival_t": [
+          1,
+          97,
+          192,
+          240
+        ]
+      }
+    }
+  }
+}

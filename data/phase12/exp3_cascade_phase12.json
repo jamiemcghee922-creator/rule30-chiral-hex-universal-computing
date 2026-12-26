@@ -1,0 +1,177 @@
+{
+  "experiment": "Phase 12 Exp 3 \u2014 All-In-Lattice Zero-Roll Breather-Clocked 2-Stage NOR->NOR Cascade (12x12)",
+  "lattice": {
+    "L": 12,
+    "H": 144,
+    "W": 48,
+    "N": 288,
+    "native_junctions": 288,
+    "live_junctions": 288,
+    "bulk_d3_count": 54,
+    "specialized_junctions_clocked": 62,
+    "maj_cladding_sinks_clocked": 19
+  },
+  "protocol": {
+    "zero_spoke_rotation_hacks": true,
+    "zero_external_observer": true,
+    "zero_python_clock": true,
+    "zero_manual_bit_flips": true,
+    "T_sim": 720,
+    "tail_len": 64,
+    "every_tick_bulk_and_bp_asserted": true
+  },
+  "results": {
+    "Unclocked_Baseline_12x12": {
+      "NOR_NOR_0_0_0_exp0": {
+        "design": "exact_16_pM_pO",
+        "n_trials": 16,
+        "expected_out": 0,
+        "pass": 0,
+        "pass_pct": 0.0,
+        "w2_ignited": 16,
+        "mean_t_clk_end": null,
+        "mean_t_w2_ign": 1.0,
+        "hMid_classes": {
+          "S": 16
+        },
+        "hOut_classes": {
+          "S": 16
+        },
+        "max_bp_A1_every_tick": 0.0,
+        "max_bp_B1_every_tick": 0.0,
+        "max_bp_B2_every_tick": 0.0,
+        "max_bp_Clk_every_tick": 0.0,
+        "min_bulk_d3_every_tick": 1.0
+      },
+      "NOR_NOR_1_0_0_exp1": {
+        "design": "full_factorial_64_pA1_pM_pO",
+        "n_trials": 64,
+        "expected_out": 1,
+        "pass": 64,
+        "pass_pct": 100.0,
+        "w2_ignited": 64,
+        "mean_t_clk_end": null,
+        "mean_t_w2_ign": 1.0,
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "S": 64
+        },
+        "max_bp_A1_every_tick": 0.0,
+        "max_bp_B1_every_tick": 0.0,
+        "max_bp_B2_every_tick": 0.0,
+        "max_bp_Clk_every_tick": 0.0,
+        "min_bulk_d3_every_tick": 1.0
+      }
+    },
+    "Phase12_BreatherClocked_MAJ_12x12": {
+      "NOR_NOR_0_0_0_exp0": {
+        "design": "full_factorial_64_pClk_pM_pO",
+        "n_trials": 64,
+        "expected_out": 0,
+        "pass": 64,
+        "pass_pct": 100.0,
+        "w2_ignited": 64,
+        "mean_t_clk_end": 148.5,
+        "mean_t_w2_ign": 294.75,
+        "hMid_classes": {
+          "S": 64
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 57,
+          "CHAOS_pNone": 7
+        },
+        "max_bp_A1_every_tick": 0.0,
+        "max_bp_B1_every_tick": 0.0,
+        "max_bp_B2_every_tick": 0.0,
+        "max_bp_Clk_every_tick": 0.0,
+        "min_bulk_d3_every_tick": 1.0
+      },
+      "NOR_NOR_1_0_0_exp1": {
+        "design": "balanced_OA64_4_pA1_pClk_pM_pO",
+        "n_trials": 64,
+        "expected_out": 1,
+        "pass": 64,
+        "pass_pct": 100.0,
+        "w2_ignited": 0,
+        "mean_t_clk_end": 148.5,
+        "mean_t_w2_ign": null,
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "S": 64
+        },
+        "max_bp_A1_every_tick": 0.0,
+        "max_bp_B1_every_tick": 0.0,
+        "max_bp_B2_every_tick": 0.0,
+        "max_bp_Clk_every_tick": 0.0,
+        "min_bulk_d3_every_tick": 1.0
+      },
+      "NOR_NOR_0_1_0_exp1": {
+        "design": "balanced_OA64_4_pB1_pClk_pM_pO",
+        "n_trials": 64,
+        "expected_out": 1,
+        "pass": 64,
+        "pass_pct": 100.0,
+        "w2_ignited": 0,
+        "mean_t_clk_end": 148.5,
+        "mean_t_w2_ign": null,
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "S": 64
+        },
+        "max_bp_A1_every_tick": 0.0,
+        "max_bp_B1_every_tick": 0.0,
+        "max_bp_B2_every_tick": 0.0,
+        "max_bp_Clk_every_tick": 0.0,
+        "min_bulk_d3_every_tick": 1.0
+      },
+      "NOR_NOR_1_1_0_exp1": {
+        "design": "balanced_OA64_5_pA1_pB1_pClk_pM_pO",
+        "n_trials": 64,
+        "expected_out": 1,
+        "pass": 64,
+        "pass_pct": 100.0,
+        "w2_ignited": 0,
+        "mean_t_clk_end": 148.5,
+        "mean_t_w2_ign": null,
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "S": 64
+        },
+        "max_bp_A1_every_tick": 0.0,
+        "max_bp_B1_every_tick": 0.0,
+        "max_bp_B2_every_tick": 0.0,
+        "max_bp_Clk_every_tick": 0.0,
+        "min_bulk_d3_every_tick": 1.0
+      },
+      "NOR_NOR_1_0_1_exp0_hB2_live": {
+        "design": "balanced_OA64_5_pA1_pB2_pClk_pM_pO",
+        "n_trials": 64,
+        "expected_out": 0,
+        "pass": 64,
+        "pass_pct": 100.0,
+        "w2_ignited": 0,
+        "mean_t_clk_end": 148.5,
+        "mean_t_w2_ign": null,
+        "hMid_classes": {
+          "CHAOS_p1": 64
+        },
+        "hOut_classes": {
+          "CHAOS_p1": 64
+        },
+        "max_bp_A1_every_tick": 0.0,
+        "max_bp_B1_every_tick": 0.0,
+        "max_bp_B2_every_tick": 0.0,
+        "max_bp_Clk_every_tick": 0.0,
+        "min_bulk_d3_every_tick": 1.0
+      }
+    }
+  }
+}
