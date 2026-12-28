@@ -2,7 +2,7 @@
 
 **Author:** Jamie McGhee (`jamiemcghee922-creator`), Darwin, NT, Australia  
 **Date:** December 2026  
-**Status:** Private Flagship Draft Package (Clean-Room Audited; Local Archive Only)  
+**Status:** Public Preprint (v1.0.1 — Unified Phases 6–13; Independently Audited)  
 **Physical Claims:** None. Discrete deterministic two-state cellular automata on 2D hexagonal torus lattices.
 
 ---
