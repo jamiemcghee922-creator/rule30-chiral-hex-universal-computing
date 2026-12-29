@@ -4,14 +4,28 @@
 
 **Author:** Jamie McGhee (`jamiemcghee922-creator`), Darwin, NT, Australia  
 **Date:** December 2026  
-**Status:** Public Preprint (v1.0.1 — Unified Phases 6–13; Independently Audited)  
+**Status:** Public Preprint (v1.0.2 — Unified Phases 6–13; Independently Audited; corrected version with errata)  
 **Physical Claims:** None. This paper studies discrete deterministic two-state cellular automata on 2D hexagonal torus lattices.
+
+---
+
+## Errata (v1.0.2, 29 December 2026)
+
+This version corrects wording and adds disclosures. No published number, simulation script or data file has been changed.
+
+1. **Model clarification (main correction).** Version 1.0.1 said that every hexagon evolves "strictly under" pure 2-state Rule 30 or Rule 86, and that the architecture operates "strictly within" pure Rule 30 / Rule 86 dynamics. That is accurate for the cells inside each hexagon ring, but not for the seam cells. On every tick the update has two parts: (1) each hexagon ring is updated by Rule 30 or Rule 86; (2) local three-arm `XOR`/`MAJ` Y-junction operators then overwrite the seam cells they target. The Boolean decisions are made by these engineered junction operators, and the Rule 30/86 rings carry and transform the signals between them. The junctions are local, fixed when the circuit is laid out, and were already disclosed in Section 1, Caveat 2. With the junction operators switched off, the Phase 13 depth-3 cascade scores `32/96` instead of `96/96`, and every output stays `S`. "Pure two-state" in the title means that every cell holds only `0` or `1`. The wording in the Abstract, Section 1 (Caveat 2), Section 3.2 and the README has been corrected to say this.
+2. **Wire-extinction tests (Phases 10–12).** The phrase "once their source is removed" refers to an external diagnostic reset: the simulation overwrites the source hexagon with the crystal state at `t = 160` (`g[hA] = crystal`). The source removal is done by the simulator, not by the lattice itself. Section 4.5 now says so.
+3. **Phase 6 and Phase 7 helper scripts.** Some bundled Phase 6 and Phase 7 scripts use external controls: scheduled copies of spokes inside a hexagon, `np.roll` spoke rotations, mid-run injection and quench, and junctions switched on and off by the tick count (clock gating). The Phase 7 script comments already disclose these. The Phase 6 scar-parity result and the Phase 7 diode result do not rest on those cascade or latch parts. Sections 4.1 and 4.2 now say so.
+4. **Logic 0 scoring.** In the gate and cascade scripts, an expected logic `0` passes whenever the output is not the `S` breather, so a frozen crystal output would also have counted as a pass. In the published data every logic-`0` output was chaotic (`CHAOS_p1` or `CHAOS_pNone`) and none was frozen, so no reported pass count changes. Section 3.3 now says so.
+5. **Depth-3 coverage.** The Phase 13 depth-3 main run tests 6 of the 16 possible 4-input rows. An earlier independent audit added 6 more rows (`24/24`), so 12 of the 16 rows were tested. "Exhaustively verify" in the Abstract should not be read as all 16 rows of the depth-3 cascade. Section 4.7 now says so.
+6. **Verification command.** The default `bash run_all.sh` checks the stored JSON metrics, runs the hygiene scan and checks `SHA256SUMS.txt`. It does not re-run the simulations. Section 6 and the README now explain how to re-run every phase from scratch.
+7. **Archive DOI.** The version DOI of v1.0.1 (`10.5281/zenodo.25703021`) and the concept DOI (`10.5281/zenodo.25644149`) are unchanged. A new version DOI for v1.0.2 will be assigned by Zenodo when this version is archived: [new version DOI to be assigned by Zenodo].
 
 ---
 
 ## Abstract
 
-Elementary cellular automaton Rule 30 and its left–right mirror Rule 86 are canonical benchmarks of deterministic one-dimensional chaos, widely treated as pseudorandom generators rather than controllable circuit substrates. Building on our published foundation establishing the 36-generation obstruction and chiral alternating Rule 30 / Rule 86 hexagonal lattices (Papers 1–4), we construct and exhaustively verify a complete, self-timed, **universal combinational Boolean computing architecture** operating strictly within pure two-state `{0, 1}` Rule 30 / Rule 86 dynamics on 2D honeycomb tori, with zero spoke-rotation hacks (`0` `np.roll`), 100% live native three-arm `XOR`/`MAJ` Y-junctions, and zero external Python clocks or signal readers.
+Elementary cellular automaton Rule 30 and its left–right mirror Rule 86 are canonical benchmarks of deterministic one-dimensional chaos, widely treated as pseudorandom generators rather than controllable circuit substrates. Building on our published foundation establishing the 36-generation obstruction and chiral alternating Rule 30 / Rule 86 hexagonal lattices (Papers 1–4), we construct and exhaustively verify a complete, self-timed, **universal combinational Boolean computing architecture** operating on two-state `{0, 1}` cells on 2D honeycomb tori, where the cells inside each hexagon ring evolve under Rule 30 / Rule 86 and local three-arm `XOR`/`MAJ` Y-junctions overwrite the seam cells and carry out the Boolean logic, with zero spoke-rotation hacks (`0` `np.roll`), 100% live native three-arm `XOR`/`MAJ` Y-junctions, and zero external Python clocks or signal readers.
 
 Across eight independently audited experimental phases (Phases 6–13), we establish every primitive required for arbitrary finite-depth combinational logic: (1) a complementary crystal-scar parity law (`4/16` vs `12/16` at `W = 32, 48`, breaking down at `W = 24`); (2) an engineered two-junction directional diode (`0.000000` every-tick back-propagation, `16/16` source survival); (3) unclocked single-stage `NOT` (`20/20 = 100.00%`), `NOR` (`100/100 = 100.00%`), and `120°` Z-bend routing (`64/64`); (4) a **zero-diode, purely geometric `60°` chiral one-way corner** (`16/16` forward at `97.25` ticks vs `0/16` reverse through `T = 1500` across `128` symmetric native junctions) alongside an exact minimum safe parallel wire pitch of `d_wall = 2` crystal hexagons (`0/64` crosstalk vs `64/64` leak at `d_wall = 1`); (5) a unique 64-rule mixed wire `Mix_4_2_s24 = (30,30,86,30,86,30)` with asymmetric `MAJ` cladding echo sinks and `Y_inA` offset `d = 5` achieving **`4/4 (100.000%)` exact 0-cell full 4-hop crystal extinction** (`[0,0,0,0]` residual cells of `1,152`, stable to `T = 1500`); (6) a native breather-clocked `MAJ` stage-gating architecture with chiral seam-1 drainage achieving **`320/320 (100.00%)`** all-in-lattice depth-2 `NOR -> NOR` on `12×12` (`288/288` live junctions); and (7) closure of both remaining universality loopholes in Phase 13 — **inductive depth-3 `NOR1 -> NOR2 -> NOR3`** paced by a single staggered native clock tree (`96/96 = 100.00%`, margins `>= 27` and `>= 82` ticks, plus `32/32` adversarial stress checks), **zero-crosstalk in-lattice fan-out = 2 splitting** driving two simultaneous `NOR` gates (`128/128 = 100.00%`, all `8/8` truth-table rows, `0.000000` crosstalk), and a **composite 3-`NOR` `AND(A, B) = NOR(NOT A, NOT B)`** (`64/64 = 100.00%`, all `4/4` rows, margins `>= 122` and `>= 805` ticks). We also document every proved negative result, including the `Z_2` `101010` static relay obstruction (`0/64`), the hexagonal symmetry obstruction against differential delay-`XOR` (`0/6`), and the exact `16×16` torus footprint bound showing that true 5-`NOR` `XOR(A, B)` at `d_wall >= 2` requires a `>= 20×20` torus.
 
@@ -22,7 +36,7 @@ Across eight independently audited experimental phases (Phases 6–13), we estab
 To keep the scientific boundary unambiguous for referees and independent replicators, we state two scope caveats upfront:
 
 1. **Not a solution to Wolfram's 1D Rule 30 Prizes.** Wolfram's Rule 30 Prizes concern the asymptotic statistics and predictability of the untouched 1D Rule 30 centre column from a single black cell. Our breakthrough is a **2D coupled Rule 30 / Rule 86 hexagonal computing architecture**, not a solution to the 1D Rule 30 Prizes.
-2. **Engineered local 3-arm Y-junctions.** While every hexagon evolves strictly under pure 2-state `{0, 1}` Rule 30 or Rule 86 and every junction is 100% local, live, and inside the lattice (zero `np.roll`, zero disabled `(False, False, False)` junctions, zero external Python clocks or signal readers), circuits are laid out by choosing local `XOR` or `MAJ` rules and directional write masks at specific honeycomb Y-junctions — analogous to etching copper traces and vias onto a uniform silicon substrate, rather than computing on a spatially homogeneous unpatterned grid.
+2. **Engineered local 3-arm Y-junctions.** While the cells inside every hexagon ring evolve under pure 2-state `{0, 1}` Rule 30 or Rule 86, the seam cells are overwritten after each Rule 30/86 step by local three-arm `XOR`/`MAJ` Y-junction operators, which perform the Boolean logic; every junction is 100% local, live, and inside the lattice (zero `np.roll`, zero disabled `(False, False, False)` junctions, zero external Python clocks or signal readers), circuits are laid out by choosing local `XOR` or `MAJ` rules and directional write masks at specific honeycomb Y-junctions — analogous to etching copper traces and vias onto a uniform silicon substrate, rather than computing on a spatially homogeneous unpatterned grid.
 
 ---
 
@@ -67,12 +81,14 @@ A hexagon's rule vector `R_h ∈ {30, 86}^6` assigns one rule per sector:
 
 Every `Lx × Ly` hexagonal torus has exactly `2H` native three-arm Y-junctions: `H` upward junctions `Y+(x, y)` and `H` downward junctions `Y-(x, y)`, each coupling three mutually adjacent hexagons at their shared vertex seams. Each junction applies a local binary combiner — either 3-arm `XOR` or 3-arm `MAJ` (majority) — at a fixed seam offset `d` (typically `d = 0, 5, 8`), with a write mask `(b0, b1, b2) ∈ {False, True}^3 \ {(False, False, False)}`.
 
+On every tick the update therefore has two parts: first the Rule 30 / Rule 86 step of Section 3.1 is applied to every cell, and then the junction operators overwrite the seam cells they target. The seam cells do not keep their Rule 30 / Rule 86 result. The Boolean decisions are made by these junction operators, while the Rule 30 / Rule 86 rings carry and transform the signals between them (see the Errata, item 1).
+
 Crucially, **zero junctions are ever disabled**: every production circuit verifies `2H / 2H` live native junctions (`128/128` on `8×8`, `200/200` on `10×10`, `288/288` on `12×12`, `512/512` on `16×16`), zero `np.roll` spoke-rotation hacks, zero external Python clocks, and zero external signal readers.
 
 ### 3.3 Signal Encoding & Every-Tick Hard Invariants
 
 - **Logical `1` (`S`):** A localized period-4 breather `S` pinned to a target seam of an alternating `alt_m` / `~alt_m` hexagon, cycling cleanly through 4 discrete phases `phi ∈ {0, 1, 2, 3}`.
-- **Logical `0` (`CHAOS_p1` / `not-S`):** Destruction of the `S` breather into sustained chaotic wire activity (`CHAOS_p1`, or transient `CHAOS_pNone` verified to settle to `CHAOS_p1` at extended horizons).
+- **Logical `0` (`CHAOS_p1` / `not-S`):** Destruction of the `S` breather into sustained chaotic wire activity (`CHAOS_p1`, or transient `CHAOS_pNone` verified to settle to `CHAOS_p1` at extended horizons). In the gate and cascade scripts, an expected logic `0` is scored as a pass whenever the output is not `S`, so a frozen crystal output would also count; in the published data every logic-`0` output was `CHAOS_p1` or `CHAOS_pNone`, and none was frozen.
 - **Crystal Vacuum (`FROZEN_010101`) vs Inverted Crystal (`FROZEN_101010`):** The `010101` bulk vacuum and its `Z_2`-flipped twin `101010`.
 - **Every-Tick Verification Invariants:** Across all Phase 8–13 production circuits, two invariants are computed and programmatically asserted on **every tick** of every trial:
   1. **Zero Back-Propagation (`max_bp = 0.000000`):** Every active and idle input port breather (and clock source) suffers exact `0.000000` Hamming perturbation relative to its uncoupled free-running orbit.
@@ -93,6 +109,8 @@ Phase 6 audited local 2D routing without external teleportation (exposing why na
 
 Long-horizon checks at `T_after = 500` and `T_after = 2000` proved that the `0.13%–0.52%` residuals are permanent 1–3 cell Y-junction-pinned defects, not transients. Finite-size sweeps across `W ∈ {24, 32, 48}` proved the complementary `4/16 + 12/16 = 16/16` partition holds strictly at `W = 32` and `W = 48` (where `1bit_dx0` achieves `4/4` strictly `scar_free` on `eff_phi = 0`), and **breaks down at `W = 24`** (`7/16` vs `9/16`).
 
+*Disclosure (v1.0.2):* some bundled Phase 6 helper scripts (`scripts/phase6/exp1_local_routing_and_3stage.py` and `scripts/phase6/exp3_clean_signal_buses.py`) use external controls in their cascade, latch and bus parts: scheduled copies of spokes inside a hexagon, a delayed buffered copy, and an external-observer readout with an external 1-bit write. The scar-parity law reported here does not rest on those parts.
+
 ![Figure 1: Phase 6 Complementary Crystal-Scar Parity Law across W = 24, 32, 48](../figures/fig1_p6_scar_parity_law.png)
 
 ### 4.2 Phase 7 — Engineered Two-Junction Directional Diode
@@ -101,6 +119,8 @@ To eliminate back-propagation without disabling any native junction, Phase 7 con
 - Native symmetric `SYM_XOR_d8_uniform` fails completely (`0/16` source survival, `0.22396` back-prop).
 - `DIR_XOR_d0_2junc` achieves **`0.000000` back-propagation**, **`16/16 (100.00%)` source `S` survival**, **`16/16 (100.00%)` forward `not-S` kill**, and `1.00000` bulk cladding lock at `d >= 3`.
 - Scaling to an `8×8` torus (`W = 48`, `128/128` live junctions), the 2-junction shielded tap achieves genuine 3-hop propagation (mean arrival `96.31` ticks), **`64/64 (100.00%)`** active-wire kill, and **`0/64 (0.00%)`** false triggers on silent wires.
+
+*Disclosure (v1.0.2):* the bundled Phase 7 helper script `scripts/phase7/exp3_diode_cascade_and_sr.py` (cascade and SR-latch parts) uses external controls, disclosed in its own code comments: `np.roll` spoke rotations at fixed ticks, mid-run injection and quench, and junctions switched on and off by the tick count (clock gating). The 2-junction diode results reported here do not rest on those parts.
 
 ### 4.3 Phase 8 — Unclocked, Zero-`np.roll` `NOT`, `NOR`, and `120°` Z-Bend Routing
 
@@ -130,7 +150,7 @@ Phase 9 turned the sharp `60°` seam-shadowing anomaly discovered in Phase 8 int
 
 ### 4.5 Phases 10–12 — Exact `4/4 (100.000%)` 0-Cell Full 4-Hop Self-Extinguishing Wires
 
-Raw `30^6` chaos wires never self-quench once their source is removed (`50.347%` crystal return, `~572/1,152` chaotic cells remaining permanently). Across Phases 10–12, we solved wire reset cleanly inside pure 2-state dynamics:
+Raw `30^6` chaos wires never self-quench once their source is removed (`50.347%` crystal return, `~572/1,152` chaotic cells remaining permanently). In these extinction tests the source is removed by an external diagnostic reset: the simulation overwrites the source hexagon with the crystal state at `t = 160`. Across Phases 10–12, we solved wire reset cleanly inside pure 2-state dynamics:
 - **Phase 10:** Showed mixed `30/86` wires self-extinguish hop 0 to `99.4%`, while symmetric cladding echoes keep hop 3 alive.
 - **Phase 11:** Exhaustively screened all `64` six-sector `(30/86)^6` rules with inter-hop forward diodes and asymmetric `MAJ` cladding echo sinks (`19` specialized junctions, strictly `n_wire = 1, n_io = 0`), discovering the unique optimal damp-fuse rule **`Mix_4_2_s24 = (30, 30, 86, 30, 86, 30)`** (`99.957%` crystal return, residuals `[0, 1, 1, 0]` of `1,152` cells).
 - **Phase 12 (Exp 2a):** Adjusting the entry coupling offset to `Y_inA d = 5` eliminated the final two single-cell defects (`pos 45`), achieving **`4/4 (100.000%)` exact 0-cell full 4-hop crystal extinction** (`res900 = [0, 0, 0, 0]`, `res1500 = [0, 0, 0, 0]` of `1,152` cells; exact extinction times `t_ext = [698, 697, 696, 695]`), while preserving `NOT(0) = 4/4`, `NOT(1) = 16/16` (`CHAOS_p1`), true forward arrival `143.5t`, `max_bp_A = 0.000000`, and `bulk d >= 3 = 1.00000`.
@@ -167,7 +187,7 @@ On a `16×16` torus (`512/512` live native junctions, `116` specialized ops, `34
 | `1,0;1;0` | `1` | **16/16** | 16 | 0 | None | None | `266` | `220` |
 | `0,0;0;1` | `0` | **16/16** | 0 | 16 | `[293, 297]` | None | None | `596` |
 
-Remarkably, the inductive timing margin **widens** with depth: Stage 1->2 clears with `>= 27` ticks (`266 < 293`), and Stage 2->3 clears with `>= 82` ticks (`596 < 678`). Every-tick `max_bp = 0.000000` on all 5 ports, `min_bulk_d3 = 1.00000`, `T = 1800` stability verified, and independent adversarial audit confirmed 6 additional 4-input rows (`24/24`) plus relative phase offsets `delta ∈ {0..3}` (`8/8`).
+Remarkably, the inductive timing margin **widens** with depth: Stage 1->2 clears with `>= 27` ticks (`266 < 293`), and Stage 2->3 clears with `>= 82` ticks (`596 < 678`). Every-tick `max_bp = 0.000000` on all 5 ports, `min_bulk_d3 = 1.00000`, `T = 1800` stability verified, and independent adversarial audit confirmed 6 additional 4-input rows (`24/24`) plus relative phase offsets `delta ∈ {0..3}` (`8/8`). The main run covers 6 of the 16 possible 4-input rows; with the 6 additional rows from the audit, 12 of the 16 rows were tested.
 
 ![Figure 7: Phase 13 Exp 1 — Depth-3 Breather-Clocked NOR1 -> NOR2 -> NOR3 Cascade on 16×16 Torus (96/96 PASS)](../figures/fig7_p13_depth3_cascade.png)
 
@@ -223,6 +243,18 @@ Every phase from Phase 6 through Phase 13 underwent independent adversarial clea
 | **Phase 13** | Depth-3 (`96/96`), Fan-Out=2 (`128/128`), `AND` (`64/64`) + `43/43` audit | Round 1 PASS (0 blocking) | 100% | `512/512` live, `0` crosstalk |
 
 **One-Command Verification:** From the package root, run `bash run_all.sh` to verify every bundled Phase 6–13 metric against its JSON/CSV artifacts, run the leak and hygiene scanner (`0` local machine path leaks, `0` `np.roll`, `0` disabled junctions, `0` control characters), and verify `SHA256SUMS.txt`. Pass `bash run_all.sh --reproduce-phase13` to regenerate all Phase 13 data files from scratch (~150 s on a single CPU).
+
+**What the default check does (v1.0.2):** `bash run_all.sh` without the extra flag compares the bundled JSON data with the published metrics. It does not re-run the simulations. To re-run a phase from scratch, copy that phase's scripts into a temporary folder, because each script writes its output to a `data/` folder beside its own `scripts/` folder:
+
+```bash
+for p in phase6 phase7 phase8 phase9 phase10 phase11 phase12 phase13; do
+  mkdir -p "/tmp/paper5_rerun/$p/scripts"
+  cp scripts/$p/*.py "/tmp/paper5_rerun/$p/scripts/"
+  for f in /tmp/paper5_rerun/$p/scripts/exp*.py; do (cd "/tmp/paper5_rerun/$p" && python3 "scripts/$(basename "$f")"); done
+done
+```
+
+Then compare the regenerated JSON files in `/tmp/paper5_rerun/<phase>/data/` with `data/<phase>/`. Figure scripts write to an `images/` folder in the same temporary folder.
 
 ---
 

@@ -10,5 +10,6 @@
   "description": "Unified flagship Paper 5 (Phases 6–13) presenting a verified universal combinational Boolean computing architecture in pure two-state {0, 1} chiral hexagonal Rule 30 / Rule 86 cellular automata. No physical claim is made.",
   "license": "cc-by-4.0",
   "access_right": "open",
-  "publication_date": "2026-12-26"
+  "publication_date": "2026-12-29",
+  "version": "1.0.2"
 }
