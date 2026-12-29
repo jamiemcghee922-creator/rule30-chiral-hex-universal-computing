@@ -41,7 +41,7 @@ This repository is the unified flagship **Paper 5** package covering Phases 6–
 ## Upfront Scope Caveats
 
 1. **Does not claim to solve Wolfram's 1D Rule 30 Prizes** (which concern untouched 1D Rule 30's centre column); this is a 2D coupled Rule 30 / Rule 86 computing architecture.
-2. **Uses engineered local 3-arm `XOR`/`MAJ` Y-junctions** placed on the honeycomb (100% local, pure 2-state, 100% live native junctions, zero external helpers). These junction operators overwrite the seam cells after each Rule 30/86 step and perform the Boolean logic; the cells inside each hexagon ring evolve under Rule 30/86.
+2. **Uses engineered local 3-arm `XOR`/`MAJ` Y-junctions** placed on the honeycomb (100% local, pure 2-state, 100% live native junctions, zero external Python clocks or signal readers in the production gate and cascade circuits; the wire-extinction tests use an external diagnostic source reset, and some bundled Phase 6 and Phase 7 helper scripts use external controls, see the Errata, items 2 and 3). These junction operators overwrite the seam cells after each Rule 30/86 step and perform the Boolean logic; the cells inside each hexagon ring evolve under Rule 30/86.
 
 ## Package Layout
 
